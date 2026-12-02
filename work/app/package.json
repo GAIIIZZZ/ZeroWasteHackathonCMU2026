@@ -1,0 +1,10 @@
+{
+  "name": "tankin-mvp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "TanKin MVP — draft. Core order flow logic with node:test coverage.",
+  "scripts": {
+    "test": "node --test \"test/**/*.test.js\""
+  }
+}

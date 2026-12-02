@@ -1,0 +1,149 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {
+  createStore, addToCart, cartSummary, placeRequest, currentOrder, simulateHold,
+  simulateArrive, simulatePay, cancelOrder, refresh, acknowledgeOrder, listProducts,
+  messageFor, ERR_CART_SHOP_CONFLICT, STATUS, ERR,
+} from '../src/app/store.js';
+
+const MIN = 60_000;
+
+test('mock catalog is labelled synthetic and includes an unknown-allergen state', async () => {
+  const { MOCK_CATALOG } = await import('../src/app/catalog.js');
+  assert.ok(MOCK_CATALOG.length > 0);
+  for (const p of MOCK_CATALOG) {
+    assert.equal(p.safety !== undefined, true, `${p.id} needs safety placeholders`);
+  }
+  assert.ok(MOCK_CATALOG.some((p) => p.safety.allergens === 'unknown'));
+});
+
+test('addToCart clamps to available stock and merges repeated adds', () => {
+  const s = createStore();
+  assert.equal(addToCart(s, 'p3', 1).qty, 1);
+  const again = addToCart(s, 'p3', 5); // only 1 in stock
+  assert.equal(again.qty, 1);
+  assert.equal(cartSummary(s).count, 1);
+  assert.equal(cartSummary(s).total, 45);
+});
+
+test('cart refuses mixing shops and keeps the original cart intact', () => {
+  const s = createStore();
+  addToCart(s, 'p1', 2);
+  const r = addToCart(s, 'p4', 1);
+  assert.equal(r.error, ERR_CART_SHOP_CONFLICT);
+  assert.equal(cartSummary(s).count, 2);
+  assert.equal(s.cart.shopId, 's1');
+  assert.equal(messageFor(ERR_CART_SHOP_CONFLICT, 'en').includes('another shop'), true);
+});
+
+test('sold-out product cannot be added', () => {
+  const s = createStore();
+  s.world.products.p3.stock = 0;
+  assert.equal(addToCart(s, 'p3', 1).error, ERR.OUT_OF_STOCK);
+  assert.equal(listProducts(s).find((p) => p.id === 'p3').soldOut, true);
+});
+
+test('placing a request reserves stock, clears the cart and opens the order view', () => {
+  const s = createStore();
+  addToCart(s, 'p2', 2);
+  const r = placeRequest(s, 0);
+  assert.equal(r.ok, true);
+  assert.equal(r.order.total, 118);
+  assert.equal(s.world.products.p2.reserved, 2);
+  assert.equal(r.order.items[0].qty, 2);
+  assert.equal(cartSummary(s).count, 0);
+  assert.equal(s.view, 'order');
+  assert.equal(currentOrder(s).status, STATUS.REQUESTED);
+});
+
+test('empty cart cannot be requested and shows a translatable message', () => {
+  const s = createStore();
+  const r = placeRequest(s, 0);
+  assert.equal(r.ok, false);
+  assert.equal(messageFor(r.error, 'th').length > 0, true);
+  assert.equal(messageFor(r.error, 'en').length > 0, true);
+});
+
+test('a second active request is blocked by the cap of 1', () => {
+  const s = createStore();
+  addToCart(s, 'p1', 1);
+  assert.equal(placeRequest(s, 0).ok, true);
+  addToCart(s, 'p2', 1);
+  const second = placeRequest(s, 0);
+  assert.equal(second.ok, false);
+  assert.equal(second.error, ERR.TOO_MANY_ACTIVE);
+  assert.equal(cartSummary(s).count, 1, 'failed request keeps the cart for retry');
+});
+
+test('full simulated journey: hold, arrive, pay', () => {
+  const s = createStore();
+  addToCart(s, 'p1', 2);
+  placeRequest(s, 0);
+
+  const h = simulateHold(s, 5 * MIN);
+  assert.equal(h.ok, true);
+  assert.equal(currentOrder(s).status, STATUS.HELD);
+  assert.equal(currentOrder(s).holdExpiresAt, 35 * MIN);
+
+  assert.equal(simulateArrive(s, 10 * MIN).ok, true);
+  assert.equal(simulatePay(s, 12 * MIN, 'cash').ok, true);
+  assert.equal(currentOrder(s).status, STATUS.PAID);
+  assert.equal(s.world.products.p1.stock, 2);
+  assert.equal(s.world.products.p1.reserved, 0);
+});
+
+test('cancel before arrival releases stock and clears the current order', () => {
+  const s = createStore();
+  addToCart(s, 'p1', 2);
+  placeRequest(s, 0);
+  simulateHold(s, MIN);
+  assert.equal(cancelOrder(s, 2 * MIN).ok, true);
+  assert.equal(s.orderId, null);
+  assert.equal(s.world.products.p1.reserved, 0);
+  assert.equal(addToCart(s, 'p1', 2).ok, true);
+});
+
+test('refresh expires a stale hold and the UI can acknowledge it', () => {
+  const s = createStore();
+  addToCart(s, 'p1', 1);
+  placeRequest(s, 0);
+  simulateHold(s, 0);
+  const r = refresh(s, 30 * MIN);
+  assert.equal(r.currentExpired, true);
+  assert.equal(currentOrder(s).status, STATUS.EXPIRED);
+  assert.equal(s.world.products.p1.reserved, 0);
+  acknowledgeOrder(s);
+  assert.equal(s.orderId, null);
+  assert.equal(s.view, 'home');
+  assert.equal(listProducts(s).find((p) => p.id === 'p1').available, 4);
+});
+
+test('arrival after the deadline is refused and reported as expired', () => {
+  const s = createStore();
+  addToCart(s, 'p1', 1);
+  placeRequest(s, 0);
+  simulateHold(s, 0);
+  const a = simulateArrive(s, 31 * MIN);
+  assert.equal(a.ok, false);
+  assert.equal(a.error, ERR.HOLD_EXPIRED);
+  assert.equal(currentOrder(s).status, STATUS.EXPIRED);
+  assert.equal(s.world.products.p1.reserved, 0);
+});
+
+test('countdown helper inputs are present: status + holdExpiresAt', () => {
+  const s = createStore();
+  addToCart(s, 'p1', 1);
+  placeRequest(s, 0);
+  simulateHold(s, 3 * MIN);
+  const o = currentOrder(s);
+  assert.equal(o.status, STATUS.HELD);
+  assert.equal(o.holdExpiresAt - 5 * MIN, 28 * MIN);
+});
+
+test('order carries a stable 4-digit pickup code for the shop', () => {
+  const s = createStore();
+  addToCart(s, 'p1', 1);
+  const r = placeRequest(s, 0);
+  assert.match(r.order.code, /^\d{4}$/);
+  assert.equal(r.order.code, s.world.orders[r.order.id].code);
+});
