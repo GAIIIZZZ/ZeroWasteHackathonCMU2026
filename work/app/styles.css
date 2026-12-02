@@ -103,7 +103,8 @@ h3.sec { font-size: 14px; color: var(--muted); text-transform: uppercase; letter
 
 /* stepper + buttons */
 .qty { display: inline-flex; align-items: center; gap: 4px; border: 1px solid var(--line); border-radius: 999px; padding: 3px; background: var(--card); }
-.qty button { width: 40px; height: 40px; border-radius: 999px; border: 0; background: var(--green-soft); color: var(--green); font-size: 19px; font-weight: 700; }
+.qty button { width: 44px; height: 44px; border-radius: 999px; border: 0; background: var(--green-soft); color: var(--green); font-size: 19px; font-weight: 700; }
+.qty:focus-visible, .qty:focus { outline: 3px solid #0b63b8; outline-offset: 2px; }
 .qty button:disabled { opacity: .35; }
 .qty output { min-width: 28px; text-align: center; font-weight: 700; }
 .btn {

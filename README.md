@@ -1,6 +1,6 @@
-# TanKin (ทันกิ๋น) — v1 draft checkpoint
+# TanKin (ทันกิ๋น) — v2 draft checkpoint
 
-สถานะนี้เป็น **checkpoint สำหรับพัฒนาและสาธิตภายใน** ไม่ใช่ stable release, production system หรือ pilot-ready product. ข้อมูลร้าน/สินค้าเป็น mock ทั้งหมด
+สถานะนี้เป็น **checkpoint สำหรับพัฒนาและสาธิตภายใน** รวม core และ UX/runbook fixes ที่ผ่าน internal QA; ไม่ใช่ stable release, production system หรือ pilot-ready product. ข้อมูลร้าน/สินค้าเป็น mock ทั้งหมด
 
 ## สิ่งที่ทำแล้ว
 
@@ -12,26 +12,32 @@
 
 ## ตรวจแล้ว
 
-- `cd work/app && npm test` — 40 tests ผ่าน
+- `cd work/app && npm test` — **48/48 tests ผ่าน**
 - `node scripts/qa-01-repro.mjs` — กรณีจองเกินสต็อกถูกปฏิเสธและไม่มี stock ค้างจอง
 - `node scripts/demo-flow.mjs` — flow จำลองเดินจนถึงสถานะจ่ายที่ร้านได้
-- QA ภายในรายงานว่า UI ผ่าน mock-flow review ที่ viewport 390×844 แต่ยังมีข้อบกพร่องด้านข้อความและ accessibility ด้านล่าง; ไม่มี user test
+- Independent QA retest รายงานว่า QA-UI-01–04 และ IR-WALK-01–05 ผ่านใน mock UI ที่ viewport 390×844 แบบมีข้อจำกัด; ไม่มี user test หรือ screen-reader test
 
-## จุดบกพร่อง/งานค้าง
+## UX findings ที่แก้และ retest แล้ว
 
-1. **QA-UI-01 — ข้อความอ้างผลกระทบเกินหลักฐาน:** หน้าจอหลังจ่ายบอกว่าช่วยลด food waste ทั้งที่ยังไม่มีข้อมูลพิสูจน์ ควรเปลี่ยนเป็นข้อความกลางก่อนนำเสนอภายนอก
-2. **QA-UI-02 — keyboard focus หาย:** ปรับจำนวนแล้ว UI re-render และ focus กลับไปที่ body
-3. **QA-UI-03 — accessible labels ยังเป็นอังกฤษในภาษาไทย:** quantity controls และ language toggle
-4. **QA-UI-04 — ปุ่มจำนวนเล็ก:** 40×40px ต่ำกว่าเป้าหมาย 44×44px ที่ระบุไว้
-5. `work/product/slice1-order-flow-decisions.md` ยังเป็น draft; cap 1 ออเดอร์, hold 30 นาที และ no-show แบบไม่มีบทลงโทษเป็น assumptions ไม่ใช่ผล user/shop validation
+- **QA-UI-01:** ข้อความหลังจ่ายเป็นกลาง ไม่อ้างว่าลด food waste
+- **QA-UI-02:** ปรับจำนวนแล้ว focus อยู่กับปุ่ม; เมื่อถึงเพดานย้ายไปกลุ่มจำนวน
+- **QA-UI-03:** accessible labels สลับไทย/อังกฤษตามภาษา
+- **QA-UI-04:** ปุ่มจำนวน 44×44px
+- **IR-WALK-01–05:** แก้ขั้นตอน walkthrough, ปุ่มกลับจากผลค้นหาว่าง, focus เมื่อเปลี่ยนหน้า/เมื่อ action ลบ control และไม่แย่ง focus ตอนเปิดหน้าใหม่
 
-รายละเอียด reproduction และผล QA อยู่ใน [`agents/handoffs/`](agents/handoffs/); ให้แก้ QA-UI-01–04 แล้วทดสอบซ้ำก่อนเรียก UI ว่าพร้อมสาธิตต่อคนนอก
+## ข้อจำกัด/งานค้าง
 
-## ยังไม่มี / ห้ามอ้างว่ามี
+- `work/product/slice1-order-flow-decisions.md` ยังเป็น draft; cap 1 ออเดอร์, hold 30 นาที และ no-show แบบไม่มีบทลงโทษเป็น assumptions ไม่ใช่ผล user/shop validation
+- ยังไม่มี backend, persistence, authentication, real merchant app, notifications, QR scanner/QR order จริง หรือ payment จริง
+- ยังไม่มี user validation, ผลลดขยะที่วัดจริง, food-safety certification หรือ legal/PDPA approval
+- ยังไม่ได้ทดสอบ screen reader, contrast measurement, 200% font scaling หรือให้เจ้าของภาษาภายนอกตรวจ
+- ใช้ mock safety fields เป็นข้อมูลอาหารจริงไม่ได้ และห้ามใช้ demo นี้รับ/ขาย/ส่งมอบอาหารจริง
 
-- Backend, persistence, authentication, real merchant app, notifications, QR scanner/QR order จริง หรือ payment จริง
-- การทดสอบกับลูกค้าหรือร้านค้า, user validation, ผลลดขยะที่วัดจริง, food-safety certification หรือ legal/PDPA approval
-- ห้ามใช้ mock safety fields เป็นข้อมูลอาหารจริง และห้ามใช้ demo นี้รับ/ขาย/ส่งมอบอาหารจริง
+ผล QA และข้อจำกัดอยู่ใน [`agents/handoffs/`](agents/handoffs/) และ [`work/app/README.md`](work/app/README.md)
+
+## ขอบเขตการเดโม
+
+ใช้เฉพาะ localhost และข้อมูลสังเคราะห์ภายในทีมเท่านั้น ห้ามใช้ข้อมูล mock กับอาหารจริง ห้ามรับ/ขาย/ส่งมอบอาหารจริง หรืออ้างว่าเป็นระบบ production/pilot พร้อมใช้
 
 ## วิธีรันในเครื่อง
 

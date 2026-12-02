@@ -8,6 +8,7 @@ import {
   cancelOrder, refresh, acknowledgeOrder, messageFor, isActive,
   STATUS, ERR,
 } from '../app/store.js';
+import { A11Y, PAID_COPY } from './copy.js';
 
 const s = createStore();
 const startedAt = Date.now();
@@ -51,7 +52,7 @@ const T = {
     stArrived: 'ถึงร้านแล้ว',
     stArrivedBody: 'จ่ายที่ร้าน แล้วรับสินค้าได้เลย',
     stPaid: 'รับของเรียบร้อย',
-    stPaidBody: 'ขอบคุณที่ช่วยลดขยะอาหาร',
+    stPaidBody: PAID_COPY.th.body,
     stCancelled: 'ยกเลิกคำขอแล้ว',
     stCancelledBody: 'ของถูกคืนให้ร้านแล้ว ไม่มีค่าใช้จ่าย',
     stExpired: 'เลยเวลารับ — ของถูกคืนร้าน',
@@ -121,7 +122,7 @@ const T = {
     stArrived: 'You are at the shop',
     stArrivedBody: 'Pay at the shop, then take your items.',
     stPaid: 'Picked up — all done',
-    stPaidBody: 'Thanks for cutting food waste.',
+    stPaidBody: PAID_COPY.en.body,
     stCancelled: 'Request cancelled',
     stCancelledBody: 'The items went back to the shop. Nothing was charged.',
     stExpired: 'Pickup time passed — items released',
@@ -183,7 +184,7 @@ function header(title, sub) {
       <h1>${esc(title)}<span class="sub">${esc(sub)}</span></h1>
     </div>
     ${open && isActive(open.status) && s.view !== 'order' ? `<button class="iconbtn" data-act="viewOrder">${esc(t('goOrder'))}</button>` : ''}
-    <button class="iconbtn" data-act="lang" aria-label="Change language">${s.lang === 'th' ? 'EN' : 'TH'}</button>
+    <button class="iconbtn" data-act="lang" aria-label="${esc(A11Y[s.lang].lang)}">${s.lang === 'th' ? 'EN' : 'TH'}</button>
     <button class="iconbtn cartbtn" data-act="cart" aria-label="${esc(t('cart'))}">
       🧺 <span aria-hidden="true">${count || ''}</span>
       ${count ? `<span class="badge">${count}</span>` : ''}
@@ -205,7 +206,7 @@ function home() {
     : all;
   return `${header(t('brand'), t('sub'))}
   <section class="hero">
-    <h2>${esc(t('heroTitle'))}</h2>
+    <h2 id="view-title" tabindex="-1">${esc(t('heroTitle'))}</h2>
     <p>${esc(t('heroBody'))}</p>
   </section>
   <label class="search">
@@ -213,7 +214,8 @@ function home() {
     <input id="q" type="search" value="${esc(search)}" placeholder="${esc(t('searchPh'))}" aria-label="${esc(t('searchPh'))}">
   </label>
   <h3 class="sec">${esc(t('all'))}</h3>
-  ${items.length === 0 ? `<div class="empty"><span class="big" aria-hidden="true">🥲</span><b>${esc(t('noResults'))}</b><p>${esc(t('noResultsBody'))}</p></div>` : `
+  ${items.length === 0 ? `<div class="empty"><span class="big" aria-hidden="true">🥲</span><b>${esc(t('noResults'))}</b><p>${esc(t('noResultsBody'))}</p>
+      <p><button class="btn ghost sm" style="margin-top:10px" data-act="clearSearch">${esc(t('browse'))}</button></p></div>` : `
   <div class="grid">
     ${items.map((p) => `
       <div class="card ${p.soldOut ? 'soldout' : ''}">
@@ -242,7 +244,7 @@ function product() {
   <div class="detail">
     <button class="back" data-act="home">${esc(t('back'))}</button>
     <div class="detail-emoji" aria-hidden="true">${p.emoji}</div>
-    <h2>${esc(nm(p.name))}</h2>
+    <h2 id="view-title" tabindex="-1">${esc(nm(p.name))}</h2>
     <p class="note">${esc(nm(p.note))}</p>
     <div class="price-row"><span class="now">${baht(p.price)}</span><span class="was">${baht(p.fullPrice)}</span>${stockChip(p)}</div>
     <div class="safety">
@@ -257,10 +259,10 @@ function product() {
       <p class="disclaimer">${esc(t('safetyNote'))}</p>
     </div>
     <div class="row between" style="margin:16px 0">
-      <div class="qty" role="group" aria-label="quantity">
-        <button data-act="qty" data-v="${p.id}:-1" aria-label="decrease" ${inCart <= 0 ? 'disabled' : ''}>−</button>
+      <div class="qty" role="group" tabindex="-1" aria-label="${esc(A11Y[s.lang].qtyGroup)}">
+        <button data-act="qty" data-v="${p.id}:-1" aria-label="${esc(A11Y[s.lang].dec)}" ${inCart <= 0 ? 'disabled' : ''}>−</button>
         <output>${inCart}</output>
-        <button data-act="qty" data-v="${p.id}:1" aria-label="increase" ${atMax ? 'disabled' : ''}>+</button>
+        <button data-act="qty" data-v="${p.id}:1" aria-label="${esc(A11Y[s.lang].inc)}" ${atMax ? 'disabled' : ''}>+</button>
       </div>
       <span class="muted small">${inCart ? baht(inCart * p.price) : ''}</span>
     </div>
@@ -274,7 +276,7 @@ function cartView() {
   const c = cartSummary(s);
   return `${header(t('brand'), t('sub'))}
   <button class="back" data-act="home">${esc(t('back'))}</button>
-  <h2 style="margin:4px 0 12px">${esc(t('cart'))}</h2>
+  <h2 id="view-title" tabindex="-1" style="margin:4px 0 12px">${esc(t('cart'))}</h2>
   ${c.count === 0 ? `<div class="empty"><span class="big" aria-hidden="true">🧺</span><b>${esc(t('cartEmpty'))}</b>
       <p><button class="btn ghost sm" style="margin-top:12px" data-act="home">${esc(t('browse'))}</button></p></div>` : `
   <div class="card">
@@ -286,9 +288,9 @@ function cartView() {
           <p class="pr">${baht(l.product.price)} × ${l.qty} = ${baht(l.lineTotal)}</p>
         </div>
         <div class="qty">
-          <button data-act="qty" data-v="${l.product.id}:-1" aria-label="decrease">−</button>
+          <button data-act="qty" data-v="${l.product.id}:-1" aria-label="${esc(A11Y[s.lang].dec)}">−</button>
           <output>${l.qty}</output>
-          <button data-act="qty" data-v="${l.product.id}:1" aria-label="increase">+</button>
+          <button data-act="qty" data-v="${l.product.id}:1" aria-label="${esc(A11Y[s.lang].inc)}">+</button>
         </div>
       </div>`).join('')}
   </div>
@@ -329,9 +331,9 @@ function orderView() {
     ${stepIndex >= 0 && !term ? `<div class="steps">${t('steps').map((x, k) => `<div class="${k < stepIndex ? 'done' : k === stepIndex ? 'cur' : ''}"><i>${k < stepIndex ? '✓' : k + 1}</i>${esc(x)}</div>`).join('')}</div>` : ''}
     <div class="card status-card" aria-live="polite">
       ${term
-        ? `<span class="big" aria-hidden="true">${term[2]}</span><h2>${esc(t(term[0]))}</h2><p>${esc(t(term[1]))}</p>`
+        ? `<span class="big" aria-hidden="true">${term[2]}</span><h2 id="view-title" tabindex="-1">${esc(t(term[0]))}</h2><p>${esc(t(term[1]))}</p>`
         : `<span class="big" aria-hidden="true">${o.status === STATUS.REQUESTED ? '⏳' : o.status === STATUS.HELD ? '✅' : o.status === STATUS.ARRIVED ? '🏪' : '🎉'}</span>
-           <h2>${esc(t({ [STATUS.REQUESTED]: 'stRequested', [STATUS.HELD]: 'stHeld', [STATUS.ARRIVED]: 'stArrived', [STATUS.PAID]: 'stPaid' }[o.status]))}</h2>
+           <h2 id="view-title" tabindex="-1">${esc(t({ [STATUS.REQUESTED]: 'stRequested', [STATUS.HELD]: 'stHeld', [STATUS.ARRIVED]: 'stArrived', [STATUS.PAID]: 'stPaid' }[o.status]))}</h2>
            <p>${esc(t({ [STATUS.REQUESTED]: 'stRequestedBody', [STATUS.HELD]: 'stHeldBody', [STATUS.ARRIVED]: 'stArrivedBody', [STATUS.PAID]: 'stPaidBody' }[o.status]))}</p>
            ${countdownHtml(o)}`}
     </div>`;
@@ -365,12 +367,64 @@ function orderView() {
   ${simPanel}`;
 }
 
+/** Remember which control had focus so a re-render does not dump the user on <body>. */
+function focusKeyOf(el) {
+  if (!el || el === document.body || el === document.documentElement) return null;
+  if (el.id) return { id: el.id };
+  if (el.dataset?.act) return { act: el.dataset.act, v: el.dataset.v ?? '' };
+  return null;
+}
+
+function restoreFocus(key) {
+  if (!key) return false;
+  let el = null;
+  if (key.id) {
+    el = document.getElementById(key.id);
+  } else if (key.act) {
+    const v = key.v.replace(/["\\]/g, '\\$&');
+    el = document.querySelector(`[data-act="${key.act}"][data-v="${v}"]`);
+  }
+  if (el && !el.disabled) {
+    el.focus({ preventScroll: true });
+    if (el.tagName === 'INPUT') {
+      const n = el.value.length;
+      try { el.setSelectionRange(n, n); } catch { /* not a text input */ }
+    }
+    return true;
+  }
+  if (el) {
+    // Control became disabled at a limit — keep the user in the same group.
+    const group = el.closest('.qty');
+    if (group) {
+      group.focus({ preventScroll: true });
+      return true;
+    }
+  }
+  return false;
+}
+
+let lastRoute = null;
+
 function render() {
+  const focusKey = focusKeyOf(document.activeElement);
+  const route = `${s.view}:${s.orderId ?? ''}`;
+  const isFirstRender = lastRoute === null;
+  const routeChanged = !isFirstRender && route !== lastRoute;
   const view = s.view === 'product' ? product() : s.view === 'cart' ? cartView() : s.view === 'order' ? orderView() : home();
   document.getElementById('app').innerHTML = `
     ${view}
     <div id="alerts" aria-live="assertive">${s.lastError ? `<div class="alert">${esc(messageFor(s.lastError, s.lang))}</div>` : ''}</div>
     ${toastMsg ? `<div class="toast" role="status">${esc(toastMsg)}</div>` : ''}`;
+  lastRoute = route;
+  if (routeChanged) {
+    // New screen: move focus to its heading so keyboard/screen-reader users land in context.
+    document.getElementById('view-title')?.focus({ preventScroll: true });
+  } else if (focusKey && !restoreFocus(focusKey)) {
+    // The control that had focus is gone (action removed it, e.g. clear-search or a
+    // status change): land on the screen heading instead of dropping to <body>.
+    // `focusKey` is null on a fresh load, so the first render never steals focus.
+    document.getElementById('view-title')?.focus({ preventScroll: true });
+  }
 }
 
 function act(fn) {
@@ -397,6 +451,10 @@ document.addEventListener('click', (e) => {
     case 'home':
       s.view = 'home';
       s.focusProductId = null;
+      render();
+      break;
+    case 'clearSearch':
+      search = '';
       render();
       break;
     case 'open':
@@ -458,8 +516,6 @@ document.addEventListener('input', (e) => {
   if (e.target.id === 'q') {
     search = e.target.value;
     render();
-    const input = document.getElementById('q');
-    if (input) { input.focus(); input.setSelectionRange(input.value.length, input.value.length); }
   }
 });
 
