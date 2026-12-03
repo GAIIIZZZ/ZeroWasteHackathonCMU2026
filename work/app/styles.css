@@ -172,4 +172,49 @@ h3.sec { font-size: 14px; color: var(--muted); text-transform: uppercase; letter
 .empty { text-align: center; padding: 40px 12px; color: var(--muted); }
 .empty .big { font-size: 40px; display: block; margin-bottom: 8px; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Role gate and role-specific workspaces */
+.login-page { padding: 18px 0 48px; }
+.login-brand { display: flex; align-items: center; gap: 12px; margin: 18px 4px 22px; }
+.login-brand > span { font-size: 38px; }
+.login-brand h1 { margin: 0; font-size: 24px; }
+.login-brand p { margin: 2px 0 0; color: var(--muted); }
+.login-hero { padding: 22px; }
+.login-heading { margin: 24px 0 12px; font-size: 18px; }
+.role-grid { display: grid; gap: 12px; }
+.role-card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px; box-shadow: var(--shadow); }
+.role-card.buyer-card { border-color: #b9dbc7; background: linear-gradient(145deg, #f5fbf6, #fffdf9); }
+.role-icon { font-size: 30px; }
+.role-card h3 { margin: 4px 0; font-size: 18px; }
+.role-card p { min-height: 44px; color: var(--muted); margin: 4px 0 16px; font-size: 13.5px; }
+.demo-disclaimer { margin: 16px 4px 8px; color: var(--muted); font-size: 12px; }
+.role-pill { display: inline-flex; align-items: center; border-radius: 999px; background: var(--green-soft); color: var(--green); font-size: 11px; font-weight: 700; padding: 5px 9px; white-space: nowrap; }
+.seller-welcome { display: flex; align-items: center; justify-content: space-between; gap: 12px; border-radius: 18px; padding: 18px; background: linear-gradient(145deg, #1f7a4d, #185c3b); color: white; margin: 8px 0 20px; }
+.seller-welcome h2 { margin: 0; font-size: 20px; }
+.seller-welcome p { margin: 4px 0 0; font-size: 13px; opacity: .88; }
+.seller-welcome .eyebrow { text-transform: uppercase; letter-spacing: .08em; font-size: 10px; }
+.seller-count { min-width: 74px; min-height: 74px; display: grid; place-content: center; text-align: center; border-radius: 16px; background: rgba(255,255,255,.15); }
+.seller-count strong { font-size: 27px; line-height: 1; }
+.seller-count span { font-size: 10px; max-width: 70px; }
+.seller-order { display: grid; gap: 8px; }
+.seller-order-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.seller-items { margin: 0; color: var(--muted); font-size: 13px; }
+.status-pill { padding: 4px 9px; border-radius: 999px; font-size: 11px; font-weight: 700; background: var(--amber-soft); color: var(--amber); }
+.status-paid { background: var(--green-soft); color: var(--green); }
+.status-rejected, .status-expired, .status-no_show, .status-cancelled { background: #fbe9e6; color: var(--danger); }
+.seller-actions { flex-wrap: wrap; }
+.seller-actions > * { flex: 1 1 130px; }
+.inventory-card { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.inventory-card .qty { flex-shrink: 0; }
+.demo-time-control { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 10px; color: var(--muted); font-size: 11px; }
+.demo-time-control .back { font-size: 12px; }
+@media (max-width: 390px) {
+  header.top { gap: 5px; }
+  header.top h1 { font-size: 16px; }
+  .role-pill { display: none; }
+  .iconbtn { padding: 0 9px; font-size: 12px; }
+}
+@media (min-width: 680px) {
+  .role-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

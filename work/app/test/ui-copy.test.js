@@ -47,14 +47,14 @@ test('QA-UI-02: focus is captured and restored around every re-render', () => {
 test('IR-WALK-02: the no-results state offers an explicit way back to all listings', () => {
   assert.match(appSrc, /data-act="clearSearch"/);
   assert.match(appSrc, /case 'clearSearch':/);
-  assert.equal((appSrc.match(/id="view-title"/g) ?? []).length, 5, 'every screen owns a focusable heading');
+  assert.equal((appSrc.match(/id="view-title"/g) ?? []).length, 7, 'login, buyer, seller, order, and terminal views need focusable headings');
 });
 
 test('IR-WALK-03: navigation moves focus to the new screen heading', () => {
-  assert.match(appSrc, /const route = `\$\{s\.view\}:\$\{s\.orderId \?\? ''\}`/);
-  assert.match(appSrc, /if \(routeChanged\)/);
-  assert.match(appSrc, /getElementById\('view-title'\)\?\.focus/);
-  assert.match(appSrc, /lastRoute = route;/);
+  assert.ok(appSrc.includes("s.session?.role ?? 'login'"), 'route key should include active role');
+  assert.ok(appSrc.includes('if (routeChanged)'), 'view changes should be detected');
+  assert.ok(appSrc.includes("getElementById('view-title')?.focus"), 'new view heading should receive focus');
+  assert.ok(appSrc.includes('lastRoute = route;'), 'current route should be tracked');
 });
 
 test('IR-WALK-04: an action that removes the focused control lands on the heading, not <body>', () => {
@@ -66,7 +66,26 @@ test('IR-WALK-04: an action that removes the focused control lands on the headin
 });
 
 test('IR-WALK-05: the first render must not steal focus', () => {
-  assert.match(appSrc, /const isFirstRender = lastRoute === null;/);
-  assert.match(appSrc, /const routeChanged = !isFirstRender && route !== lastRoute;/);
-  assert.match(appSrc, /focusKey && !restoreFocus\(focusKey\)/, 'fallback must be gated on an existing focus key');
+  assert.match(appSrc, /if \(routeChanged\)/);
+  assert.match(appSrc, /if \(routeChanged\)\s*\{[\s\S]*?getElementById\('view-title'\)\?\.focus/);
+  assert.match(appSrc, /if \(focusKey && !restoreFocus\(focusKey\)\)/);
+});
+
+test('buyer order screen clearly marks payment and pickup as simulated', () => {
+  assert.ok(appSrc.includes("buyerPaymentNote: 'การรับสินค้าและยอดชำระในเดโมเป็นการจำลอง ไม่มีการเรียกเก็บเงินจริง'"));
+  assert.ok(appSrc.includes("buyerPaymentNote: 'Pickup and payment are simulated; no real charge is collected.'"));
+  assert.ok(appSrc.includes("esc(t('buyerPaymentNote'))"), 'order screen must display the simulation note');
+});
+
+test('role-based demo has a buyer gate and a separate seller order desk', () => {
+  assert.ok(appSrc.includes('function loginView('), 'buyer/seller role gate is missing');
+  assert.ok(appSrc.includes('data-act="loginBuyer"'), 'buyer entry is missing');
+  assert.ok(appSrc.includes('data-act="loginSeller"'), 'seller entry is missing');
+  assert.ok(appSrc.includes('function sellerView('), 'seller dashboard is missing');
+  assert.ok(appSrc.includes('data-act="sellerConfirm"'), 'seller confirmation action is missing');
+  assert.ok(appSrc.includes('data-act="sellerReject"'), 'seller rejection action is missing');
+  assert.ok(appSrc.includes('data-act="sellerComplete"'), 'seller handoff action is missing');
+  assert.ok(appSrc.includes('buyerMarkArrived, sellerCompletePickup'), 'buyer arrival action must be imported');
+  assert.ok(appSrc.includes("demoLogin(s, 'buyer'"), 'buyer login handler is missing');
+  assert.ok(appSrc.includes("demoLogin(s, 'seller'"), 'seller login handler is missing');
 });

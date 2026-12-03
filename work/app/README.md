@@ -1,7 +1,7 @@
-# TanKin MVP — draft
+# TanKin — demo1 buyer/seller system demo (static mock)
 
-สถานะ: **draft** — UI slice 2 เป็นงานภายในเพื่อทดสอบหน้าจอเท่านั้น ยังไม่ผ่าน user test
-ยังไม่มีการเชื่อม backend, payment, OTP หรือข้อมูลจริงใด ๆ ทั้งสิ้น — ทุก listing เป็น mock
+สถานะ: interactive prototype สำหรับเดโมบน localhost หรือ Vercel แบบ static — buyer/seller role และกฎออเดอร์ทำงานใน browser, เก็บ state ใน `localStorage` ของ browser profile นั้น ไม่มี backend/auth จริง
+ข้อมูลร้าน/สินค้า/ออเดอร์/การชำระเป็น mock ทั้งหมด — ไม่ใช่ production, pilot-ready หรือระบบรับ/ขายอาหารจริง
 
 ## สิ่งที่ implement แล้ว (implemented)
 
@@ -15,24 +15,25 @@
 - history log ทุก transition (ใครทำ เมื่อไร เพราะอะไร)
 - รวมบรรทัดสินค้า `productId` ซ้ำก่อนตรวจสต็อก/จอง (แก้ QA-01) — จองเกินสต็อกไม่ได้อีก
 - code รับของ 4 หลักต่อออเดอร์ (แสดงให้ร้าน — เป็น demo ไม่ใช่ความลับ)
-- ค่าเริ่มต้นตาม product decision: active order/customer = 1, no-show ทำได้เฉพาะเมื่อพ้น deadline (คืนสต็อก ไม่มีบทลงโทษบัญชี)
+- ค่าใน prototype: active order/customer = 1, hold = 30 นาที (ไม่เกินเวลาปิดรับ), expiry/no-show ตั้ง cooldown ซื้อ 30 นาทีให้ buyer คนเดิม ดู `../product/slice1-order-flow-decisions.md`
 
-### Customer UI (slice 2)
-- `index.html` + `src/ui/app.js` + `styles.css` — SPA เล็ก ๆ ไม่มี build step, ไม่มี dependency
-- 4 หน้าจอ: รายการสินค้า (ค้นหาได้) → รายละเอียดสินค้า → ตะกร้า → สถานะออเดอร์
-- ครบ state: empty cart, sold-out (ปิดปุ่ม + ป้าย "หมดแล้ว"), ค้นหาไม่เจอ, ตะกร้าข้ามร้าน, เพดาน 1 ออเดอร์, hold หมดอายุ, ยกเลิก, จ่ายแล้ว
-- countdown ของ hold + ปุ่ม "+10 นาที" สำหรับสาธิตการหมดอายุโดยไม่ต้องรอจริง
-- ไทย/อังกฤษสลับได้ทั้งแอป; error message ทุกตัวมีสองภาษา
-- แผง "จำลองร้าน (demo)" ติดป้ายชัดว่าไม่ใช่ระบบจริง (กันของ / ถึงร้าน / จ่ายเงิน)
-- mock listing มีป้าย "ข้อมูลตัวอย่าง (mock)" ตลอดเวลา + ช่องความปลอดภัยตัวอย่าง (เวลาทำ/แพ็ก, ควรบริโภคภายใน, วิธีเก็บ, สารก่อภูมิแพ้ + สถานะ "ไม่ทราบ")
-- keyboard: ปุ่ม +/- และช่องค้นหาคง focus หลัง re-render; ปุ่มแตะขนาด ≥44px (QA-UI-02/04)
+### Buyer + Seller UI (role-system prototype)
+- `index.html` + `src/ui/app.js` + `styles.css` — SPA ไม่มี build step; หน้าเลือก role แยก buyer และ seller accounts ที่เป็น mock
+- Buyer: รายการ → รายละเอียด → ตะกร้า → สถานะออเดอร์; หนึ่งตะกร้า/คำขอใช้ได้ร้านเดียว และมี active order ได้ทีละหนึ่ง
+- Seller: dashboard แยก role สำหรับดูคำขอ, ยืนยัน/ปฏิเสธ, ปรับ mock stock และปิดการรับสินค้า
+- Buyer request จะรอ seller confirm; confirm จึงกันของและเริ่ม hold 30 นาที; buyer บันทึกว่ามาถึงก่อน seller ปิด order/ชำระจำลอง
+- เมื่อ hold หมดเวลา ระบบคืน reservation, ปิดออเดอร์และพักการซื้อของ buyer คนนั้น 30 นาที; ปุ่ม `+10 นาที` ใช้เร่งเวลาสำหรับ demo
+- `localStorage` เก็บ role session, order, cart, stock, clock origin และเวลาเร่ง demo เพื่อให้ hold/cooldown ยังถูกต้องหลัง refresh ใน browser เดิม; ไม่มี server/backend และไม่มี sync ข้ามอุปกรณ์
+- เวลาเปิดรับของของร้านเป็น mock schedule ผูกกับ clock origin (18/20 ชั่วโมง) ไม่มี daily reopen; เมื่อปิดแล้ว request ใหม่ถูกปฏิเสธ ให้ล้างข้อมูล demo เพื่อเริ่มรอบใหม่
+- ไทย/อังกฤษ; mock listing ติดป้ายข้อมูลตัวอย่างและ safety/allergen fields เป็น placeholders; keyboard focus/touch targets มี automated guards
 
 ### QA status (internal only)
-- **48 automated tests pass** (`npm test`) — core 28 + store/UI logic 12 + UI copy/a11y guard 8
-- Core QA-01 (duplicate product lines over-reserving stock) is fixed; independent retest reported 27/27 core tests pass, and the repro now returns `OUT_OF_STOCK` with zero reservation.
-- UI slice 2 received an independent internal mock-UI QA pass with known limitations; it is **not user-tested**. QA-UI-01–04 passed the independent retest on branch `pond`; see the QA retest handoff.
+- **Current working tree: 58 automated tests pass** (`npm test`); seller reject/stock, buyer arrival permissions, clock offset persistence, and cutoff behavior have regression tests.
+- `node scripts/qa-01-repro.mjs` returns `OUT_OF_STOCK` with zero reserved units for duplicate lines above stock.
+- Implementation-context local browser smoke at 390×844 covered buyer request → seller confirm → buyer arrival → seller pickup completion, seller rejection/stock edits, expiry cooldown and refresh persistence.
+- Final independent read-only QA reran the suite and repro, checked 390×844 width plus TH/EN payment simulation notes, and found no new issues in its reviewed scope. It did not independently browser-test the full seller journey, screen readers, or user workflows; no user testing is claimed.
 
-## Fixed and retested in this round (pass with known limitations)
+## Previous UI QA iteration (before role-system addition)
 
 1. **QA-UI-01 — impact overclaim:** paid copy is now neutral `ขอบคุณที่มารับสินค้า` / `Thanks for picking up your order.`; guarded by a test that rejects waste-reduction wording.
 2. **QA-UI-02 — focus loss:** every re-render records the active control (`id` or `data-act`/`data-v`) and restores focus; when a stepper hits its limit the focus moves to the quantity group instead of `<body>`.
@@ -48,14 +49,21 @@ Independent QA rechecked the UI in Chromium at 390×844; details and limitations
 - **IR-WALK-03:** view changes move focus to the new screen heading (`#view-title`); QA verified opening a product with Enter.
 - **IR-WALK-04:** when a keyboard action removes the focused control (clear-search, simulated shop hold/arrive/pay), focus moves to the current/new heading. QA retested clear-search and status actions.
 - **IR-WALK-05:** fallback runs only after a previously focused control disappears; fresh load leaves focus on `<body>`. QA verified both cases.
-- QA reports 48/48 tests and passing checks for these findings plus QA-UI-01–04; this remains internal browser/automated evidence, not screen-reader validation or user testing. Mouse actions that remove a control may leave focus at `<body>` by design; see the QA handoff limitations.
+- The earlier QA handoff reports 48/48 tests and passes for those findings plus QA-UI-01–04; those results apply to that earlier UI version only, not the current seller/cooldown changes. No screen-reader validation or user testing was done.
 
 ## ยังไม่ทำ (planned)
-- ฝั่งร้านจริง (merchant app) — ตอนนี้มีแต่แผงจำลองในหน้าลูกค้า
-- persistence (state อยู่ใน memory, refresh แล้วหาย)
-- การแจ้งเตือน, QR จริง, payment จริง, หลายออเดอร์ต่อร้าน
-- หน้าแผนที่/ร้าน และการพอร์ตดีไซน์จาก prototype เดิม
-- ชุด mock listing ที่แยกจาก real listing จริง (ตอนนี้ทั้งแอปเป็น mock)
+- backend/API และฐานข้อมูลจริง; authentication/authorization ฝั่ง server; role ต่อผู้ใช้หลายคน/หลายอุปกรณ์
+- ระบบร้านจริงสำหรับจัดการ listing, orders และ stock ที่ซิงก์กับผู้ซื้อแบบ real-time
+- payment/QR/OTP/notification จริง และ operational tooling สำหรับ refund/dispute
+- การตรวจสอบร้าน, user/shop validation, accessibility audit, food-safety/legal/PDPA review
+- ผลกระทบ food-waste ที่วัดจากข้อมูลจริง; ห้ามอนุมานกิโลกรัมจากจำนวนออเดอร์อย่างเดียว
+
+## Deploy บน Vercel (static demo)
+
+- Project root: `work/app`
+- Framework preset: `Other`; build command ว่าง; output directory: `.`
+- ใช้ deployment แบบ preview/shareable demo; ไฟล์เป็น static HTML/CSS/JS ไม่มี build step
+- การ deploy ไม่เพิ่ม backend หรือแชร์ localStorage ข้าม browser; ทุกคนจะได้ข้อมูล mock แยกใน browser ของตัวเอง
 
 ## รัน
 ```bash
@@ -67,10 +75,11 @@ node scripts/demo-flow.mjs    # เดิน flow ตัวอย่างจร
 node scripts/qa-01-repro.mjs  # reproduction ของ QA-01 (exit 1 = ยังพบ defect)
 ```
 
-## ข้อจำกัดและนโยบายที่กำหนดสำหรับ internal review
-- UI เป็น DOM ฝั่ง client ล้วน ไม่มี auth/API — ทุกคนที่เปิดหน้าเป็น "ลูกค้า demo" คนเดียวกัน
-- Product & Evidence กำหนดค่าเริ่มต้นสำหรับ internal implementation แล้ว: active order/customer = 1, hold = 30 นาที (ไม่เกินเวลาปิดรับของ), no-show เป็นบันทึกเพื่อปฏิบัติการหลัง deadline โดยไม่มีบทลงโทษบัญชี ดู `../product/slice1-order-flow-decisions.md`
-- ค่าเหล่านี้เป็น assumptions ไม่ใช่ผล user validation; **QA-01 แก้แล้วและผ่านการทดสอบซ้ำอิสระ 27/27 (core)** — ส่วน UI slice 2 ผ่าน internal mock-UI review แบบมีข้อจำกัด และ QA-UI-01–04 ผ่าน retest; ไม่มี user test
-- ผู้ใช้ยกเลิกได้ก่อนถึงร้าน (requested/held) แต่ไม่ใช่หลังถึงร้าน; UI สื่อตามกฎนี้
-- ช่องความปลอดภัยในหน้าสินค้าเป็น **placeholders** เพื่อออกแบบหน้าจอ ไม่ผ่านการตรวจทานด้านอาหาร และห้ามใช้เดโมอาหารจริง
-- ห้ามตีความงานนี้ว่าเป็น backend concurrency-safe, payment จริง, food-safe หรือพร้อม pilot
+## ข้อจำกัดและนโยบายของ internal prototype
+- Buyer/seller role เป็นการเลือกบัญชีทดลองในเครื่อง ไม่ใช่ authentication; ไม่มี backend/API และ localStorage แก้ไขได้ผ่าน DevTools
+- state ใช้ได้เฉพาะ browser profile/origin เดียว ไม่รองรับหลายอุปกรณ์หรือหลายคนพร้อมกัน; จึงไม่ใช่ concurrency-safe marketplace
+- Product & Evidence: active order/customer = 1, hold = 30 นาที (ไม่เกินเวลาปิดรับ), missed-pickup cooldown = 30 นาทีจาก deadline. Cooldown มาจากความต้องการของ product owner แต่ยังไม่ผ่าน user/shop validation; ดู `../product/slice1-order-flow-decisions.md`
+- ลูกค้ายกเลิกได้ก่อนถึงร้าน (`requested`/`held`); หลังร้านยืนยัน ลูกค้าต้องมาถึงก่อน deadline; หากหมดเวลา reservation จะคืนและ buyer ถูกพักคำขอ 30 นาที
+- รายการ/ช่องความปลอดภัยอาหารเป็น placeholders ไม่ผ่านการตรวจทาน; ห้ามใช้เดโมนี้กับอาหารจริง
+- การยืนยันร้าน, “ชำระ”, pickup code และ stock เป็น simulation เท่านั้น; ไม่มี charge จริง
+- ไม่กล่าวอ้าง food-waste impact, food-safe, legal compliance, production readiness หรือ pilot readiness

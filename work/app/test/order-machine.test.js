@@ -38,6 +38,20 @@ test('request reserves stock and prices from the product record', () => {
   assert.equal(r.order.status, STATUS.REQUESTED);
 });
 
+test('request after shop cutoff is refused without reserving stock', () => {
+  const state = base();
+  const r = createRequest(state, {
+    orderId: 'late-request',
+    customerId: 'c1',
+    shopId: 's1',
+    items: [{ productId: 'p1', qty: 1 }],
+    now: 20 * 60 * MIN,
+  });
+  assert.equal(r.ok, false);
+  assert.equal(r.error, ERR.PICKUP_PASSED);
+  assert.equal(r.state.products.p1.reserved ?? 0, 0);
+});
+
 test('request fails atomically when any line is short', () => {
   const r = req(base(), [
     { productId: 'p1', qty: 2 },
@@ -326,4 +340,40 @@ test('expired hold never yields a no-show history entry', () => {
     s.orders.o1.history.map((h) => `${h.status}/${h.by}`),
     ['requested/customer', 'held/shop', 'expired/system'],
   );
+});
+
+test('late pickup sets a 30-minute cooldown and blocks new requests', () => {
+  let s = req(base({ cooldownMinutes: 30 }), [{ productId: 'p1', qty: 1 }]).state;
+  s = shopHold(s, 'o1', { now: 0 }).state;
+  const late = customerArrive(s, 'o1', { now: 30 * MIN + 1 });
+  assert.equal(late.error, ERR.HOLD_EXPIRED);
+  assert.equal(late.state.orders.o1.status, STATUS.EXPIRED);
+  assert.equal(late.state.customerCooldowns.c1, 60 * MIN);
+  assert.equal(available(late.state, 'p1'), 4);
+
+  const blocked = createRequest(late.state, {
+    orderId: 'o2', customerId: 'c1', shopId: 's1',
+    items: [{ productId: 'p1', qty: 1 }], now: 45 * MIN,
+  });
+  assert.equal(blocked.error, ERR.BUYER_COOLDOWN);
+  assert.equal(blocked.retryAt, 60 * MIN);
+  assert.equal(blocked.state.products.p1.reserved ?? 0, 0);
+
+  const allowed = createRequest(late.state, {
+    orderId: 'o3', customerId: 'c1', shopId: 's1',
+    items: [{ productId: 'p1', qty: 1 }], now: 60 * MIN,
+  });
+  assert.equal(allowed.ok, true, 'buyer may request again exactly when cooldown ends');
+});
+
+test('automatic expiry applies the same cooldown without penalizing other buyers', () => {
+  let s = req(base({ cooldownMinutes: 30 }), [{ productId: 'p1', qty: 1 }]).state;
+  s = shopHold(s, 'o1', { now: 0 }).state;
+  const expired = expireHolds(s, { now: 30 * MIN });
+  assert.equal(expired.state.customerCooldowns.c1, 60 * MIN);
+  const other = createRequest(expired.state, {
+    orderId: 'other', customerId: 'c2', shopId: 's1',
+    items: [{ productId: 'p1', qty: 1 }], now: 31 * MIN,
+  });
+  assert.equal(other.ok, true);
 });

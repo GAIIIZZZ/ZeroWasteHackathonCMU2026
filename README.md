@@ -1,21 +1,24 @@
-# TanKin (ทันกิ๋น) — v2 draft checkpoint
+# TanKin — demo1 buyer/seller prototype
 
-สถานะนี้เป็น **checkpoint สำหรับพัฒนาและสาธิตภายใน** รวม core และ UX/runbook fixes ที่ผ่าน internal QA; ไม่ใช่ stable release, production system หรือ pilot-ready product. ข้อมูลร้าน/สินค้าเป็น mock ทั้งหมด
+TanKin เป็น interactive prototype แบบ static สำหรับสาธิต buyer/seller flow ด้วยข้อมูล mock; มี local state ใน browser แต่ไม่มี backend/auth จริง ไม่ใช่ production/pilot หรือระบบทำธุรกรรมจริง. การเผยแพร่ demo1 บน Vercel ใช้ข้อมูลสังเคราะห์เท่านั้น.
 
 ## สิ่งที่ทำแล้ว
 
 - Core order-flow state machine: `requested → held → arrived → paid` พร้อม cancel, reject, expiry และ no-show
 - จอง/คืนสต็อก, ตรวจจำนวนสินค้ารวม, คิดยอดจาก catalog, hold deadline และ history log
-- Customer UI แบบ SPA 4 หน้าจอ: รายการ → รายละเอียด → ตะกร้า → สถานะออเดอร์ พร้อม mock merchant controls, TH/EN และ states หลัก
+- Buyer/seller local role UI: buyer ส่งคำขอ, seller ยืนยันก่อนเริ่ม hold, buyer บันทึกว่ามาถึง, seller ปิดการรับสินค้า/การชำระจำลอง
+- กติกา prototype: หนึ่งร้านต่อคำขอ, active order ต่อ buyer = 1, hold 30 นาที และ missed-pickup cooldown 30 นาทีจาก deadline
+- `localStorage` เก็บ orders/stock/cart/role ใน browser profile เดิมเพื่อให้ refresh แล้วยังอยู่ (ไม่มี sync ข้ามอุปกรณ์)
+- Buyer UI + Seller dashboard แบบ SPA พร้อม TH/EN และสถานะหลัก
 - แก้ QA-01: สินค้า ID ซ้ำในตะกร้าจะถูกรวมก่อนตรวจสต็อกและจอง
 - รายละเอียดการรันและข้อจำกัดอยู่ใน [`work/app/README.md`](work/app/README.md)
 
 ## ตรวจแล้ว
 
-- `cd work/app && npm test` — **48/48 tests ผ่าน**
-- `node scripts/qa-01-repro.mjs` — กรณีจองเกินสต็อกถูกปฏิเสธและไม่มี stock ค้างจอง
-- `node scripts/demo-flow.mjs` — flow จำลองเดินจนถึงสถานะจ่ายที่ร้านได้
-- Independent QA retest รายงานว่า QA-UI-01–04 และ IR-WALK-01–05 ผ่านใน mock UI ที่ viewport 390×844 แบบมีข้อจำกัด; ไม่มี user test หรือ screen-reader test
+- `cd work/app && npm test` — **58/58 tests ผ่านใน working tree ปัจจุบัน**
+- `node scripts/qa-01-repro.mjs` — duplicate request เกิน stock ถูกปฏิเสธและไม่เหลือ reservation
+- Local browser smoke ที่ 390×844 เดิน buyer request → seller confirm → buyer arrival → seller complete และอีกเส้นทางหมดเวลา/cooldown/reload ผ่าน; นี่ไม่ใช่ independent QA หรือ user testing
+- Independent QA ที่เคยรายงาน 48/48 tests เป็นเวอร์ชันก่อน role-system; final independent scoped review ของ working tree ปัจจุบันรัน 58/58 + QA-01 ผ่าน และไม่พบ finding ใหม่ใน scope ที่ตรวจ แต่ยังไม่ใช่ user test, full accessibility audit หรือการทดสอบ seller flow ทั้งหมดใน browser
 
 ## UX findings ที่แก้และ retest แล้ว
 
@@ -27,8 +30,8 @@
 
 ## ข้อจำกัด/งานค้าง
 
-- `work/product/slice1-order-flow-decisions.md` ยังเป็น draft; cap 1 ออเดอร์, hold 30 นาที และ no-show แบบไม่มีบทลงโทษเป็น assumptions ไม่ใช่ผล user/shop validation
-- ยังไม่มี backend, persistence, authentication, real merchant app, notifications, QR scanner/QR order จริง หรือ payment จริง
+- `work/product/slice1-order-flow-decisions.md` ระบุค่า prototype: cap 1 active order, hold 30 นาที และ cooldown 30 นาทีหลัง missed pickup; ยังไม่ใช่ user/shop-validated policy
+- มี localStorage persistence เฉพาะ browser profile เดิม แต่ยังไม่มี backend/API, authentication/authorization จริง, หลายผู้ใช้/หลายอุปกรณ์ หรือ real seller account
 - ยังไม่มี user validation, ผลลดขยะที่วัดจริง, food-safety certification หรือ legal/PDPA approval
 - ยังไม่ได้ทดสอบ screen reader, contrast measurement, 200% font scaling หรือให้เจ้าของภาษาภายนอกตรวจ
 - ใช้ mock safety fields เป็นข้อมูลอาหารจริงไม่ได้ และห้ามใช้ demo นี้รับ/ขาย/ส่งมอบอาหารจริง
@@ -37,7 +40,7 @@
 
 ## ขอบเขตการเดโม
 
-ใช้เฉพาะ localhost และข้อมูลสังเคราะห์ภายในทีมเท่านั้น ห้ามใช้ข้อมูล mock กับอาหารจริง ห้ามรับ/ขาย/ส่งมอบอาหารจริง หรืออ้างว่าเป็นระบบ production/pilot พร้อมใช้
+ใช้ localhost หรือ Vercel static demo URL กับข้อมูลสังเคราะห์เท่านั้น ห้ามใช้ข้อมูล mock กับอาหารจริง ห้ามรับ/ขาย/ส่งมอบอาหารจริง เก็บข้อมูลลูกค้าจริง หรืออ้างว่าเป็นระบบ production/pilot พร้อมใช้
 
 ## วิธีรันในเครื่อง
 

@@ -1,16 +1,19 @@
 /**
- * Customer-side store for the slice-2 UI. Thin layer over the core order
- * machine: owns the cart, the current order id, the language and the view.
- * No persistence, no network. Status: draft (internal UI only).
+ * Local buyer/seller demo store. Thin layer over the core order machine:
+ * owns the cart, role session, current order id, language and view.
+ * Browser demo store: localStorage persistence only; no backend or network.
+ * Status: internal prototype with local buyer/seller role switching.
  */
 import {
-  createState, createRequest, shopHold, customerArrive, payAtShop,
+  createState, createRequest, shopHold, shopReject, customerArrive, payAtShop,
   customerCancel, expireHolds, available, STATUS, ERR,
 } from '../core/order-machine.js';
 import { MOCK_CATALOG, MOCK_SHOPS, catalogById } from './catalog.js';
 
 export const ERR_CART_SHOP_CONFLICT = 'CART_SHOP_CONFLICT';
 export const ERR_CART_EMPTY_LOCAL = 'CART_EMPTY_LOCAL';
+export const ERR_ROLE_FORBIDDEN = 'ROLE_FORBIDDEN';
+export const DEMO_STORAGE_KEY = 'tankin-demo-system-v2';
 
 const MESSAGES = {
   [ERR.OUT_OF_STOCK]: { th: 'สินค้าไม่พอแล้ว มีคนอื่นจองไปก่อน', en: 'Not enough left — someone else reserved first' },
@@ -22,6 +25,8 @@ const MESSAGES = {
   [ERR.EMPTY_CART]: { th: 'ยังไม่มีสินค้าในตะกร้า', en: 'Your cart is empty' },
   [ERR.HOLD_EXPIRED]: { th: 'เลยเวลารับแล้ว ร้านคืนของให้คนอื่น', en: 'Hold expired — the shop released the items' },
   [ERR.HOLD_ACTIVE]: { th: 'ยังไม่ถึงเวลาที่ถือว่าไม่มารับ', en: 'The hold deadline has not passed yet' },
+  [ERR.BUYER_COOLDOWN]: { th: 'รับของช้าเกินเวลา พักการสั่งซื้อ 30 นาที', en: 'Late pickup: ordering is paused for 30 minutes' },
+  [ERR_ROLE_FORBIDDEN]: { th: 'บัญชีนี้ไม่มีสิทธิ์ทำรายการนี้', en: 'This demo role cannot perform that action' },
   [ERR.INVALID_TRANSITION]: { th: 'ขั้นตอนนี้ทำตอนนี้ไม่ได้', en: 'That step is not allowed right now' },
   [ERR.NOT_FOUND]: { th: 'ไม่พบรายการนี้', en: 'Not found' },
   [ERR_CART_SHOP_CONFLICT]: { th: 'ตะกร้ามีของจากอีกร้านอยู่ — เริ่มตะกร้าใหม่ก่อน', en: 'Your cart has items from another shop — start a new cart' },
@@ -33,20 +38,76 @@ export function messageFor(code, lang = 'th') {
   return m ? m[lang] ?? m.th : (lang === 'th' ? 'เกิดข้อผิดพลาด ลองใหม่อีกครั้ง' : 'Something went wrong, please try again');
 }
 
-export function createStore({ now = 0, lang = 'th', catalog = MOCK_CATALOG, shops = MOCK_SHOPS } = {}) {
+export function createStore({ now = 0, lang = 'th', catalog = MOCK_CATALOG, shops = MOCK_SHOPS, storage = null } = {}) {
   const products = Object.fromEntries(
     catalog.map((p) => [p.id, { shopId: p.shopId, name: p.name, price: p.price, stock: p.stock }]),
   );
-  return {
-    world: createState({ now, holdMinutes: 30, maxActivePerCustomer: 1, shops, products }),
-    cart: { shopId: null, qty: {} },       // productId -> qty, not yet reserved
+  const store = {
+    world: createState({ now, holdMinutes: 30, cooldownMinutes: 30, maxActivePerCustomer: 1, shops, products }),
+    clockStartedAt: Date.now() - now,
+    demoElapsedOffsetMs: 0,
+    cart: { shopId: null, qty: {} },
     orderId: null,
-    view: 'home',                          // home | product | cart | order
+    view: 'home',
     focusProductId: null,
     lang,
     lastError: null,
     seq: 1000,
+    session: null,
+    customerId: 'demo-buyer',
   };
+  const saved = loadDemoState(storage);
+  if (saved) {
+    store.world = saved.world;
+    store.world.holdMinutes ??= 30;
+    store.world.cooldownMinutes ??= 30;
+    store.world.maxActivePerCustomer ??= 1;
+    store.world.customerCooldowns ??= {};
+    store.clockStartedAt = saved.clockStartedAt ?? (Date.now() - (store.world.now ?? 0));
+    store.demoElapsedOffsetMs = saved.demoElapsedOffsetMs ?? 0;
+    store.cart = saved.cart ?? store.cart;
+    store.orderId = saved.orderId ?? null;
+    store.seq = saved.seq ?? store.seq;
+    store.lang = saved.lang ?? lang;
+    store.session = saved.session ?? null;
+    store.customerId = saved.customerId ?? store.session?.customerId ?? 'demo-buyer';
+    store.view = store.session?.role === 'seller' ? 'seller' : (store.orderId ? 'order' : 'home');
+  }
+  return store;
+}
+
+export function loadDemoState(storage) {
+  if (!storage?.getItem) return null;
+  try {
+    const raw = storage.getItem(DEMO_STORAGE_KEY);
+    if (!raw) return null;
+    const saved = JSON.parse(raw);
+    if (saved?.version !== 1 || !saved.world?.products || !saved.world?.orders) return null;
+    return saved;
+  } catch {
+    return null;
+  }
+}
+
+export function saveDemoState(store, storage) {
+  if (!storage?.setItem) return false;
+  try {
+    storage.setItem(DEMO_STORAGE_KEY, JSON.stringify({
+      version: 1,
+      world: store.world,
+      clockStartedAt: store.clockStartedAt,
+      demoElapsedOffsetMs: store.demoElapsedOffsetMs,
+      cart: store.cart,
+      orderId: store.orderId,
+      seq: store.seq,
+      lang: store.lang,
+      session: store.session,
+      customerId: store.customerId,
+    }));
+    return true;
+  } catch {
+    return false;
+  }
 }
 
 export function productView(store, productId) {
@@ -107,17 +168,18 @@ export function cartCount(store) {
 
 /** Build the request on top of the core machine; reserves stock on success. */
 export function placeRequest(store, now) {
+  if (store.session && store.session.role !== 'buyer') return { ok: false, error: ERR_ROLE_FORBIDDEN };
   const cart = cartSummary(store);
   if (cart.count === 0) return { ok: false, error: ERR_CART_EMPTY_LOCAL };
   const orderId = `TK-${++store.seq}`;
   const r = createRequest(store.world, {
     orderId,
-    customerId: 'demo-customer',
+    customerId: store.session?.customerId ?? store.customerId ?? 'demo-buyer',
     shopId: cart.shopId,
     items: cart.lines.map((l) => ({ productId: l.product.id, qty: l.qty })),
     now,
   });
-  if (!r.ok) return { ok: false, error: r.error };
+  if (!r.ok) return { ok: false, error: r.error, retryAt: r.retryAt };
   store.world = r.state;
   store.orderId = orderId;
   clearCart(store);
@@ -179,6 +241,98 @@ export function acknowledgeOrder(store) {
 
 export function isActive(status) {
   return status === STATUS.REQUESTED || status === STATUS.HELD || status === STATUS.ARRIVED;
+}
+
+export function demoLogin(store, role, shopId = 's1') {
+  if (role === 'buyer') {
+    store.session = { role: 'buyer', customerId: 'demo-buyer', displayName: 'ผู้ซื้อทดลอง' };
+    store.customerId = 'demo-buyer';
+    store.view = currentOrder(store) ? 'order' : 'home';
+    return { ok: true, session: store.session };
+  }
+  if (role === 'seller' && store.world.shops[shopId]) {
+    store.session = { role: 'seller', shopId, displayName: store.world.shops[shopId].name };
+    store.view = 'seller';
+    return { ok: true, session: store.session };
+  }
+  return { ok: false, error: ERR_ROLE_FORBIDDEN };
+}
+
+export function demoLogout(store) {
+  store.session = null;
+  store.view = 'login';
+  store.focusProductId = null;
+  return { ok: true };
+}
+
+export function buyerCooldownUntil(store, customerId = store.customerId) {
+  return store.world.customerCooldowns?.[customerId] ?? 0;
+}
+
+export function sellerOrders(store, shopId = store.session?.shopId) {
+  if (store.session?.role !== 'seller' || store.session.shopId !== shopId) return [];
+  return Object.values(store.world.orders)
+    .filter((order) => order.shopId === shopId)
+    .sort((a, b) => b.createdAt - a.createdAt);
+}
+
+function authorizeSellerOrder(store, shopId, orderId) {
+  if (store.session?.role !== 'seller' || store.session.shopId !== shopId) {
+    return { ok: false, error: ERR.NOT_FOUND };
+  }
+  const order = store.world.orders[orderId];
+  if (!order || order.shopId !== shopId) return { ok: false, error: ERR.NOT_FOUND };
+  return { ok: true, order };
+}
+
+function applySellerTransition(store, result) {
+  if (result.state) store.world = result.state;
+  return result;
+}
+
+export function sellerConfirmOrder(store, shopId, orderId, now) {
+  const access = authorizeSellerOrder(store, shopId, orderId);
+  if (!access.ok) return access;
+  return applySellerTransition(store, shopHold(store.world, orderId, { now }));
+}
+
+export function sellerRejectOrder(store, shopId, orderId, reason = 'shop_rejected', now) {
+  const access = authorizeSellerOrder(store, shopId, orderId);
+  if (!access.ok) return access;
+  return applySellerTransition(store, shopReject(store.world, orderId, { reason, now }));
+}
+
+export function buyerMarkArrived(store, now) {
+  if (store.session?.role !== 'buyer') return { ok: false, error: ERR_ROLE_FORBIDDEN };
+  const order = currentOrder(store);
+  if (!order) return { ok: false, error: ERR.NOT_FOUND };
+  const result = customerArrive(store.world, order.id, { now, by: 'customer' });
+  return applySellerTransition(store, result);
+}
+
+export function sellerMarkArrived(store, shopId, orderId, now) {
+  const access = authorizeSellerOrder(store, shopId, orderId);
+  if (!access.ok) return access;
+  return applySellerTransition(store, customerArrive(store.world, orderId, { now, by: 'shop' }));
+}
+
+export function sellerCompletePickup(store, shopId, orderId, now, method = 'cash') {
+  const access = authorizeSellerOrder(store, shopId, orderId);
+  if (!access.ok) return access;
+  return applySellerTransition(store, payAtShop(store.world, orderId, { now, method }));
+}
+
+export function updateShopStock(store, shopId, productId, stock) {
+  if (store.session?.role !== 'seller' || store.session.shopId !== shopId) {
+    return { ok: false, error: ERR.NOT_FOUND };
+  }
+  const product = store.world.products[productId];
+  if (!product || product.shopId !== shopId) return { ok: false, error: ERR.NOT_FOUND };
+  if (!Number.isInteger(stock) || stock < (product.reserved ?? 0)) {
+    return { ok: false, error: ERR.BAD_QUANTITY };
+  }
+  product.stock = stock;
+  return { ok: true, product };
 }
 
 export { STATUS, ERR };

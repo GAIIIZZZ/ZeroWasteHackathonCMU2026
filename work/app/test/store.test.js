@@ -5,6 +5,7 @@ import {
   simulateArrive, simulatePay, cancelOrder, refresh, acknowledgeOrder, listProducts,
   messageFor, ERR_CART_SHOP_CONFLICT, STATUS, ERR,
 } from '../src/app/store.js';
+import * as storeApi from '../src/app/store.js';
 
 const MIN = 60_000;
 
@@ -146,4 +147,102 @@ test('order carries a stable 4-digit pickup code for the shop', () => {
   const r = placeRequest(s, 0);
   assert.match(r.order.code, /^\d{4}$/);
   assert.equal(r.order.code, s.world.orders[r.order.id].code);
+});
+
+test('buyer request waits for seller confirmation before pickup is allowed', () => {
+  const s = createStore();
+  assert.equal(storeApi.demoLogin(s, 'buyer').ok, true);
+  addToCart(s, 'p1', 1);
+  const request = placeRequest(s, 0);
+  assert.equal(request.order.status, STATUS.REQUESTED);
+
+  storeApi.demoLogin(s, 'seller', 's1');
+  assert.equal(storeApi.sellerOrders(s, 's1')[0].status, STATUS.REQUESTED);
+  storeApi.demoLogin(s, 'buyer');
+  const tooEarly = storeApi.buyerMarkArrived(s, MIN);
+  assert.equal(tooEarly.error, ERR.INVALID_TRANSITION, 'pickup cannot happen before seller hold');
+
+  storeApi.demoLogin(s, 'seller', 's1');
+  assert.equal(storeApi.sellerConfirmOrder(s, 's1', request.order.id, MIN).ok, true);
+  assert.equal(s.world.orders[request.order.id].status, STATUS.HELD);
+  assert.equal(s.world.orders[request.order.id].holdExpiresAt, 31 * MIN);
+  storeApi.demoLogin(s, 'buyer');
+  assert.equal(storeApi.buyerMarkArrived(s, 2 * MIN).ok, true);
+  assert.equal(s.world.orders[request.order.id].history.at(-1).by, 'customer');
+  storeApi.demoLogin(s, 'seller', 's1');
+  assert.equal(storeApi.sellerCompletePickup(s, 's1', request.order.id, 3 * MIN).ok, true);
+  assert.equal(s.world.orders[request.order.id].status, STATUS.PAID);
+});
+
+test('seller rejection releases the request reservation', () => {
+  const s = createStore();
+  storeApi.demoLogin(s, 'buyer');
+  addToCart(s, 'p1', 1);
+  const request = placeRequest(s, 0);
+  storeApi.demoLogin(s, 'seller', 's1');
+
+  const rejected = storeApi.sellerRejectOrder(s, 's1', request.order.id, 'shop_rejected', MIN);
+  assert.equal(rejected.ok, true);
+  assert.equal(s.world.orders[request.order.id].status, STATUS.REJECTED);
+  assert.equal(s.world.products.p1.reserved, 0);
+  assert.equal(s.world.products.p1.stock, 4);
+});
+
+test('seller stock edits respect store ownership and cannot undercut reserved units', () => {
+  const s = createStore();
+  storeApi.demoLogin(s, 'buyer');
+  addToCart(s, 'p1', 2);
+  placeRequest(s, 0);
+  storeApi.demoLogin(s, 'seller', 's1');
+
+  const tooLow = storeApi.updateShopStock(s, 's1', 'p1', 1);
+  assert.equal(tooLow.ok, false);
+  assert.equal(tooLow.error, ERR.BAD_QUANTITY);
+  assert.equal(s.world.products.p1.stock, 4);
+
+  assert.equal(storeApi.updateShopStock(s, 's1', 'p1', 5).ok, true);
+  assert.equal(s.world.products.p1.stock, 5);
+  assert.equal(s.world.products.p1.reserved, 2);
+  assert.equal(storeApi.updateShopStock(s, 's2', 'p1', 6).error, ERR.NOT_FOUND);
+  assert.equal(s.world.products.p1.stock, 5);
+});
+
+test('seller cannot operate on another shop order', () => {
+  const s = createStore();
+  storeApi.demoLogin(s, 'buyer');
+  addToCart(s, 'p1', 1);
+  const request = placeRequest(s, 0);
+  storeApi.demoLogin(s, 'seller', 's2');
+  const result = storeApi.sellerConfirmOrder(s, 's2', request.order.id, MIN);
+  assert.equal(result.error, ERR.NOT_FOUND);
+  assert.equal(s.world.orders[request.order.id].status, STATUS.REQUESTED);
+});
+
+test('demo session, cart and orders persist across reload in the same browser', () => {
+  const values = new Map();
+  const storage = {
+    getItem: (key) => values.get(key) ?? null,
+    setItem: (key, value) => values.set(key, value),
+    removeItem: (key) => values.delete(key),
+  };
+  const first = createStore({ storage });
+  storeApi.demoLogin(first, 'buyer');
+  addToCart(first, 'p1', 2);
+  first.demoElapsedOffsetMs = 30 * MIN;
+  storeApi.saveDemoState(first, storage);
+
+  const reloaded = createStore({ storage });
+  assert.equal(reloaded.session.role, 'buyer');
+  assert.equal(reloaded.cart.qty.p1, 2);
+  assert.equal(reloaded.customerId, first.customerId);
+  assert.equal(reloaded.demoElapsedOffsetMs, 30 * MIN);
+
+  storeApi.demoLogin(reloaded, 'seller', 's1');
+  storeApi.saveDemoState(reloaded, storage);
+  const sellerReloaded = createStore({ storage });
+  assert.equal(sellerReloaded.session.role, 'seller');
+  assert.equal(sellerReloaded.session.shopId, 's1');
+  assert.equal(sellerReloaded.cart.qty.p1, 2);
+  assert.equal(sellerReloaded.clockStartedAt, first.clockStartedAt);
+  assert.equal(sellerReloaded.demoElapsedOffsetMs, first.demoElapsedOffsetMs);
 });

@@ -36,6 +36,7 @@ export const ERR = Object.freeze({
   HOLD_EXPIRED: 'HOLD_EXPIRED',
   HOLD_ACTIVE: 'HOLD_ACTIVE',
   TOO_MANY_ACTIVE: 'TOO_MANY_ACTIVE',
+  BUYER_COOLDOWN: 'BUYER_COOLDOWN',
   EMPTY_CART: 'EMPTY_CART',
   BAD_QUANTITY: 'BAD_QUANTITY',
   MULTI_SHOP: 'MULTI_SHOP',
@@ -47,7 +48,9 @@ export function createState(config = {}) {
   return {
     now: config.now ?? 0,
     holdMinutes: config.holdMinutes ?? 30,
+    cooldownMinutes: config.cooldownMinutes ?? 30,
     maxActivePerCustomer: config.maxActivePerCustomer ?? 1,
+    customerCooldowns: clone(config.customerCooldowns ?? {}),
     shops: clone(config.shops ?? {}),     // { [id]: { name, open, closesAt } }
     products: clone(config.products ?? {}), // { [id]: { shopId, name, price, stock } }
     orders: {},
@@ -92,6 +95,17 @@ function release(order, state) {
   }
 }
 
+/** Apply the configured purchase cooldown starting at the pickup deadline. */
+function applyLatePickupCooldown(order, state) {
+  if (!order.customerId || order.holdExpiresAt == null) return;
+  const until = order.holdExpiresAt + state.cooldownMinutes * 60_000;
+  state.customerCooldowns ??= {};
+  state.customerCooldowns[order.customerId] = Math.max(
+    state.customerCooldowns[order.customerId] ?? 0,
+    until,
+  );
+}
+
 /**
  * Merge repeated product IDs into one line so a cart cannot reserve the same
  * units twice (QA-01). Keeps first-seen order and sums quantities.
@@ -131,6 +145,8 @@ export function createRequest(state, { orderId, customerId, shopId, items, now, 
   const t = now ?? s.now;
   if (!orderId || s.orders[orderId]) return fail(s, ERR.INVALID_TRANSITION);
   if (!customerId) return fail(s, ERR.INVALID_TRANSITION);
+  const cooldownUntil = s.customerCooldowns?.[customerId] ?? 0;
+  if (t < cooldownUntil) return fail(s, ERR.BUYER_COOLDOWN, { retryAt: cooldownUntil });
 
   const activeCount = Object.values(s.orders).filter(
     (o) => o.customerId === customerId && ACTIVE.has(o.status),
@@ -141,6 +157,8 @@ export function createRequest(state, { orderId, customerId, shopId, items, now, 
   const merged = normaliseItems(items);
   const bad = checkLines(s, shopId, merged);
   if (bad) return fail(s, bad);
+  const pickupUntil = s.shops[shopId].closesAt;
+  if (pickupUntil != null && t >= pickupUntil) return fail(s, ERR.PICKUP_PASSED);
 
   const normalised = merged.map(({ productId, qty }) => {
     const p = s.products[productId];
@@ -248,6 +266,7 @@ export function expireHolds(state, { now }) {
   for (const o of Object.values(s.orders)) {
     if (o.status === STATUS.HELD && o.holdExpiresAt != null && t >= o.holdExpiresAt) {
       release(o, s);
+      applyLatePickupCooldown(o, s);
       o.status = STATUS.EXPIRED;
       o.closeReason = 'hold_timeout';
       o.history.push({ status: STATUS.EXPIRED, at: t, by: 'system', reason: 'hold_timeout' });
@@ -259,7 +278,7 @@ export function expireHolds(state, { now }) {
 }
 
 /** Shop scans the customer's code. Only a live, unexpired hold can arrive. */
-export function customerArrive(state, orderId, { now } = {}) {
+export function customerArrive(state, orderId, { now, by = 'shop' } = {}) {
   const s = clone(state);
   const o = getOrder(s, orderId);
   if (!o) return fail(s, ERR.NOT_FOUND);
@@ -267,6 +286,7 @@ export function customerArrive(state, orderId, { now } = {}) {
   const t = now ?? s.now;
   if (o.holdExpiresAt != null && t >= o.holdExpiresAt) {
     release(o, s);
+    applyLatePickupCooldown(o, s);
     o.status = STATUS.EXPIRED;
     o.closeReason = 'hold_timeout';
     o.history.push({ status: STATUS.EXPIRED, at: t, by: 'system', reason: 'hold_timeout' });
@@ -274,7 +294,7 @@ export function customerArrive(state, orderId, { now } = {}) {
   }
   o.status = STATUS.ARRIVED;
   o.arrivedAt = t;
-  o.history.push({ status: STATUS.ARRIVED, at: t, by: 'shop' });
+  o.history.push({ status: STATUS.ARRIVED, at: t, by });
   s.now = t;
   return ok(s, { order: o });
 }
@@ -314,6 +334,7 @@ export function markNoShow(state, orderId, { now } = {}) {
     return fail(s, ERR.HOLD_ACTIVE, { order: o });
   }
   release(o, s);
+  applyLatePickupCooldown(o, s);
   o.status = STATUS.NO_SHOW;
   o.closeReason = 'no_show';
   o.history.push({ status: STATUS.NO_SHOW, at: t, by: 'shop' });
