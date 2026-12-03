@@ -31,13 +31,13 @@ These are bounded implementation defaults for an internal prototype. Any real-wo
 
 - The initial QA report reproduced duplicate-line over-reservation. The builder normalized repeated product IDs before validation/reservation; the independent retest reports the exact repro now fails atomically with `OUT_OF_STOCK` and zero reserved units. See the fix and retest handoffs below.
 - Independent QA retest reports 27/27 core tests passing and pass with known limitations for the requested internal criteria AC 1, 2, 6, and 9. This remains internal verification, not user/shop/production validation or sign-off of every criterion.
-- Current source defaults to `maxActivePerCustomer = 1`, `holdMinutes = 30`, and a 30-minute purchase cooldown for the affected customer after expiry/no-show. The order cap and hold duration remain assumptions; the cooldown is an explicit prototype rule requested by the product owner, not validated account policy.
+- Current source defaults to `maxActivePerCustomer = 1`, `holdMinutes = 30`, and a 30-minute purchase cooldown for the affected customer after expiry/no-show. The order cap and hold duration remain assumptions; the cooldown is an explicit prototype rule requested by the product owner, not validated account policy. A separate local UI shortcut can clear the timer for presentation only and does not alter this rule.
 - Food-safety fields remain a separate release gate for any demo involving actual food: prepared/packed date-time with timezone; consume-by/use-by date-time; storage/handling instructions; allergen/ingredient disclosure with an explicit unknown state; pickup window and issue-report/contact route; responsible-shop attestation/update trace. These are QA & Risk recommendations, not a safety guarantee or legal-compliance finding. Until reviewed and approved by the responsible human, use clearly labelled mock listings only and do not serve real food through the demo.
 - No user validation, food-safety certification, legal review, real payment, backend persistence, or concurrency safety is established by this slice.
 
 ## Next steps
 
 1. UX & Builder: role-system iteration is implemented in the local working tree; do not treat it as a production auth/API or change policy values without product-owner approval.
-2. QA & Risk: final independent read-only review of the fixes is complete with no new findings in scope; remaining checks are full independent seller-flow browser QA, cutoff-boundary browser behavior, and broader accessibility checks.
+2. QA & Risk: the independent review covered demo1 before the new cooldown-skip shortcut; independently review that demo-only bypass before it is committed/deployed, and continue with full seller-flow browser, cutoff-boundary, and accessibility checks.
 3. Product & Evidence: keep order cap, hold duration, and requested cooldown marked as prototype policy until user/shop validation is possible; user validation remains outstanding.
 4. Human product owner: explicitly approve any real-food demonstration, external contact, production release, or pilot.

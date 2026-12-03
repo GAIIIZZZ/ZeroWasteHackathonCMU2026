@@ -174,6 +174,31 @@ test('buyer request waits for seller confirmation before pickup is allowed', () 
   assert.equal(s.world.orders[request.order.id].status, STATUS.PAID);
 });
 
+test('demo buyer can skip their cooldown for a presentation and request again', () => {
+  const s = createStore();
+  storeApi.demoLogin(s, 'buyer');
+  s.world.customerCooldowns['demo-buyer'] = 10 * MIN;
+  s.world.customerCooldowns['another-buyer'] = 10 * MIN;
+
+  const skipped = storeApi.demoSkipCooldown(s, 5 * MIN);
+  assert.equal(skipped.ok, true);
+  assert.equal(storeApi.buyerCooldownUntil(s, 'demo-buyer'), 5 * MIN);
+  assert.equal(storeApi.buyerCooldownUntil(s, 'another-buyer'), 10 * MIN);
+  addToCart(s, 'p1', 1);
+  assert.equal(placeRequest(s, 5 * MIN).ok, true);
+});
+
+test('seller role cannot clear a buyer cooldown', () => {
+  const s = createStore();
+  storeApi.demoLogin(s, 'seller', 's1');
+  s.world.customerCooldowns['demo-buyer'] = 10 * MIN;
+
+  const skipped = storeApi.demoSkipCooldown(s, 5 * MIN);
+  assert.equal(skipped.ok, false);
+  assert.equal(skipped.error, storeApi.ERR_ROLE_FORBIDDEN);
+  assert.equal(storeApi.buyerCooldownUntil(s, 'demo-buyer'), 10 * MIN);
+});
+
 test('seller rejection releases the request reservation', () => {
   const s = createStore();
   storeApi.demoLogin(s, 'buyer');

@@ -6,7 +6,7 @@ import {
   createStore, listProducts, productView, addToCart, cartSummary, cartCount,
   placeRequest, currentOrder, cancelOrder, refresh, acknowledgeOrder, messageFor, isActive,
   demoLogin, demoLogout, sellerOrders, sellerConfirmOrder, sellerRejectOrder,
-  sellerMarkArrived, buyerMarkArrived, sellerCompletePickup, updateShopStock, buyerCooldownUntil,
+  sellerMarkArrived, buyerMarkArrived, sellerCompletePickup, updateShopStock, buyerCooldownUntil, demoSkipCooldown,
   loadDemoState, saveDemoState, DEMO_STORAGE_KEY,
   STATUS, ERR,
 } from '../app/store.js';
@@ -122,6 +122,8 @@ const T = {
     buyerArrive: 'ฉันมาถึงร้านแล้ว',
     buyerCooldown: 'คุณมารับไม่ทันเวลา จึงพักการสั่งซื้อ 30 นาที',
     cooldownLeft: (m) => `เหลือเวลาพักการสั่งซื้อ ${m} นาที`,
+    skipCooldown: 'ข้ามเวลาพัก (เดโม)',
+    cooldownSkipped: 'ข้ามเวลาพักสำหรับเดโมแล้ว',
     sellerEmpty: 'ยังไม่มีคำขอจากลูกค้า',
     sellerShop: 'ร้านที่เข้าสู่ระบบ',
     stockLabel: 'คงเหลือ',
@@ -230,6 +232,8 @@ const T = {
     buyerArrive: 'I am at the shop',
     buyerCooldown: 'You missed pickup time. Ordering is paused for 30 minutes.',
     cooldownLeft: (m) => `${m} minutes left in your ordering pause`,
+    skipCooldown: 'Skip cooldown (demo)',
+    cooldownSkipped: 'Demo cooldown skipped',
     sellerEmpty: 'No customer requests yet',
     sellerShop: 'Signed-in shop',
     stockLabel: 'Available',
@@ -296,7 +300,7 @@ function stockChip(p) {
 function cooldownNotice() {
   const until = buyerCooldownUntil(s, s.customerId);
   const minutes = Math.ceil((until - now()) / 60_000);
-  return minutes > 0 ? `<div class="alert cooldown-alert" role="status">${esc(t('buyerCooldown'))} · ${esc(t('cooldownLeft')(minutes))}</div>` : '';
+  return minutes > 0 ? `<div class="alert cooldown-alert" role="status"><span>${esc(t('buyerCooldown'))} · ${esc(t('cooldownLeft')(minutes))}</span><button class="btn ghost sm" data-act="skipCooldown">${esc(t('skipCooldown'))}</button></div>` : '';
 }
 
 function home() {
@@ -508,6 +512,7 @@ function orderView() {
   return `${header(t('brand'), t('sub'))}
   <button class="back" data-act="home">${esc(t('back'))}</button>
   ${head}
+  ${[STATUS.EXPIRED, STATUS.NO_SHOW].includes(o.status) ? cooldownNotice() : ''}
   ${body}
   ${canCancel ? `<button class="btn danger" data-act="cancel" style="margin-top:12px">${esc(t('cancel'))}</button>` : ''}
   ${buyerAction}
@@ -657,6 +662,11 @@ document.addEventListener('click', (e) => {
     case 'viewOrder':
       if (s.session?.role === 'buyer') { s.view = 'order'; render(); }
       break;
+    case 'skipCooldown': {
+      const r = act(() => demoSkipCooldown(s, now()));
+      if (r.ok) toast(t('cooldownSkipped'));
+      break;
+    }
     case 'buyerArrive': act(() => buyerMarkArrived(s, now())); break;
     case 'sellerConfirm': act(() => sellerConfirmOrder(s, s.session?.shopId, v, now())); break;
     case 'sellerReject': act(() => sellerRejectOrder(s, s.session?.shopId, v, 'shop_rejected', now())); break;

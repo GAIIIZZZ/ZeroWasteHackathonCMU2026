@@ -22,16 +22,16 @@
 - Buyer: รายการ → รายละเอียด → ตะกร้า → สถานะออเดอร์; หนึ่งตะกร้า/คำขอใช้ได้ร้านเดียว และมี active order ได้ทีละหนึ่ง
 - Seller: dashboard แยก role สำหรับดูคำขอ, ยืนยัน/ปฏิเสธ, ปรับ mock stock และปิดการรับสินค้า
 - Buyer request จะรอ seller confirm; confirm จึงกันของและเริ่ม hold 30 นาที; buyer บันทึกว่ามาถึงก่อน seller ปิด order/ชำระจำลอง
-- เมื่อ hold หมดเวลา ระบบคืน reservation, ปิดออเดอร์และพักการซื้อของ buyer คนนั้น 30 นาที; ปุ่ม `+10 นาที` ใช้เร่งเวลาสำหรับ demo
+- เมื่อ hold หมดเวลา ระบบคืน reservation, ปิดออเดอร์และพักการซื้อของ buyer คนนั้น 30 นาที; ปุ่ม `+10 นาที` ใช้เร่งเวลา และปุ่ม `ข้ามเวลาพัก (เดโม)` ข้าม cooldown เพื่อสาธิตต่อทันที
 - `localStorage` เก็บ role session, order, cart, stock, clock origin และเวลาเร่ง demo เพื่อให้ hold/cooldown ยังถูกต้องหลัง refresh ใน browser เดิม; ไม่มี server/backend และไม่มี sync ข้ามอุปกรณ์
 - เวลาเปิดรับของของร้านเป็น mock schedule ผูกกับ clock origin (18/20 ชั่วโมง) ไม่มี daily reopen; เมื่อปิดแล้ว request ใหม่ถูกปฏิเสธ ให้ล้างข้อมูล demo เพื่อเริ่มรอบใหม่
 - ไทย/อังกฤษ; mock listing ติดป้ายข้อมูลตัวอย่างและ safety/allergen fields เป็น placeholders; keyboard focus/touch targets มี automated guards
 
 ### QA status (internal only)
-- **Current working tree: 58 automated tests pass** (`npm test`); seller reject/stock, buyer arrival permissions, clock offset persistence, and cutoff behavior have regression tests.
+- **Current working tree: 61 automated tests pass** (`npm test`); seller reject/stock, buyer arrival permissions, clock offset persistence, cutoff behavior, and demo cooldown bypass have regression tests.
 - `node scripts/qa-01-repro.mjs` returns `OUT_OF_STOCK` with zero reserved units for duplicate lines above stock.
-- Implementation-context local browser smoke at 390×844 covered buyer request → seller confirm → buyer arrival → seller pickup completion, seller rejection/stock edits, expiry cooldown and refresh persistence.
-- Final independent read-only QA reran the suite and repro, checked 390×844 width plus TH/EN payment simulation notes, and found no new issues in its reviewed scope. It did not independently browser-test the full seller journey, screen readers, or user workflows; no user testing is claimed.
+- Implementation-context browser smoke at 390×844 covered buyer request → seller confirm → buyer arrival → seller pickup completion, seller rejection/stock edits, expiry cooldown, refresh persistence, and the new demo-only cooldown skip (request became available immediately, no horizontal overflow).
+- Final independent read-only QA before the cooldown-skip addition reran the 58-test suite and repro, checked 390×844 width plus TH/EN payment simulation notes, and found no new issues in that earlier scope. The new cooldown shortcut has tests and implementation-context browser coverage, but no independent retest, screen-reader review, or user workflow testing.
 
 ## Previous UI QA iteration (before role-system addition)
 
@@ -79,6 +79,7 @@ node scripts/qa-01-repro.mjs  # reproduction ของ QA-01 (exit 1 = ยัง
 - Buyer/seller role เป็นการเลือกบัญชีทดลองในเครื่อง ไม่ใช่ authentication; ไม่มี backend/API และ localStorage แก้ไขได้ผ่าน DevTools
 - state ใช้ได้เฉพาะ browser profile/origin เดียว ไม่รองรับหลายอุปกรณ์หรือหลายคนพร้อมกัน; จึงไม่ใช่ concurrency-safe marketplace
 - Product & Evidence: active order/customer = 1, hold = 30 นาที (ไม่เกินเวลาปิดรับ), missed-pickup cooldown = 30 นาทีจาก deadline. Cooldown มาจากความต้องการของ product owner แต่ยังไม่ผ่าน user/shop validation; ดู `../product/slice1-order-flow-decisions.md`
+- `ข้ามเวลาพัก (เดโม)` เป็น shortcut สำหรับการนำเสนอใน browser เท่านั้น; ไม่ได้เปลี่ยนกฎ cooldown 30 นาทีและห้ามตีความเป็นนโยบาย production
 - ลูกค้ายกเลิกได้ก่อนถึงร้าน (`requested`/`held`); หลังร้านยืนยัน ลูกค้าต้องมาถึงก่อน deadline; หากหมดเวลา reservation จะคืนและ buyer ถูกพักคำขอ 30 นาที
 - รายการ/ช่องความปลอดภัยอาหารเป็น placeholders ไม่ผ่านการตรวจทาน; ห้ามใช้เดโมนี้กับอาหารจริง
 - การยืนยันร้าน, “ชำระ”, pickup code และ stock เป็น simulation เท่านั้น; ไม่มี charge จริง

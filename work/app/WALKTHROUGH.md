@@ -7,7 +7,7 @@
 
 ```bash
 cd work/app
-npm test            # ต้องได้ 58/58 ก่อน walkthrough ภายใน
+npm test            # ต้องได้ 61/61 ก่อน walkthrough ภายใน
 node scripts/serve.mjs
 # เปิด http://localhost:4173/ (แนะนำ DevTools device: 390 × 844)
 ```
@@ -28,8 +28,8 @@ Pre-flight checklist
 | 4 | seller กด “ยืนยันออเดอร์” แล้วเปลี่ยนกลับ buyer | สถานะ “ร้านกันของ”, pickup code และ hold countdown 30 นาที | stock ถูก reserve ใน state ตัวอย่างของ browser |
 | 5 | buyer กด “ฉันมาถึงร้านแล้ว”; สลับ seller | seller เห็น “ลูกค้ามาถึงแล้ว” และปุ่มปิดการรับสินค้า | เป็นการกดจำลอง ไม่ได้ยืนยันตำแหน่งจริง |
 | 6 | seller กด “ปิดการรับสินค้า” แล้วเปลี่ยนกลับ buyer | receipt ขอบคุณ; order เป็น `paid` | การรับของ/ชำระเป็น simulation ไม่มี charge |
-| 7 | รีเซ็ต demo ที่ role gate; ทำ request → seller confirm → buyer; กด `+10 นาที` สามครั้ง | order `expired`, reservation คืน, buyer เห็นพักคำขอ 30 นาที | เวลาถูกเร่งเพื่อสาธิต; cooldown เป็นกฎ prototype ยังไม่ผ่าน user/shop validation |
-| 8 | acknowledge expired order แล้วลองเพิ่มสินค้า/เปิด cart | banner ระบุเวลาพักและปุ่ม request ถูกปิด; refresh หน้าแล้ว cooldown ยังอยู่ | persistence อยู่ใน localStorage ของ browser เดิมเท่านั้น |
+| 7 | รีเซ็ต demo ที่ role gate; ทำ request → seller confirm → buyer; กด `+10 นาที` สามครั้ง | order `expired`, reservation คืน, buyer เห็นพักคำขอ 30 นาทีและมีปุ่ม “ข้ามเวลาพัก (เดโม)” | เวลาถูกเร่งเพื่อสาธิต; shortcut ข้าม cooldown เป็น demo-only ไม่เปลี่ยนนโยบาย 30 นาที |
+| 8 | ตรวจว่าคำขอใหม่ยังถูกปิด; กด “ข้ามเวลาพัก (เดโม)” แล้วเริ่มออเดอร์ใหม่ | ปุ่ม request ใช้ได้ทันทีหลังข้าม; refresh แล้วยังไม่กลับมาติด cooldown | persistence อยู่ใน localStorage ของ browser เดิมเท่านั้น; ปุ่มนี้ใช้เฉพาะการนำเสนอ |
 | 9 | เปลี่ยนภาษา TH/EN และดู inventory seller | labels เปลี่ยนภาษา; seller stock controls ปรับเฉพาะ mock stock | ไม่มี sync ข้ามอุปกรณ์หรือหลายคนพร้อมกัน |
 
 ถ้าต้องการเริ่มเส้นทางใหม่: กด “เปลี่ยนบทบาท” กลับ role gate → “ล้างข้อมูลเดโม” → ยืนยัน การล้างลบ state ตัวอย่างใน localStorage ของ browser นี้เท่านั้น

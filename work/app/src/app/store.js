@@ -269,6 +269,18 @@ export function buyerCooldownUntil(store, customerId = store.customerId) {
   return store.world.customerCooldowns?.[customerId] ?? 0;
 }
 
+/** Demo-only shortcut for presentation; only the local buyer role may clear its pause. */
+export function demoSkipCooldown(store, now) {
+  if (store.session?.role !== 'buyer') return { ok: false, error: ERR_ROLE_FORBIDDEN };
+  const customerId = store.session.customerId ?? store.customerId;
+  if (!customerId) return { ok: false, error: ERR_ROLE_FORBIDDEN };
+  const t = now ?? store.world.now ?? 0;
+  store.world.customerCooldowns ??= {};
+  store.world.customerCooldowns[customerId] = t;
+  store.world.now = Math.max(store.world.now ?? 0, t);
+  return { ok: true, cooldownUntil: t };
+}
+
 export function sellerOrders(store, shopId = store.session?.shopId) {
   if (store.session?.role !== 'seller' || store.session.shopId !== shopId) return [];
   return Object.values(store.world.orders)

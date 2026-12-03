@@ -77,6 +77,13 @@ test('buyer order screen clearly marks payment and pickup as simulated', () => {
   assert.ok(appSrc.includes("esc(t('buyerPaymentNote'))"), 'order screen must display the simulation note');
 });
 
+test('cooldown notice offers a clearly labeled demo-only skip action in both languages', () => {
+  assert.ok(appSrc.includes("skipCooldown: 'ข้ามเวลาพัก (เดโม)'"));
+  assert.ok(appSrc.includes("skipCooldown: 'Skip cooldown (demo)'"));
+  assert.ok(appSrc.includes('data-act="skipCooldown"'), 'cooldown bypass button is missing');
+  assert.ok(appSrc.includes("case 'skipCooldown':"), 'cooldown bypass handler is missing');
+});
+
 test('role-based demo has a buyer gate and a separate seller order desk', () => {
   assert.ok(appSrc.includes('function loginView('), 'buyer/seller role gate is missing');
   assert.ok(appSrc.includes('data-act="loginBuyer"'), 'buyer entry is missing');

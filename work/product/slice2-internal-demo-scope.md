@@ -3,7 +3,7 @@
 - Status: **demo1 static mock walkthrough** on branch `pond`; the product owner authorized commit/push and a Vercel demo deployment using synthetic data only. This is not a production release, pilot, user test, or functioning transaction system.
 - Decision owner: Product & Evidence
 - Evidence reviewed: slice-2 fix/retest handoffs and the latest IR-WALK-05 QA retest, especially `agents/handoffs/stage-4-qa-risk-ir-walk-05-retest-2026-12-03.md`.
-- Evidence status: current working tree has 58 automated tests passing, QA-01 repro passing, and implementation-context browser smoke for the full buyer/seller path, expiry cooldown, seller rejection/stock, and state persistence. A final independent read-only QA reran tests/repro and checked 390×844 layout plus payment copy in Thai/English; no new issues in reviewed scope. This is not user validation, full independent seller-flow browser QA, or broad accessibility conformance.
+- Evidence status: current working tree has 61 automated tests passing, QA-01 repro passing, and implementation-context browser smoke for the full buyer/seller path, expiry cooldown, seller rejection/stock, state persistence, and the newly added cooldown skip. The final independent read-only QA review was before that cooldown-skip addition (58/58); it does not cover the new shortcut. Current UI work remains non-user-tested and not broadly accessibility-reviewed.
 
 ## Allowed for this walkthrough
 
@@ -26,4 +26,4 @@ The product owner has authorized one Vercel static demo deployment for demo1 usi
 
 ## Decision
 
-**Internal-only, localhost, synthetic-data walkthrough: permitted within the boundaries above.** QA-UI-01–04 acceptance applies to the pre-role UI iteration with known limitations. A final independent read-only review of the current fixes found no new issue in its scope; it did not independently exercise the full seller flow in the browser or assistive technologies. This does not close broader accessibility, food-safety, product-validation, or release gates.
+**Internal-only, localhost, synthetic-data walkthrough: permitted within the boundaries above.** A final independent read-only review found no new issue before the demo cooldown-skip shortcut was added; the shortcut is covered by tests and implementation-context browser smoke only. This does not close broader accessibility, food-safety, product-validation, or release gates.
