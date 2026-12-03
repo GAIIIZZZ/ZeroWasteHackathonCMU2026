@@ -1,0 +1,1180 @@
+<svg width="1900" height="6190" viewBox="0 0 1900 6190" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="1900" height="6190" fill="white"/>
+<text x="50.0" y="56.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="30" font-weight="700" fill="#222" text-anchor="start">TanKin (ทันกิ๋น) — Mobile Wireframe v2</text>
+<text x="50.0" y="84.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="13" font-weight="400" fill="#555" text-anchor="start">Low-fidelity · grayscale · 38 screens · C = ลูกค้า/นักท่องเที่ยว · M = ร้านค้า · P = ไกด์/โรงแรม · Import SVG into Figma (text stays editable)</text>
+<g id="C01 SPLASH + LANGUAGE">
+<rect x="50.0" y="120.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="64.0" y="146.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">C01 · SPLASH + LANGUAGE</text>
+<rect x="66.0" y="206.0" width="288.0" height="150.0" rx="0" fill="#FAFAFA" stroke="#AAA" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="210.0" y="285.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#555" text-anchor="middle">[TanKin logo]</text>
+<text x="66.0" y="380.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">ทันกิ๋น TanKin</text>
+<text x="66.0" y="402.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="start">ของดีใกล้หมดเวลา ทันกินก่อนทิ้ง</text>
+<text x="66.0" y="449.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">เลือกภาษา / Language / 语言</text>
+<circle cx="72.0" cy="466.1" r="5" fill="#444" stroke="#444"/>
+<text x="84.0" y="470.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#222" text-anchor="start">ไทย</text>
+<circle cx="72.0" cy="486.1" r="5" fill="#FFF" stroke="#444"/>
+<text x="84.0" y="490.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#222" text-anchor="start">English</text>
+<circle cx="72.0" cy="506.1" r="5" fill="#FFF" stroke="#444"/>
+<text x="84.0" y="510.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#222" text-anchor="start">中文</text>
+<rect x="66.0" y="531.1" width="288.0" height="40.0" rx="0" fill="#E0E0E0" stroke="#444" stroke-width="1.5"/>
+<text x="210.0" y="555.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="middle">เริ่มต้น / Start</text>
+</g>
+<g id="C02 ONBOARDING 1/3">
+<rect x="420.0" y="120.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="434.0" y="146.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">C02 · ONBOARDING 1/3</text>
+<rect x="436.0" y="166.0" width="288.0" height="220.0" rx="0" fill="#FAFAFA" stroke="#AAA" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="580.0" y="280.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#555" text-anchor="middle">[ภาพแผนที่ + หมุดร้าน]</text>
+<text x="436.0" y="410.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">หาของลดใกล้คุณบนแผนที่</text>
+<text x="436.0" y="432.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="start">ร้านรอบตัวลงขายอาหารใกล้หมดอายุที่ยังกินได้ ราคาลดสูงสุด 70%</text>
+<text x="436.0" y="450.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="start">● ○ ○</text>
+<rect x="436.0" y="579.3" width="139.0" height="38.0" rx="0" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="505.5" y="602.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="middle">ข้าม</text>
+<rect x="585.0" y="579.3" width="139.0" height="38.0" rx="0" fill="#E0E0E0" stroke="#444" stroke-width="1"/>
+<text x="654.5" y="602.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="600" fill="#222" text-anchor="middle">ถัดไป →</text>
+</g>
+<g id="C03 ONBOARDING 2/3">
+<rect x="790.0" y="120.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="804.0" y="146.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">C03 · ONBOARDING 2/3</text>
+<rect x="806.0" y="166.0" width="288.0" height="220.0" rx="0" fill="#FAFAFA" stroke="#AAA" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="950.0" y="280.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#555" text-anchor="middle">[ภาพปุ่ม Request + ร้านกันของ]</text>
+<text x="806.0" y="410.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">กด Request แล้วรอร้านกันของ</text>
+<text x="806.0" y="432.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="start">ยังไม่ต้องจ่ายเงิน ร้านเช็กของจริงแล้วกด “กันของแล้ว” ให้ ร้านที่มี ⚡</text>
+<text x="806.0" y="446.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="start">ยืนยันทันที</text>
+<text x="806.0" y="465.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="start">○ ● ○</text>
+<rect x="806.0" y="565.8" width="139.0" height="38.0" rx="0" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="875.5" y="588.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="middle">ข้าม</text>
+<rect x="955.0" y="565.8" width="139.0" height="38.0" rx="0" fill="#E0E0E0" stroke="#444" stroke-width="1"/>
+<text x="1024.5" y="588.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="600" fill="#222" text-anchor="middle">ถัดไป →</text>
+</g>
+<g id="C04 ONBOARDING 3/3">
+<rect x="1160.0" y="120.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="1174.0" y="146.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">C04 · ONBOARDING 3/3</text>
+<rect x="1176.0" y="166.0" width="288.0" height="220.0" rx="0" fill="#FAFAFA" stroke="#AAA" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="1320.0" y="280.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#555" text-anchor="middle">[ภาพโชว์ QR ที่เคาน์เตอร์ + ถุงผ้า]</text>
+<text x="1176.0" y="410.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">โชว์ QR ให้ร้านสแกน แล้วจ่าย</text>
+<text x="1176.0" y="432.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="start">ดูของจริงก่อนจ่าย ผ่าน PromptPay / บัตร / Alipay+ หรือเงินสด</text>
+<text x="1176.0" y="446.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="start">นำถุงผ้าหรือภาชนะมาเองรับแต้ม Green Leaf 🍃</text>
+<text x="1176.0" y="465.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="start">○ ○ ●</text>
+<rect x="1176.0" y="551.8" width="288.0" height="40.0" rx="0" fill="#E0E0E0" stroke="#444" stroke-width="1.5"/>
+<text x="1320.0" y="575.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="middle">เริ่มใช้งาน</text>
+</g>
+<g id="C05 LOGIN · PHONE OTP">
+<rect x="1530.0" y="120.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="1544.0" y="146.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">C05 · LOGIN · PHONE OTP</text>
+<text x="1546.0" y="180.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">เข้าสู่ระบบ / สมัครสมาชิก</text>
+<text x="1546.0" y="200.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">ใช้เบอร์โทร 1 เบอร์ต่อ 1 บัญชี</text>
+<text x="1546.0" y="221.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">เบอร์โทรศัพท์</text>
+<rect x="1546.0" y="225.6" width="288.0" height="32.0" rx="0" fill="#F3F3F3" stroke="#999" stroke-width="1"/>
+<text x="1556.0" y="245.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#777" text-anchor="start">+66  08x-xxx-xxxx</text>
+<rect x="1546.0" y="265.6" width="288.0" height="40.0" rx="0" fill="#E0E0E0" stroke="#444" stroke-width="1.5"/>
+<text x="1690.0" y="289.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="middle">ขอรหัส OTP</text>
+<text x="1546.0" y="329.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="start">รหัส OTP 6 หลัก</text>
+<text x="1546.0" y="347.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start"></text>
+<rect x="1546.0" y="351.1" width="288.0" height="32.0" rx="0" fill="#F3F3F3" stroke="#999" stroke-width="1"/>
+<text x="1556.0" y="371.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#777" text-anchor="start">_  _  _  _  _  _</text>
+<text x="1546.0" y="399.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">ส่งรหัสอีกครั้งใน 0:45</text>
+<rect x="1546.0" y="407.4" width="288.0" height="40.0" rx="0" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1690.0" y="431.4" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="400" fill="#222" text-anchor="middle">ยืนยัน</text>
+<line x1="1546.0" y1="459.4" x2="1834.0" y2="459.4" stroke="#BBB"/>
+<text x="1546.0" y="475.9" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">หรือเชื่อมบัญชี (ยังต้องยืนยันเบอร์)</text>
+<rect x="1546.0" y="483.8" width="48.1" height="20.0" rx="10" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1570.0" y="497.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="middle">Google</text>
+<rect x="1600.1" y="483.8" width="43.2" height="20.0" rx="10" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1621.7" y="497.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="middle">Apple</text>
+<rect x="1649.3" y="483.8" width="41.0" height="20.0" rx="10" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1669.8" y="497.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="middle">LINE</text>
+<rect x="1546.0" y="511.8" width="288.0" height="4.0" rx="0" fill="none" stroke="none" stroke-width="1"/>
+<text x="1546.0" y="520.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#5A5A5A" text-anchor="start">※ บัญชีใหม่ Request ได้ทีละ 1 ออเดอร์ จนกว่าจะรับของสำเร็จครั้งแรก</text>
+</g>
+<g id="C06 TOURIST WEB APP">
+<rect x="50.0" y="850.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="64.0" y="876.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">C06 · TOURIST WEB APP</text>
+<rect x="252.0" y="866.0" width="30.0" height="18.0" rx="4" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="267.0" y="879.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="400" fill="#222" text-anchor="middle">TH</text>
+<rect x="286.0" y="866.0" width="30.0" height="18.0" rx="4" fill="#E0E0E0" stroke="#999" stroke-width="1"/>
+<text x="301.0" y="879.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="400" fill="#222" text-anchor="middle">EN</text>
+<rect x="320.0" y="866.0" width="30.0" height="18.0" rx="4" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="335.0" y="879.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="400" fill="#222" text-anchor="middle">中文</text>
+<text x="66.0" y="908.5" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">Opened from QR · no install needed</text>
+<rect x="66.0" y="916.3" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="76.0" y="934.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">Welcome, guest of Riverside Hotel 🏨</text>
+<text x="76.0" y="948.9" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">Deals near your hotel · Nimman area</text>
+<text x="66.0" y="980.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="400" fill="#222" text-anchor="start">Deals within 1 km</text>
+<rect x="66.0" y="989.2" width="288.0" height="72.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<rect x="74.0" y="997.2" width="54.0" height="56.0" rx="0" fill="#FAFAFA" stroke="#AAA" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="138.0" y="1007.7" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">Bread set ×4 · ฿59 (฿99)</text>
+<text x="138.0" y="1021.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">Ban Suan Bakery · 350 m · Pickup until 20:00 ·</text>
+<text x="138.0" y="1035.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">⚡ Ready now</text>
+<rect x="66.0" y="1069.2" width="288.0" height="72.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<rect x="74.0" y="1077.2" width="54.0" height="56.0" rx="0" fill="#FAFAFA" stroke="#AAA" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="138.0" y="1087.7" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">Fresh salad · ฿89 (฿129)</text>
+<text x="138.0" y="1101.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">Green Kitchen · 600 m · Pickup until 19:30</text>
+<rect x="66.0" y="1149.2" width="288.0" height="40.0" rx="0" fill="#E0E0E0" stroke="#444" stroke-width="1.5"/>
+<text x="210.0" y="1173.2" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="middle">Open map</text>
+<text x="66.0" y="1205.7" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">Sources: hotel / hostel QR · tour guide QR · discount-sticker QR ·</text>
+<text x="66.0" y="1218.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">LINE OA</text>
+<rect x="66.0" y="1225.9" width="288.0" height="4.0" rx="0" fill="none" stroke="none" stroke-width="1"/>
+<text x="66.0" y="1234.4" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#5A5A5A" text-anchor="start">※ Browse without account. Phone verification only when tapping</text>
+<text x="66.0" y="1246.7" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#5A5A5A" text-anchor="start">Request. Add to home screen = PWA</text>
+</g>
+<g id="C07 LOCATION SETUP">
+<rect x="420.0" y="850.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="434.0" y="876.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">C07 · LOCATION SETUP</text>
+<text x="436.0" y="910.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">ค้นหาดีลใกล้คุณ</text>
+<rect x="436.0" y="922.3" width="288.0" height="150.0" rx="0" fill="#FAFAFA" stroke="#AAA" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="580.0" y="1001.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#555" text-anchor="middle">[Map / GPS]</text>
+<rect x="436.0" y="1082.3" width="288.0" height="40.0" rx="0" fill="#E0E0E0" stroke="#444" stroke-width="1.5"/>
+<text x="580.0" y="1106.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="middle">อนุญาตใช้ตำแหน่ง</text>
+<text x="436.0" y="1139.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">หรือค้นหาที่อยู่ / ย่าน / โรงแรม</text>
+<rect x="436.0" y="1143.3" width="288.0" height="32.0" rx="0" fill="#F3F3F3" stroke="#999" stroke-width="1"/>
+<text x="446.0" y="1163.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#777" text-anchor="start">เช่น นิมมานฯ, คูเมือง</text>
+<text x="436.0" y="1192.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">รัศมีค้นหา</text>
+<rect x="436.0" y="1196.3" width="288.0" height="32.0" rx="0" fill="#F3F3F3" stroke="#999" stroke-width="1"/>
+<text x="446.0" y="1216.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#777" text-anchor="start">1 กม.</text>
+<text x="436.0" y="1249.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="start">แจ้งเตือนเมื่อมีดีลในรัศมีนี้</text>
+<rect x="688.0" y="1238.3" width="36.0" height="18.0" rx="9" fill="#444" stroke="#444" stroke-width="1"/>
+<circle cx="714.0" cy="1247.3" r="7" fill="#FFF" stroke="#444"/>
+</g>
+<g id="C08 HOME / EXPLORE">
+<rect x="790.0" y="850.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="804.0" y="876.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">C08 · HOME / EXPLORE</text>
+<rect x="992.0" y="866.0" width="30.0" height="18.0" rx="4" fill="#E0E0E0" stroke="#999" stroke-width="1"/>
+<text x="1007.0" y="879.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="400" fill="#222" text-anchor="middle">TH</text>
+<rect x="1026.0" y="866.0" width="30.0" height="18.0" rx="4" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1041.0" y="879.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="400" fill="#222" text-anchor="middle">EN</text>
+<rect x="1060.0" y="866.0" width="30.0" height="18.0" rx="4" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1075.0" y="879.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="400" fill="#222" text-anchor="middle">中文</text>
+<text x="806.0" y="904.5" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">📍 นิมมานเหมินท์ · 1 กม.</text>
+<text x="806.0" y="921.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start"></text>
+<rect x="806.0" y="925.3" width="288.0" height="32.0" rx="0" fill="#F3F3F3" stroke="#999" stroke-width="1"/>
+<text x="816.0" y="945.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#777" text-anchor="start">🔍 ค้นหาอาหารหรือร้านค้า</text>
+<rect x="806.0" y="965.3" width="48.1" height="20.0" rx="10" fill="#E0E0E0" stroke="#999" stroke-width="1"/>
+<text x="830.0" y="979.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="600" fill="#222" text-anchor="middle">ใกล้ฉัน</text>
+<rect x="860.1" y="965.3" width="48.2" height="20.0" rx="10" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="884.2" y="979.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="middle">เบเกอรี่</text>
+<rect x="914.3" y="965.3" width="43.2" height="20.0" rx="10" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="935.9" y="979.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="middle">ของสด</text>
+<rect x="963.5" y="965.3" width="43.2" height="20.0" rx="10" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="985.1" y="979.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="middle">ฮาลาล</text>
+<rect x="1012.7" y="965.3" width="48.2" height="20.0" rx="10" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1036.8" y="979.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="middle">มังสวิรัติ</text>
+<rect x="806.0" y="991.3" width="50.6" height="20.0" rx="10" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="831.3" y="1005.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="middle">⚡ รับทันที</text>
+<rect x="862.6" y="991.3" width="55.6" height="20.0" rx="10" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="890.4" y="1005.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="middle">⚙ ตัวกรอง</text>
+<rect x="806.0" y="1019.3" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="816.0" y="1037.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">🔥 Last Call · แต้ม x2</text>
+<text x="816.0" y="1051.9" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">ของใกล้ปิดร้าน 6 รายการ · หมดเขต 20:00</text>
+<text x="806.0" y="1083.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="400" fill="#222" text-anchor="start">ดีลใกล้คุณ</text>
+<rect x="806.0" y="1092.2" width="288.0" height="72.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<rect x="814.0" y="1100.2" width="54.0" height="56.0" rx="0" fill="#FAFAFA" stroke="#AAA" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="878.0" y="1110.7" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">ขนมปังรวม 4 ชิ้น · ฿59 (฿99)</text>
+<text x="878.0" y="1124.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">บ้านขนมสวน · 0.8 กม. · ⚡ รับทันที</text>
+<text x="878.0" y="1138.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">ควรบริโภคก่อน 20 มิ.ย. · รับถึง 20:00 · เหลือ 3</text>
+<rect x="806.0" y="1172.2" width="288.0" height="72.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<rect x="814.0" y="1180.2" width="54.0" height="56.0" rx="0" fill="#FAFAFA" stroke="#AAA" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="878.0" y="1190.7" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">สลัดผักพร้อมทาน · ฿89 (฿129)</text>
+<text x="878.0" y="1204.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">Green Kitchen · 1.2 กม. · ปกติยืนยันใน 5 นาที</text>
+<text x="878.0" y="1218.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">รับถึง 19:30 · เหลือ 2</text>
+<line x1="792.0" y1="1464.0" x2="1108.0" y2="1464.0" stroke="#999"/>
+<rect x="814.0" y="1472.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="822.0" y="1500.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">หน้าแรก</text>
+<rect x="878.0" y="1472.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="886.0" y="1500.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">แผนที่</text>
+<rect x="942.0" y="1472.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="950.0" y="1500.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">ออเดอร์</text>
+<rect x="1006.0" y="1472.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1014.0" y="1500.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">ภารกิจ</text>
+<rect x="1070.0" y="1472.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1078.0" y="1500.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">โปรไฟล์</text>
+</g>
+<g id="C09 FILTERS">
+<rect x="1160.0" y="850.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="1174.0" y="876.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">C09 · FILTERS</text>
+<text x="1176.0" y="910.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">ตัวกรอง</text>
+<text x="1176.0" y="932.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="start">ประเภทอาหาร</text>
+<rect x="1176.0" y="940.8" width="53.1" height="20.0" rx="10" fill="#E0E0E0" stroke="#999" stroke-width="1"/>
+<text x="1202.5" y="954.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="600" fill="#222" text-anchor="middle">เบเกอรี่</text>
+<rect x="1235.1" y="940.8" width="43.2" height="20.0" rx="10" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1256.7" y="954.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="middle">ของสด</text>
+<rect x="1284.3" y="940.8" width="78.5" height="20.0" rx="10" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1323.5" y="954.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="middle">อาหารพร้อมทาน</text>
+<rect x="1368.8" y="940.8" width="53.3" height="20.0" rx="10" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1395.4" y="954.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="middle">เครื่องดื่ม</text>
+<rect x="1176.0" y="966.8" width="48.2" height="20.0" rx="10" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1200.1" y="980.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="middle">ของแห้ง</text>
+<text x="1176.0" y="1004.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="start">อาหารพิเศษ</text>
+<rect x="1176.0" y="1016.3" width="11.0" height="11.0" rx="0" fill="#444" stroke="#444" stroke-width="1"/>
+<text x="1194.0" y="1026.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#222" text-anchor="start">ฮาลาล</text>
+<rect x="1176.0" y="1036.3" width="11.0" height="11.0" rx="0" fill="#FFF" stroke="#444" stroke-width="1"/>
+<text x="1194.0" y="1046.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#222" text-anchor="start">มังสวิรัติ / วีแกน</text>
+<rect x="1176.0" y="1056.3" width="11.0" height="11.0" rx="0" fill="#FFF" stroke="#444" stroke-width="1"/>
+<text x="1194.0" y="1066.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#222" text-anchor="start">ไม่มีถั่ว / นม / กลูเตน (แพ้อาหาร)</text>
+<text x="1176.0" y="1087.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="start">ระยะทาง</text>
+<rect x="1176.0" y="1095.8" width="45.0" height="20.0" rx="10" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1198.5" y="1109.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="middle">500 ม.</text>
+<rect x="1227.0" y="1095.8" width="45.2" height="20.0" rx="10" fill="#E0E0E0" stroke="#999" stroke-width="1"/>
+<text x="1249.6" y="1109.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="600" fill="#222" text-anchor="middle">1 กม.</text>
+<rect x="1278.2" y="1095.8" width="40.3" height="20.0" rx="10" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1298.3" y="1109.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="middle">3 กม.</text>
+<rect x="1324.5" y="1095.8" width="40.3" height="20.0" rx="10" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1344.7" y="1109.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="middle">5 กม.</text>
+<text x="1176.0" y="1133.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="start">ช่วงเวลารับของ</text>
+<rect x="1176.0" y="1142.3" width="43.0" height="20.0" rx="10" fill="#E0E0E0" stroke="#999" stroke-width="1"/>
+<text x="1197.5" y="1156.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="600" fill="#222" text-anchor="middle">ตอนนี้</text>
+<rect x="1225.0" y="1142.3" width="68.0" height="20.0" rx="10" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1259.0" y="1156.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="middle">ภายใน 1 ชม.</text>
+<rect x="1299.1" y="1142.3" width="38.2" height="20.0" rx="10" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1318.1" y="1156.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="middle">เย็นนี้</text>
+<text x="1176.0" y="1180.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="start">ราคา: ฿0 – ฿200</text>
+<text x="1176.0" y="1201.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="start">เฉพาะร้าน ⚡ พร้อมรับทันที</text>
+<rect x="1428.0" y="1190.8" width="36.0" height="18.0" rx="9" fill="#DDD" stroke="#444" stroke-width="1"/>
+<circle cx="1437.0" cy="1199.8" r="7" fill="#FFF" stroke="#444"/>
+<rect x="1176.0" y="1212.8" width="139.0" height="38.0" rx="0" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1245.5" y="1235.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="middle">ล้าง</text>
+<rect x="1325.0" y="1212.8" width="139.0" height="38.0" rx="0" fill="#E0E0E0" stroke="#444" stroke-width="1"/>
+<text x="1394.5" y="1235.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="600" fill="#222" text-anchor="middle">แสดง 12 ดีล</text>
+</g>
+<g id="C10 MAP VIEW">
+<rect x="1530.0" y="850.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="1544.0" y="876.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">C10 · MAP VIEW</text>
+<text x="1546.0" y="905.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start"></text>
+<rect x="1546.0" y="909.0" width="288.0" height="32.0" rx="0" fill="#F3F3F3" stroke="#999" stroke-width="1"/>
+<text x="1556.0" y="929.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#777" text-anchor="start">🔍 ค้นหาในแผนที่</text>
+<rect x="1546.0" y="949.0" width="48.1" height="20.0" rx="10" fill="#E0E0E0" stroke="#999" stroke-width="1"/>
+<text x="1570.0" y="963.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="600" fill="#222" text-anchor="middle">ใกล้ฉัน</text>
+<rect x="1600.1" y="949.0" width="48.2" height="20.0" rx="10" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1624.2" y="963.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="middle">เบเกอรี่</text>
+<rect x="1654.3" y="949.0" width="43.2" height="20.0" rx="10" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1675.9" y="963.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="middle">ฮาลาล</text>
+<rect x="1703.5" y="949.0" width="22.9" height="20.0" rx="10" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1714.9" y="963.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="middle">⚡</text>
+<rect x="1546.0" y="977.0" width="288.0" height="230.0" rx="0" fill="#FAFAFA" stroke="#AAA" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="1554.0" y="991.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">[Map · Leaflet + OpenStreetMap]</text>
+<circle cx="1603.6" cy="1046.0" r="5" fill="#222" stroke="#222"/>
+<text x="1611.6" y="1050.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="600" fill="#222" text-anchor="start">⚡฿59</text>
+<circle cx="1718.8" cy="1034.5" r="5" fill="#222" stroke="#222"/>
+<text x="1726.8" y="1038.5" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="600" fill="#222" text-anchor="start">฿89</text>
+<circle cx="1675.6" cy="1115.0" r="5" fill="#222" stroke="#222"/>
+<text x="1683.6" y="1119.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="600" fill="#222" text-anchor="start">฿45</text>
+<circle cx="1762.0" cy="1138.0" r="5" fill="#222" stroke="#222"/>
+<text x="1770.0" y="1142.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="600" fill="#222" text-anchor="start">฿120</text>
+<rect x="1546.0" y="1217.0" width="288.0" height="72.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<rect x="1554.0" y="1225.0" width="54.0" height="56.0" rx="0" fill="#FAFAFA" stroke="#AAA" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="1618.0" y="1235.5" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">บ้านขนมสวน · 0.8 กม. ✔ ยืนยันตัวตนแล้ว</text>
+<text x="1618.0" y="1249.5" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">3 ดีล · ⚡ รับทันที · ปกติยืนยันใน 2 นาที</text>
+<rect x="1546.0" y="1297.0" width="139.0" height="38.0" rx="0" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1615.5" y="1320.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="middle">ดูร้าน</text>
+<rect x="1695.0" y="1297.0" width="139.0" height="38.0" rx="0" fill="#E0E0E0" stroke="#444" stroke-width="1"/>
+<text x="1764.5" y="1320.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="600" fill="#222" text-anchor="middle">🧭 นำทาง</text>
+<rect x="1546.0" y="1343.0" width="288.0" height="4.0" rx="0" fill="none" stroke="none" stroke-width="1"/>
+<text x="1546.0" y="1351.5" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#5A5A5A" text-anchor="start">※ ร้านที่ตอบเร็วและร้านขยะน้อยขึ้นก่อน · นำทางเปิด Google/Apple Maps</text>
+<line x1="1532.0" y1="1464.0" x2="1848.0" y2="1464.0" stroke="#999"/>
+<rect x="1554.0" y="1472.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1562.0" y="1500.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">หน้าแรก</text>
+<rect x="1618.0" y="1472.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1626.0" y="1500.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">แผนที่</text>
+<rect x="1682.0" y="1472.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1690.0" y="1500.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">ออเดอร์</text>
+<rect x="1746.0" y="1472.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1754.0" y="1500.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">ภารกิจ</text>
+<rect x="1810.0" y="1472.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1818.0" y="1500.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">โปรไฟล์</text>
+</g>
+<g id="C11 PRODUCT DETAIL">
+<rect x="50.0" y="1580.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="64.0" y="1606.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">C11 · PRODUCT DETAIL</text>
+<rect x="66.0" y="1626.0" width="288.0" height="130.0" rx="0" fill="#FAFAFA" stroke="#AAA" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="210.0" y="1695.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#555" text-anchor="middle">[รูปจริงจากร้าน 1/3]</text>
+<text x="66.0" y="1780.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">ขนมปังรวม 4 ชิ้น</text>
+<text x="66.0" y="1800.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">บ้านขนมสวน · ✔ ร้านยืนยันตัวตนแล้ว · ★ 4.8</text>
+<text x="66.0" y="1820.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="12" font-weight="400" fill="#222" text-anchor="start">฿59  (฿99)  ลด 40%</text>
+<rect x="66.0" y="1830.0" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="76.0" y="1848.5" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">ควรบริโภคก่อน 20 มิ.ย. 18:00</text>
+<text x="76.0" y="1862.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">เก็บในที่แห้งและเย็น</text>
+<text x="66.0" y="1894.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#555" text-anchor="start">เหลือ</text>
+<text x="354.0" y="1894.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="600" fill="#222" text-anchor="end">3 ชิ้น</text>
+<text x="66.0" y="1912.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#555" text-anchor="start">ช่วงเวลารับของ</text>
+<text x="354.0" y="1912.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="600" fill="#222" text-anchor="end">17:00 – 20:00</text>
+<text x="66.0" y="1930.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#555" text-anchor="start">ราคาลดอัตโนมัติ</text>
+<text x="354.0" y="1930.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="600" fill="#222" text-anchor="end">19:00 → ฿45</text>
+<rect x="66.0" y="1937.0" width="50.6" height="20.0" rx="10" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="91.3" y="1951.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="middle">⚡ รับทันที</text>
+<rect x="122.6" y="1937.0" width="85.0" height="20.0" rx="10" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="165.1" y="1951.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="middle">🔥 Last Call x2</text>
+<rect x="213.5" y="1937.0" width="119.9" height="20.0" rx="10" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="273.5" y="1951.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="middle">🍃 นำถุงมา = แต้ม+ของแถม</text>
+<text x="66.0" y="1973.5" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">ส่วนประกอบ: แป้งสาลี นม ไข่ · สารก่อภูมิแพ้: กลูเตน นม ไข่</text>
+<text x="66.0" y="1991.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="start">จำนวน  [–] 1 [+]</text>
+<rect x="66.0" y="1999.8" width="288.0" height="40.0" rx="0" fill="#E0E0E0" stroke="#444" stroke-width="1.5"/>
+<text x="210.0" y="2023.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="middle">ใส่ตะกร้า · ฿59</text>
+</g>
+<g id="C12 STORE PROFILE">
+<rect x="420.0" y="1580.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="434.0" y="1606.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">C12 · STORE PROFILE</text>
+<rect x="436.0" y="1626.0" width="288.0" height="80.0" rx="0" fill="#FAFAFA" stroke="#AAA" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="580.0" y="1670.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#555" text-anchor="middle">[ภาพหน้าร้าน]</text>
+<text x="436.0" y="1730.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">บ้านขนมสวน</text>
+<text x="436.0" y="1750.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">✔ ยืนยันตัวตนแล้ว · ★ 4.8 · เปิดถึง 20:00 · 0.8 กม.</text>
+<rect x="436.0" y="1758.6" width="85.9" height="20.0" rx="10" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="478.9" y="1772.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="middle">⚡ ร้านพร้อมรับทันที</text>
+<rect x="527.9" y="1758.6" width="107.3" height="20.0" rx="10" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="581.5" y="1772.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="middle">🌱 ร้าน Plastic-Free</text>
+<rect x="436.0" y="1784.6" width="105.1" height="20.0" rx="10" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="488.6" y="1798.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="middle">🏆 ร้านขยะน้อยสัปดาห์นี้</text>
+<text x="436.0" y="1823.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#555" text-anchor="start">ปกติยืนยันภายใน</text>
+<text x="724.0" y="1823.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="600" fill="#222" text-anchor="end">2 นาที</text>
+<rect x="436.0" y="1830.6" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="446.0" y="1849.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">🍃 นำถุงผ้า/ภาชนะมาเอง</text>
+<text x="446.0" y="1863.2" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">รับคุกกี้ 1 ชิ้นฟรี (ร้านเป็นผู้ให้)</text>
+<rect x="436.0" y="1883.6" width="139.0" height="38.0" rx="0" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="505.5" y="1906.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="middle">♡ ร้านโปรด</text>
+<rect x="585.0" y="1883.6" width="139.0" height="38.0" rx="0" fill="#E0E0E0" stroke="#444" stroke-width="1"/>
+<text x="654.5" y="1906.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="600" fill="#222" text-anchor="middle">🧭 นำทาง</text>
+<text x="436.0" y="1940.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="400" fill="#222" text-anchor="start">ดีลทั้งหมด · 3 รายการ</text>
+<rect x="436.0" y="1949.5" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="446.0" y="1968.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">ขนมปังรวม 4 ชิ้น · ฿59</text>
+<text x="446.0" y="1982.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">รับถึง 20:00 · เหลือ 3</text>
+<rect x="436.0" y="2002.5" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="446.0" y="2021.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">ครัวซองต์ 2 ชิ้น · ฿49</text>
+<text x="446.0" y="2035.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">รับถึง 20:00 · เหลือ 1</text>
+</g>
+<g id="C13 CART (1 SHOP PER ORDER)">
+<rect x="790.0" y="1580.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="804.0" y="1606.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">C13 · CART (1 SHOP PER ORDER)</text>
+<text x="806.0" y="1640.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">ตะกร้าของคุณ</text>
+<text x="806.0" y="1660.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">บ้านขนมสวน · 1 ร้านต่อ 1 ออเดอร์</text>
+<rect x="806.0" y="1668.6" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="816.0" y="1687.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">ขนมปังรวม 4 ชิ้น</text>
+<text x="816.0" y="1701.2" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">1 × ฿59  [–] 1 [+]  ลบ</text>
+<rect x="806.0" y="1721.6" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="816.0" y="1740.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">ครัวซองต์ 2 ชิ้น</text>
+<text x="816.0" y="1754.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">1 × ฿49  [–] 1 [+]  ลบ</text>
+<text x="806.0" y="1785.5" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#555" text-anchor="start">วิธีรับ</text>
+<text x="1094.0" y="1785.5" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="600" fill="#222" text-anchor="end">รับเองที่ร้าน</text>
+<text x="806.0" y="1803.5" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#555" text-anchor="start">ช่วงเวลารับ</text>
+<text x="1094.0" y="1803.5" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="600" fill="#222" text-anchor="end">ถึง 20:00</text>
+<text x="806.0" y="1821.5" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#555" text-anchor="start">ชำระเงิน</text>
+<text x="1094.0" y="1821.5" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="600" fill="#222" text-anchor="end">ที่ร้าน หลังเห็นของ</text>
+<line x1="806.0" y1="1832.5" x2="1094.0" y2="1832.5" stroke="#BBB"/>
+<text x="806.0" y="1851.5" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#555" text-anchor="start">ยอดรวม</text>
+<text x="1094.0" y="1851.5" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="600" fill="#222" text-anchor="end">฿108</text>
+<rect x="806.0" y="1858.5" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="816.0" y="1877.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">🍃 อย่าลืมนำถุงผ้า/ภาชนะมา</text>
+<text x="816.0" y="1891.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">รับแต้ม Green Leaf + ของแถมจากร้าน</text>
+<rect x="806.0" y="1911.5" width="288.0" height="40.0" rx="0" fill="#E0E0E0" stroke="#444" stroke-width="1.5"/>
+<text x="950.0" y="1935.5" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="middle">Request</text>
+<rect x="806.0" y="1959.5" width="288.0" height="4.0" rx="0" fill="none" stroke="none" stroke-width="1"/>
+<text x="806.0" y="1968.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#5A5A5A" text-anchor="start">※ กด Request ยังไม่ต้องจ่าย · ยกเลิกได้ทุกเมื่อ ไม่มีค่าใช้จ่าย</text>
+<rect x="806.0" y="1975.8" width="288.0" height="4.0" rx="0" fill="none" stroke="none" stroke-width="1"/>
+<text x="806.0" y="1984.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#5A5A5A" text-anchor="start">※ เพิ่มของร้านอื่น → ถามว่าจะล้างตะกร้าเดิมไหม</text>
+</g>
+<g id="C14 ORDER STATUS · WAITING">
+<rect x="1160.0" y="1580.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="1174.0" y="1606.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">C14 · ORDER STATUS · WAITING</text>
+<text x="1176.0" y="1640.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">ออเดอร์ #FD-2049</text>
+<line x1="1182.0" y1="1660.3" x2="1458.0" y2="1660.3" stroke="#999"/>
+<circle cx="1183.0" cy="1660.3" r="7" fill="#444" stroke="#444"/>
+<text x="1176.0" y="1680.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="600" fill="#222" text-anchor="start">Request</text>
+<circle cx="1272.0" cy="1660.3" r="7" fill="#FFF" stroke="#444"/>
+<text x="1272.0" y="1680.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="400" fill="#222" text-anchor="middle">กันของ</text>
+<text x="1272.0" y="1691.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="400" fill="#222" text-anchor="middle">แล้ว</text>
+<circle cx="1368.0" cy="1660.3" r="7" fill="#FFF" stroke="#444"/>
+<text x="1368.0" y="1680.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="400" fill="#222" text-anchor="middle">ที่ร้าน</text>
+<circle cx="1457.0" cy="1660.3" r="7" fill="#FFF" stroke="#444"/>
+<text x="1464.0" y="1680.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="400" fill="#222" text-anchor="end">จ่ายแล้ว</text>
+<rect x="1176.0" y="1702.3" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="1186.0" y="1720.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">⏳ รอร้านกันของ</text>
+<text x="1186.0" y="1734.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">บ้านขนมสวน ปกติยืนยันภายใน 2 นาที</text>
+<text x="1176.0" y="1765.2" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="start">เดินไปก่อนได้เลย เราจะแจ้งเตือนเมื่อร้านกันของแล้ว</text>
+<text x="1176.0" y="1784.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#555" text-anchor="start">ระยะทาง</text>
+<text x="1464.0" y="1784.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="600" fill="#222" text-anchor="end">0.8 กม. · เดิน 10 นาที</text>
+<text x="1176.0" y="1802.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#555" text-anchor="start">รับได้ถึง</text>
+<text x="1464.0" y="1802.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="600" fill="#222" text-anchor="end">20:00</text>
+<rect x="1176.0" y="1809.8" width="288.0" height="40.0" rx="0" fill="#E0E0E0" stroke="#444" stroke-width="1.5"/>
+<text x="1320.0" y="1833.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="middle">🧭 นำทางไปร้าน</text>
+<rect x="1176.0" y="1857.8" width="288.0" height="40.0" rx="0" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1320.0" y="1881.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="400" fill="#222" text-anchor="middle">ยกเลิก Request (ฟรี)</text>
+<rect x="1176.0" y="1905.8" width="288.0" height="4.0" rx="0" fill="none" stroke="none" stroke-width="1"/>
+<text x="1176.0" y="1914.2" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#5A5A5A" text-anchor="start">※ ถ้าร้านไม่มีของจริง: ไม่เสียเงิน ได้แต้มชดเชย</text>
+<line x1="1162.0" y1="2194.0" x2="1478.0" y2="2194.0" stroke="#999"/>
+<rect x="1184.0" y="2202.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1192.0" y="2230.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">หน้าแรก</text>
+<rect x="1248.0" y="2202.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1256.0" y="2230.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">แผนที่</text>
+<rect x="1312.0" y="2202.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1320.0" y="2230.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">ออเดอร์</text>
+<rect x="1376.0" y="2202.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1384.0" y="2230.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">ภารกิจ</text>
+<rect x="1440.0" y="2202.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1448.0" y="2230.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">โปรไฟล์</text>
+</g>
+<g id="C15 ORDER HELD · SHOW QR">
+<rect x="1530.0" y="1580.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="1544.0" y="1606.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">C15 · ORDER HELD · SHOW QR</text>
+<text x="1546.0" y="1640.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">ร้านกันของให้แล้ว ✓</text>
+<line x1="1552.0" y1="1660.3" x2="1828.0" y2="1660.3" stroke="#999"/>
+<circle cx="1553.0" cy="1660.3" r="7" fill="#444" stroke="#444"/>
+<text x="1546.0" y="1680.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="400" fill="#222" text-anchor="start">Request</text>
+<circle cx="1642.0" cy="1660.3" r="7" fill="#444" stroke="#444"/>
+<text x="1642.0" y="1680.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="600" fill="#222" text-anchor="middle">กันของ</text>
+<text x="1642.0" y="1691.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="600" fill="#222" text-anchor="middle">แล้ว</text>
+<circle cx="1738.0" cy="1660.3" r="7" fill="#FFF" stroke="#444"/>
+<text x="1738.0" y="1680.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="400" fill="#222" text-anchor="middle">ที่ร้าน</text>
+<circle cx="1827.0" cy="1660.3" r="7" fill="#FFF" stroke="#444"/>
+<text x="1834.0" y="1680.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="400" fill="#222" text-anchor="end">จ่ายแล้ว</text>
+<rect x="1620.0" y="1702.3" width="140.0" height="140.0" rx="0" fill="#F6F6F6" stroke="#444" stroke-width="1"/>
+<text x="1690.0" y="1776.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="middle">[QR ออเดอร์]</text>
+<text x="1546.0" y="1862.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="400" fill="#222" text-anchor="start">โชว์ QR นี้ให้ร้านสแกนที่เคาน์เตอร์</text>
+<text x="1546.0" y="1880.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">หรือบอกรหัส 4821</text>
+<rect x="1546.0" y="1887.8" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="1556.0" y="1906.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">ขนมปังรวม 4 ชิ้น ×1 · ครัวซองต์ 2 ชิ้น ×1</text>
+<text x="1556.0" y="1920.4" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">ยอดรวม ฿108 · รับถึง 20:00</text>
+<rect x="1546.0" y="1940.8" width="288.0" height="40.0" rx="0" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1690.0" y="1964.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="400" fill="#222" text-anchor="middle">🧭 นำทางไปร้าน</text>
+<text x="1546.0" y="1997.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">ยกเลิก / ติดต่อร้าน</text>
+<line x1="1532.0" y1="2194.0" x2="1848.0" y2="2194.0" stroke="#999"/>
+<rect x="1554.0" y="2202.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1562.0" y="2230.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">หน้าแรก</text>
+<rect x="1618.0" y="2202.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1626.0" y="2230.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">แผนที่</text>
+<rect x="1682.0" y="2202.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1690.0" y="2230.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">ออเดอร์</text>
+<rect x="1746.0" y="2202.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1754.0" y="2230.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">ภารกิจ</text>
+<rect x="1810.0" y="2202.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1818.0" y="2230.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">โปรไฟล์</text>
+</g>
+<g id="C16 PAY AFTER SHOP SCANS">
+<rect x="50.0" y="2310.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="64.0" y="2336.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">C16 · PAY AFTER SHOP SCANS</text>
+<text x="66.0" y="2370.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">ตรวจของแล้วชำระเงิน</text>
+<line x1="72.0" y1="2390.3" x2="348.0" y2="2390.3" stroke="#999"/>
+<circle cx="73.0" cy="2390.3" r="7" fill="#444" stroke="#444"/>
+<text x="66.0" y="2410.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="400" fill="#222" text-anchor="start">Request</text>
+<circle cx="162.0" cy="2390.3" r="7" fill="#444" stroke="#444"/>
+<text x="162.0" y="2410.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="400" fill="#222" text-anchor="middle">กันของ</text>
+<text x="162.0" y="2421.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="400" fill="#222" text-anchor="middle">แล้ว</text>
+<circle cx="258.0" cy="2390.3" r="7" fill="#444" stroke="#444"/>
+<text x="258.0" y="2410.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="600" fill="#222" text-anchor="middle">ที่ร้าน</text>
+<circle cx="347.0" cy="2390.3" r="7" fill="#FFF" stroke="#444"/>
+<text x="354.0" y="2410.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="400" fill="#222" text-anchor="end">จ่ายแล้ว</text>
+<rect x="66.0" y="2432.3" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="76.0" y="2450.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">ร้านสแกนแล้ว · บ้านขนมสวน</text>
+<text x="76.0" y="2464.9" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">ขนมปังรวม ×1 ฿59 · ครัวซองต์ ×1 ฿49</text>
+<rect x="66.0" y="2485.2" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="76.0" y="2503.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">🍃 ร้านยืนยัน: คุณนำภาชนะมาเอง</text>
+<text x="76.0" y="2517.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">+10 Green Leaf · ได้คุกกี้ 1 ชิ้นฟรี</text>
+<text x="66.0" y="2549.2" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#555" text-anchor="start">ยอดชำระ</text>
+<text x="354.0" y="2549.2" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="600" fill="#222" text-anchor="end">฿108</text>
+<text x="66.0" y="2566.2" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="start">เลือกวิธีชำระ</text>
+<circle cx="72.0" cy="2583.7" r="5" fill="#444" stroke="#444"/>
+<text x="84.0" y="2587.7" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#222" text-anchor="start">PromptPay QR</text>
+<circle cx="72.0" cy="2603.7" r="5" fill="#FFF" stroke="#444"/>
+<text x="84.0" y="2607.7" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#222" text-anchor="start">บัตรเครดิต / เดบิต</text>
+<circle cx="72.0" cy="2623.7" r="5" fill="#FFF" stroke="#444"/>
+<text x="84.0" y="2627.7" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#222" text-anchor="start">Alipay+</text>
+<circle cx="72.0" cy="2643.7" r="5" fill="#FFF" stroke="#444"/>
+<text x="84.0" y="2647.7" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#222" text-anchor="start">เงินสดที่ร้าน</text>
+<rect x="66.0" y="2658.7" width="288.0" height="40.0" rx="0" fill="#E0E0E0" stroke="#444" stroke-width="1.5"/>
+<text x="210.0" y="2682.7" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="middle">ชำระเงิน ฿108</text>
+<rect x="66.0" y="2706.7" width="288.0" height="4.0" rx="0" fill="none" stroke="none" stroke-width="1"/>
+<text x="66.0" y="2715.2" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#5A5A5A" text-anchor="start">※ เลือกเงินสด → ร้านกด “รับเงินสดแล้ว”</text>
+</g>
+<g id="C17 PAID · RECEIPT">
+<rect x="420.0" y="2310.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="434.0" y="2336.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">C17 · PAID · RECEIPT</text>
+<rect x="436.0" y="2376.0" width="288.0" height="90.0" rx="0" fill="#FAFAFA" stroke="#AAA" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="580.0" y="2425.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#555" text-anchor="middle">[✓ ชำระเงินสำเร็จ]</text>
+<text x="436.0" y="2490.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">ขอบคุณที่ช่วยไม่ให้อาหารถูกทิ้ง!</text>
+<text x="436.0" y="2513.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#555" text-anchor="start">ออเดอร์</text>
+<text x="724.0" y="2513.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="600" fill="#222" text-anchor="end">#FD-2049</text>
+<text x="436.0" y="2531.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#555" text-anchor="start">ชำระ</text>
+<text x="724.0" y="2531.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="600" fill="#222" text-anchor="end">฿108 · PromptPay</text>
+<text x="436.0" y="2549.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#555" text-anchor="start">ประหยัดไป</text>
+<text x="724.0" y="2549.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="600" fill="#222" text-anchor="end">฿70</text>
+<rect x="436.0" y="2556.3" width="288.0" height="58.2" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="446.0" y="2574.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">คุณได้รับ</text>
+<text x="446.0" y="2588.9" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">+20 Green Leaf (Last Call x2) · +10 นำภาชนะมาเอง</text>
+<text x="446.0" y="2602.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">📍 แสตมป์ย่านนิมมานฯ ใน Passport</text>
+<rect x="436.0" y="2622.5" width="288.0" height="40.0" rx="0" fill="#E0E0E0" stroke="#444" stroke-width="1.5"/>
+<text x="580.0" y="2646.5" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="middle">แชร์การ์ดผลกระทบ</text>
+<rect x="436.0" y="2670.5" width="288.0" height="40.0" rx="0" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="580.0" y="2694.5" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="400" fill="#222" text-anchor="middle">รีวิวร้าน</text>
+<text x="436.0" y="2727.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">ร้านได้แจ้งเตือนว่าจ่ายแล้ว และส่งของให้คุณ</text>
+</g>
+<g id="C18 REVIEW + REPORT">
+<rect x="790.0" y="2310.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="804.0" y="2336.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">C18 · REVIEW + REPORT</text>
+<text x="806.0" y="2370.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">รีวิวบ้านขนมสวน</text>
+<text x="806.0" y="2398.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="16" font-weight="400" fill="#222" text-anchor="start">☆ ☆ ☆ ☆ ☆</text>
+<text x="806.0" y="2418.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">ความสด / ความคุ้มค่า / ตรงตามรูป</text>
+<text x="806.0" y="2434.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">เขียนรีวิว (ไม่บังคับ)</text>
+<rect x="806.0" y="2438.8" width="288.0" height="32.0" rx="0" fill="#F3F3F3" stroke="#999" stroke-width="1"/>
+<text x="816.0" y="2458.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#777" text-anchor="start">ขนมยังนุ่ม คุ้มมาก...</text>
+<rect x="806.0" y="2478.8" width="288.0" height="60.0" rx="0" fill="#FAFAFA" stroke="#AAA" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="950.0" y="2512.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#555" text-anchor="middle">[+ เพิ่มรูป]</text>
+<rect x="806.0" y="2548.8" width="288.0" height="40.0" rx="0" fill="#E0E0E0" stroke="#444" stroke-width="1.5"/>
+<text x="950.0" y="2572.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="middle">ส่งรีวิว</text>
+<line x1="806.0" y1="2600.8" x2="1094.0" y2="2600.8" stroke="#BBB"/>
+<text x="806.0" y="2619.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="400" fill="#222" text-anchor="start">⚠ รายงานปัญหาคุณภาพสินค้า</text>
+<circle cx="812.0" cy="2637.8" r="5" fill="#FFF" stroke="#444"/>
+<text x="824.0" y="2641.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#222" text-anchor="start">เสีย / หมดอายุแล้ว</text>
+<circle cx="812.0" cy="2657.8" r="5" fill="#FFF" stroke="#444"/>
+<text x="824.0" y="2661.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#222" text-anchor="start">ไม่ตรงกับรูป</text>
+<circle cx="812.0" cy="2677.8" r="5" fill="#FFF" stroke="#444"/>
+<text x="824.0" y="2681.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#222" text-anchor="start">ร้านไม่มีของ</text>
+<circle cx="812.0" cy="2697.8" r="5" fill="#FFF" stroke="#444"/>
+<text x="824.0" y="2701.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#222" text-anchor="start">อื่น ๆ</text>
+<rect x="806.0" y="2712.8" width="288.0" height="40.0" rx="0" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="950.0" y="2736.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="400" fill="#222" text-anchor="middle">ส่งรายงาน</text>
+</g>
+<g id="C19 ORDER HISTORY">
+<rect x="1160.0" y="2310.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="1174.0" y="2336.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">C19 · ORDER HISTORY</text>
+<text x="1176.0" y="2370.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">ออเดอร์ของฉัน</text>
+<text x="1224.0" y="2395.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#777" text-anchor="middle">กำลังดำเนินการ</text>
+<text x="1320.0" y="2395.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="700" fill="#222" text-anchor="middle">สำเร็จ</text>
+<rect x="1278.0" y="2401.3" width="84.0" height="2.0" rx="0" fill="#222" stroke="none" stroke-width="1"/>
+<text x="1416.0" y="2395.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#777" text-anchor="middle">ยกเลิก</text>
+<line x1="1176.0" y1="2404.3" x2="1464.0" y2="2404.3" stroke="#BBB"/>
+<rect x="1176.0" y="2412.3" width="288.0" height="58.2" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="1186.0" y="2430.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">#FD-2049 · จ่ายแล้ว</text>
+<text x="1186.0" y="2444.9" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">บ้านขนมสวน · ฿108 · 20 มิ.ย.</text>
+<text x="1186.0" y="2458.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">[สั่งอีกครั้ง]  [รีวิว]</text>
+<rect x="1176.0" y="2478.5" width="288.0" height="58.2" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="1186.0" y="2497.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">#FD-1988 · จ่ายแล้ว</text>
+<text x="1186.0" y="2511.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">Green Kitchen · ฿89 · 18 มิ.ย.</text>
+<text x="1186.0" y="2524.2" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">[สั่งอีกครั้ง]</text>
+<rect x="1176.0" y="2544.6" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="1186.0" y="2563.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">#FD-1902 · ไม่มารับ</text>
+<text x="1186.0" y="2577.2" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">ครัวคุณยาย · ฿45 · 15 มิ.ย.</text>
+<rect x="1176.0" y="2597.6" width="288.0" height="4.0" rx="0" fill="none" stroke="none" stroke-width="1"/>
+<text x="1176.0" y="2606.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#5A5A5A" text-anchor="start">※ ไม่มารับ 1/3 ครั้ง · ครบ 3 ครั้ง ระงับ 30 วัน ทำซ้ำระงับถาวร</text>
+<line x1="1162.0" y1="2924.0" x2="1478.0" y2="2924.0" stroke="#999"/>
+<rect x="1184.0" y="2932.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1192.0" y="2960.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">หน้าแรก</text>
+<rect x="1248.0" y="2932.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1256.0" y="2960.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">แผนที่</text>
+<rect x="1312.0" y="2932.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1320.0" y="2960.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">ออเดอร์</text>
+<rect x="1376.0" y="2932.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1384.0" y="2960.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">ภารกิจ</text>
+<rect x="1440.0" y="2932.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1448.0" y="2960.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">โปรไฟล์</text>
+</g>
+<g id="C20 PROFILE + MY IMPACT">
+<rect x="1530.0" y="2310.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="1544.0" y="2336.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">C20 · PROFILE + MY IMPACT</text>
+<text x="1546.0" y="2370.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">สมชาย ใจดี</text>
+<text x="1546.0" y="2390.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">Level 3 · Food Rescuer · 📱 ยืนยันเบอร์แล้ว</text>
+<text x="1546.0" y="2409.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="400" fill="#222" text-anchor="start">ผลกระทบของฉัน</text>
+<rect x="1546.0" y="2418.6" width="140.0" height="52.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="1554.0" y="2434.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.3" font-weight="400" fill="#777" text-anchor="start">ออเดอร์ที่ช่วยไว้</text>
+<text x="1554.0" y="2458.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="15" font-weight="700" fill="#222" text-anchor="start">24</text>
+<rect x="1694.0" y="2418.6" width="140.0" height="52.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="1702.0" y="2434.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.3" font-weight="400" fill="#777" text-anchor="start">ถุงพลาสติกที่ลดได้</text>
+<text x="1702.0" y="2458.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="15" font-weight="700" fill="#222" text-anchor="start">15 ใบ</text>
+<rect x="1546.0" y="2478.6" width="140.0" height="52.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="1554.0" y="2494.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.3" font-weight="400" fill="#777" text-anchor="start">Green Leaf 🍃</text>
+<text x="1554.0" y="2518.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="15" font-weight="700" fill="#222" text-anchor="start">340</text>
+<rect x="1694.0" y="2478.6" width="140.0" height="52.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="1702.0" y="2494.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.3" font-weight="400" fill="#777" text-anchor="start">ประหยัดไป</text>
+<text x="1702.0" y="2518.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="15" font-weight="700" fill="#222" text-anchor="start">฿1,260</text>
+<text x="1546.0" y="2552.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="start">Streak สัปดาห์นี้ 🔥</text>
+<text x="1834.0" y="2552.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="600" fill="#222" text-anchor="end">4 สัปดาห์ติด</text>
+<rect x="1546.0" y="2557.6" width="288.0" height="8.0" rx="4" fill="#FFF" stroke="#999" stroke-width="1"/>
+<rect x="1546.0" y="2557.6" width="190.1" height="8.0" rx="4" fill="#555" stroke="none" stroke-width="1"/>
+<rect x="1546.0" y="2572.6" width="288.0" height="40.0" rx="0" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1690.0" y="2596.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="400" fill="#222" text-anchor="middle">แชร์การ์ดผลกระทบ</text>
+<text x="1546.0" y="2630.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="start">ตราของฉัน</text>
+<rect x="1546.0" y="2639.1" width="60.5" height="20.0" rx="10" fill="#E0E0E0" stroke="#999" stroke-width="1"/>
+<text x="1576.2" y="2653.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="600" fill="#222" text-anchor="middle">1 ออเดอร์</text>
+<rect x="1612.5" y="2639.1" width="65.3" height="20.0" rx="10" fill="#E0E0E0" stroke="#999" stroke-width="1"/>
+<text x="1645.2" y="2653.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="600" fill="#222" text-anchor="middle">10 ออเดอร์</text>
+<rect x="1683.8" y="2639.1" width="60.5" height="20.0" rx="10" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1714.1" y="2653.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="middle">50 ออเดอร์</text>
+<rect x="1750.3" y="2639.1" width="72.9" height="20.0" rx="10" fill="#E0E0E0" stroke="#999" stroke-width="1"/>
+<text x="1786.8" y="2653.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="600" fill="#222" text-anchor="middle">ถุงผ้า 10 ครั้ง</text>
+<text x="1546.0" y="2675.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">รายการอยากได้ · ร้านโปรด · ภาษา: ไทย · การตั้งค่า · ออกจากระบบ</text>
+<line x1="1532.0" y1="2924.0" x2="1848.0" y2="2924.0" stroke="#999"/>
+<rect x="1554.0" y="2932.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1562.0" y="2960.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">หน้าแรก</text>
+<rect x="1618.0" y="2932.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1626.0" y="2960.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">แผนที่</text>
+<rect x="1682.0" y="2932.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1690.0" y="2960.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">ออเดอร์</text>
+<rect x="1746.0" y="2932.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1754.0" y="2960.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">ภารกิจ</text>
+<rect x="1810.0" y="2932.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1818.0" y="2960.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">โปรไฟล์</text>
+</g>
+<g id="C21 CHIANG MAI RESCUE PASSPORT">
+<rect x="50.0" y="3040.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="64.0" y="3066.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">C21 · CHIANG MAI RESCUE PASSPORT</text>
+<text x="66.0" y="3100.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">Chiang Mai Food Rescue Passport</text>
+<text x="66.0" y="3120.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">สะสมแสตมป์ครบทุกย่าน รับใบประกาศดิจิทัล</text>
+<text x="66.0" y="3138.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="start">ความคืบหน้า</text>
+<text x="354.0" y="3138.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="600" fill="#222" text-anchor="end">3 / 8 ย่าน</text>
+<rect x="66.0" y="3143.6" width="288.0" height="8.0" rx="4" fill="#FFF" stroke="#999" stroke-width="1"/>
+<rect x="66.0" y="3143.6" width="108.0" height="8.0" rx="4" fill="#555" stroke="none" stroke-width="1"/>
+<circle cx="102.0" cy="3182.6" r="20" fill="#DDD" stroke="#444"/>
+<text x="102.0" y="3186.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="12" font-weight="700" fill="#222" text-anchor="middle">✓</text>
+<text x="102.0" y="3218.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="400" fill="#222" text-anchor="middle">นิมมานฯ</text>
+<circle cx="174.0" cy="3182.6" r="20" fill="#DDD" stroke="#444"/>
+<text x="174.0" y="3186.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="12" font-weight="700" fill="#222" text-anchor="middle">✓</text>
+<text x="174.0" y="3218.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="400" fill="#222" text-anchor="middle">คูเมือง</text>
+<circle cx="246.0" cy="3182.6" r="20" fill="#DDD" stroke="#444"/>
+<text x="246.0" y="3186.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="12" font-weight="700" fill="#222" text-anchor="middle">✓</text>
+<text x="246.0" y="3218.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="400" fill="#222" text-anchor="middle">วโรรส</text>
+<circle cx="318.0" cy="3182.6" r="20" fill="#FFF" stroke="#444" stroke-dasharray="3 2"/>
+<text x="318.0" y="3218.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="400" fill="#222" text-anchor="middle">ช้างคลาน</text>
+<circle cx="102.0" cy="3252.6" r="20" fill="#FFF" stroke="#444" stroke-dasharray="3 2"/>
+<text x="102.0" y="3288.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="400" fill="#222" text-anchor="middle">สันติธรรม</text>
+<circle cx="174.0" cy="3252.6" r="20" fill="#FFF" stroke="#444" stroke-dasharray="3 2"/>
+<text x="174.0" y="3288.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="400" fill="#222" text-anchor="middle">ช้างเผือก</text>
+<circle cx="246.0" cy="3252.6" r="20" fill="#FFF" stroke="#444" stroke-dasharray="3 2"/>
+<text x="246.0" y="3288.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="400" fill="#222" text-anchor="middle">หายยา</text>
+<circle cx="318.0" cy="3252.6" r="20" fill="#FFF" stroke="#444" stroke-dasharray="3 2"/>
+<text x="318.0" y="3288.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="400" fill="#222" text-anchor="middle">วัวลาย</text>
+<rect x="66.0" y="3302.6" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="76.0" y="3321.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">ย่านถัดไปที่ใกล้คุณ: ช้างคลาน</text>
+<text x="76.0" y="3335.2" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">มี 5 ดีลตอนนี้ · 1.5 กม.</text>
+<rect x="66.0" y="3355.6" width="288.0" height="40.0" rx="0" fill="#E0E0E0" stroke="#444" stroke-width="1.5"/>
+<text x="210.0" y="3379.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="middle">ดูดีลในย่านนี้</text>
+<rect x="66.0" y="3403.6" width="288.0" height="4.0" rx="0" fill="none" stroke="none" stroke-width="1"/>
+<text x="66.0" y="3412.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#5A5A5A" text-anchor="start">※ ระบบดึงชื่อย่านจากพิกัดเอง เปิดเมืองใหม่ได้ Passport อัตโนมัติ</text>
+<line x1="52.0" y1="3654.0" x2="368.0" y2="3654.0" stroke="#999"/>
+<rect x="74.0" y="3662.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="82.0" y="3690.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">หน้าแรก</text>
+<rect x="138.0" y="3662.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="146.0" y="3690.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">แผนที่</text>
+<rect x="202.0" y="3662.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="210.0" y="3690.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">ออเดอร์</text>
+<rect x="266.0" y="3662.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="274.0" y="3690.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">ภารกิจ</text>
+<rect x="330.0" y="3662.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="338.0" y="3690.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">โปรไฟล์</text>
+</g>
+<g id="C22 LEADERBOARD">
+<rect x="420.0" y="3040.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="434.0" y="3066.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">C22 · LEADERBOARD</text>
+<text x="436.0" y="3100.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">อันดับ</text>
+<text x="484.0" y="3125.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#777" text-anchor="middle">รายย่าน</text>
+<text x="580.0" y="3125.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="700" fill="#222" text-anchor="middle">ลีกคณะ มช.</text>
+<rect x="538.0" y="3131.3" width="84.0" height="2.0" rx="0" fill="#222" stroke="none" stroke-width="1"/>
+<text x="676.0" y="3125.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#777" text-anchor="middle">ร้านขยะน้อย</text>
+<line x1="436.0" y1="3134.3" x2="724.0" y2="3134.3" stroke="#BBB"/>
+<text x="436.0" y="3150.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">สัปดาห์นี้ · นับจากจำนวนออเดอร์ที่ช่วยไว้</text>
+<rect x="436.0" y="3158.6" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="446.0" y="3177.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">1. วิศวกรรมศาสตร์</text>
+<text x="446.0" y="3191.2" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">412 ออเดอร์</text>
+<rect x="436.0" y="3211.6" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="446.0" y="3230.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">2. มนุษยศาสตร์</text>
+<text x="446.0" y="3244.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">388 ออเดอร์</text>
+<rect x="436.0" y="3264.5" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="446.0" y="3283.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">3. บริหารธุรกิจ</text>
+<text x="446.0" y="3297.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">351 ออเดอร์</text>
+<rect x="436.0" y="3317.5" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="446.0" y="3336.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">… 7. คณะของคุณ: วิทยาศาสตร์</text>
+<text x="446.0" y="3350.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">220 ออเดอร์ · คุณช่วยไป 6</text>
+<rect x="436.0" y="3370.4" width="288.0" height="4.0" rx="0" fill="none" stroke="none" stroke-width="1"/>
+<text x="436.0" y="3378.9" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#5A5A5A" text-anchor="start">※ Top 10 รายย่าน · ร้านขยะน้อยได้ขึ้นอันดับต้นบนแผนที่</text>
+<line x1="422.0" y1="3654.0" x2="738.0" y2="3654.0" stroke="#999"/>
+<rect x="444.0" y="3662.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="452.0" y="3690.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">หน้าแรก</text>
+<rect x="508.0" y="3662.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="516.0" y="3690.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">แผนที่</text>
+<rect x="572.0" y="3662.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="580.0" y="3690.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">ออเดอร์</text>
+<rect x="636.0" y="3662.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="644.0" y="3690.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">ภารกิจ</text>
+<rect x="700.0" y="3662.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="708.0" y="3690.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">โปรไฟล์</text>
+</g>
+<g id="C23 MISSIONS + EVENTS">
+<rect x="790.0" y="3040.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="804.0" y="3066.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">C23 · MISSIONS + EVENTS</text>
+<text x="806.0" y="3100.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">ภารกิจ</text>
+<rect x="806.0" y="3112.3" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="816.0" y="3130.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">🔥 Last Call Mission</text>
+<text x="816.0" y="3144.9" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">ของใกล้ปิดร้าน แต้ม x2 · 6 ดีลตอนนี้</text>
+<text x="806.0" y="3175.2" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="start">Streak รายสัปดาห์</text>
+<text x="1094.0" y="3175.2" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="600" fill="#222" text-anchor="end">3/4</text>
+<rect x="806.0" y="3180.2" width="288.0" height="8.0" rx="4" fill="#FFF" stroke="#999" stroke-width="1"/>
+<rect x="806.0" y="3180.2" width="216.0" height="8.0" rx="4" fill="#555" stroke="none" stroke-width="1"/>
+<text x="806.0" y="3205.2" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="start">นำถุงผ้ามาเอง 10 ครั้ง</text>
+<text x="1094.0" y="3205.2" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="600" fill="#222" text-anchor="end">6/10</text>
+<rect x="806.0" y="3210.2" width="288.0" height="8.0" rx="4" fill="#FFF" stroke="#999" stroke-width="1"/>
+<rect x="806.0" y="3210.2" width="172.8" height="8.0" rx="4" fill="#555" stroke="none" stroke-width="1"/>
+<rect x="806.0" y="3225.2" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="816.0" y="3243.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">🏮 ยี่เป็ง Zero-Waste (อีเวนต์)</text>
+<text x="816.0" y="3257.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">กู้อาหาร 5 ออเดอร์ช่วงเทศกาล รับรางวัลจากพาร์ทเนอร์</text>
+<rect x="806.0" y="3278.2" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="816.0" y="3296.7" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">🚌 Trip Goal: กรุ๊ปทัวร์ของคุณ</text>
+<text x="816.0" y="3310.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">ทั้งกรุ๊ปช่วยไว้ 18/30 ออเดอร์</text>
+<rect x="806.0" y="3331.1" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="816.0" y="3349.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">🍲 แต้มเปลี่ยนเป็นการให้</text>
+<text x="816.0" y="3363.7" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">ใช้ 500 Green Leaf → ร้านพาร์ทเนอร์บริจาค 1 มื้อให้ SOS</text>
+<text x="806.0" y="3392.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">ผู้ใช้ระดับสูง: เห็นดีลก่อน 15 นาที (Early Access)</text>
+<line x1="792.0" y1="3654.0" x2="1108.0" y2="3654.0" stroke="#999"/>
+<rect x="814.0" y="3662.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="822.0" y="3690.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">หน้าแรก</text>
+<rect x="878.0" y="3662.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="886.0" y="3690.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">แผนที่</text>
+<rect x="942.0" y="3662.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="950.0" y="3690.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">ออเดอร์</text>
+<rect x="1006.0" y="3662.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1014.0" y="3690.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">ภารกิจ</text>
+<rect x="1070.0" y="3662.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1078.0" y="3690.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">โปรไฟล์</text>
+</g>
+<g id="C24 TRIP GOAL (TOUR)">
+<rect x="1160.0" y="3040.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="1174.0" y="3066.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">C24 · TRIP GOAL (TOUR)</text>
+<rect x="1362.0" y="3056.0" width="30.0" height="18.0" rx="4" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1377.0" y="3069.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="400" fill="#222" text-anchor="middle">TH</text>
+<rect x="1396.0" y="3056.0" width="30.0" height="18.0" rx="4" fill="#E0E0E0" stroke="#999" stroke-width="1"/>
+<text x="1411.0" y="3069.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="400" fill="#222" text-anchor="middle">EN</text>
+<rect x="1430.0" y="3056.0" width="30.0" height="18.0" rx="4" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1445.0" y="3069.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="400" fill="#222" text-anchor="middle">中文</text>
+<text x="1176.0" y="3100.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">Zero-Waste Trip · Doi Suthep Tour</text>
+<text x="1176.0" y="3120.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">Group code from guide QR · 14 members</text>
+<text x="1176.0" y="3138.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="start">Group goal</text>
+<text x="1464.0" y="3138.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="600" fill="#222" text-anchor="end">18 / 30 orders</text>
+<rect x="1176.0" y="3143.6" width="288.0" height="8.0" rx="4" fill="#FFF" stroke="#999" stroke-width="1"/>
+<rect x="1176.0" y="3143.6" width="172.8" height="8.0" rx="4" fill="#555" stroke="none" stroke-width="1"/>
+<rect x="1176.0" y="3158.6" width="140.0" height="52.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="1184.0" y="3174.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.3" font-weight="400" fill="#777" text-anchor="start">Orders rescued</text>
+<text x="1184.0" y="3198.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="15" font-weight="700" fill="#222" text-anchor="start">18</text>
+<rect x="1324.0" y="3158.6" width="140.0" height="52.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="1332.0" y="3174.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.3" font-weight="400" fill="#777" text-anchor="start">Bags saved</text>
+<text x="1332.0" y="3198.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="15" font-weight="700" fill="#222" text-anchor="start">11</text>
+<rect x="1176.0" y="3222.6" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="1186.0" y="3241.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">Top rescuers</text>
+<text x="1186.0" y="3255.2" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">#1 Lin W. (4)  |  #2 Anna K. (3)  |  #3 You (2)</text>
+<rect x="1176.0" y="3275.6" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="1186.0" y="3294.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">Next stop deals</text>
+<text x="1186.0" y="3308.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">Warorot Market · 7 deals · 300 m from bus</text>
+<rect x="1176.0" y="3328.5" width="288.0" height="40.0" rx="0" fill="#E0E0E0" stroke="#444" stroke-width="1.5"/>
+<text x="1320.0" y="3352.5" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="middle">Share trip card</text>
+<rect x="1176.0" y="3376.5" width="288.0" height="4.0" rx="0" fill="none" stroke="none" stroke-width="1"/>
+<text x="1176.0" y="3385.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#5A5A5A" text-anchor="start">※ Guide earns a badge; tour company gets the trip summary for its</text>
+<text x="1176.0" y="3397.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#5A5A5A" text-anchor="start">ESG story</text>
+</g>
+<g id="C25 WISHLIST + ALERTS">
+<rect x="1530.0" y="3040.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="1544.0" y="3066.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">C25 · WISHLIST + ALERTS</text>
+<text x="1546.0" y="3100.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">รายการอยากได้</text>
+<text x="1546.0" y="3120.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">แจ้งเตือนเมื่อมีของเหล่านี้ในรัศมี</text>
+<rect x="1546.0" y="3128.6" width="48.1" height="20.0" rx="10" fill="#E0E0E0" stroke="#999" stroke-width="1"/>
+<text x="1570.0" y="3142.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="600" fill="#222" text-anchor="middle">ขนมปัง</text>
+<rect x="1600.1" y="3128.6" width="43.0" height="20.0" rx="10" fill="#E0E0E0" stroke="#999" stroke-width="1"/>
+<text x="1621.6" y="3142.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="600" fill="#222" text-anchor="middle">ผักสด</text>
+<rect x="1649.1" y="3128.6" width="32.9" height="20.0" rx="10" fill="#E0E0E0" stroke="#999" stroke-width="1"/>
+<text x="1665.5" y="3142.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="600" fill="#222" text-anchor="middle">ซูชิ</text>
+<rect x="1688.0" y="3128.6" width="40.5" height="20.0" rx="10" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1708.3" y="3142.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="middle">+ เพิ่ม</text>
+<text x="1546.0" y="3165.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">รัศมีแจ้งเตือน</text>
+<rect x="1546.0" y="3169.6" width="288.0" height="32.0" rx="0" fill="#F3F3F3" stroke="#999" stroke-width="1"/>
+<text x="1556.0" y="3189.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#777" text-anchor="start">1 กม.</text>
+<text x="1546.0" y="3220.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="400" fill="#222" text-anchor="start">ร้านโปรด</text>
+<rect x="1546.0" y="3229.6" width="288.0" height="72.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<rect x="1554.0" y="3237.6" width="54.0" height="56.0" rx="0" fill="#FAFAFA" stroke="#AAA" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="1618.0" y="3248.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">บ้านขนมสวน</text>
+<text x="1618.0" y="3262.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">🔔 แจ้งเตือนเมื่อลงของใหม่</text>
+<rect x="1546.0" y="3309.6" width="288.0" height="72.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<rect x="1554.0" y="3317.6" width="54.0" height="56.0" rx="0" fill="#FAFAFA" stroke="#AAA" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="1618.0" y="3328.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">Green Kitchen</text>
+<text x="1618.0" y="3342.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">🔔 แจ้งเตือนเมื่อลงของใหม่</text>
+<text x="1546.0" y="3402.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="start">แจ้งเตือนทาง LINE OA ด้วย</text>
+<rect x="1798.0" y="3391.6" width="36.0" height="18.0" rx="9" fill="#444" stroke="#444" stroke-width="1"/>
+<circle cx="1824.0" cy="3400.6" r="7" fill="#FFF" stroke="#444"/>
+</g>
+<g id="C26 NOTIFICATIONS">
+<rect x="50.0" y="3770.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="64.0" y="3796.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">C26 · NOTIFICATIONS</text>
+<text x="66.0" y="3830.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">การแจ้งเตือน</text>
+<text x="66.0" y="3850.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">วันนี้</text>
+<rect x="66.0" y="3858.6" width="288.0" height="54.0" rx="10" fill="#FFF" stroke="#444" stroke-width="1"/>
+<text x="76.0" y="3874.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="600" fill="#777" text-anchor="start">TanKin · ตอนนี้</text>
+<text x="76.0" y="3890.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="600" fill="#222" text-anchor="start">✓ บ้านขนมสวนกันของให้แล้ว เดินไปได้เลย</text>
+<rect x="66.0" y="3920.6" width="288.0" height="54.0" rx="10" fill="#FFF" stroke="#444" stroke-width="1"/>
+<text x="76.0" y="3936.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="600" fill="#777" text-anchor="start">TanKin · 10 นาที</text>
+<text x="76.0" y="3952.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="600" fill="#222" text-anchor="start">🔥 Last Call: ขนมปังที่ร้านโปรด ลด 65%</text>
+<rect x="66.0" y="3982.6" width="288.0" height="54.0" rx="10" fill="#FFF" stroke="#444" stroke-width="1"/>
+<text x="76.0" y="3998.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="600" fill="#777" text-anchor="start">TanKin · 1 ชม.</text>
+<text x="76.0" y="4014.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="600" fill="#222" text-anchor="start">ซูชิ (อยากได้) มีดีลใกล้คุณ 600 ม.</text>
+<rect x="66.0" y="4044.6" width="288.0" height="54.0" rx="10" fill="#FFF" stroke="#444" stroke-width="1"/>
+<text x="76.0" y="4060.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="600" fill="#777" text-anchor="start">TanKin · เมื่อวาน</text>
+<text x="76.0" y="4076.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="600" fill="#222" text-anchor="start">🏮 อีเวนต์ยี่เป็ง Zero-Waste เริ่มแล้ว</text>
+<rect x="66.0" y="4106.6" width="288.0" height="54.0" rx="10" fill="#FFF" stroke="#444" stroke-width="1"/>
+<text x="76.0" y="4122.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="600" fill="#777" text-anchor="start">TanKin · เมื่อวาน</text>
+<text x="76.0" y="4138.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="600" fill="#222" text-anchor="start">📍 ได้แสตมป์ย่านคูเมือง 3/8</text>
+</g>
+<g id="M01 MERCHANT SIGN-UP + VERIFY">
+<rect x="420.0" y="3770.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="434.0" y="3796.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">M01 · MERCHANT SIGN-UP + VERIFY</text>
+<text x="436.0" y="3830.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">สมัครร้านค้า</text>
+<text x="508.0" y="3855.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="700" fill="#222" text-anchor="middle">ร้านเล็ก / บุคคล</text>
+<rect x="442.0" y="3861.3" width="132.0" height="2.0" rx="0" fill="#222" stroke="none" stroke-width="1"/>
+<text x="652.0" y="3855.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#777" text-anchor="middle">บริษัท / นิติบุคคล</text>
+<line x1="436.0" y1="3864.3" x2="724.0" y2="3864.3" stroke="#BBB"/>
+<rect x="436.0" y="3872.3" width="288.0" height="56.0" rx="0" fill="#FAFAFA" stroke="#AAA" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="580.0" y="3904.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#555" text-anchor="middle">[ถ่ายรูปบัตรประชาชน]</text>
+<rect x="436.0" y="3938.3" width="288.0" height="56.0" rx="0" fill="#FAFAFA" stroke="#AAA" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="580.0" y="3970.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#555" text-anchor="middle">[เซลฟี่คู่บัตร]</text>
+<rect x="436.0" y="4004.3" width="288.0" height="56.0" rx="0" fill="#FAFAFA" stroke="#AAA" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="580.0" y="4036.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#555" text-anchor="middle">[รูปหน้าร้าน]</text>
+<rect x="436.0" y="4070.3" width="288.0" height="56.0" rx="0" fill="#FAFAFA" stroke="#AAA" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="580.0" y="4102.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#555" text-anchor="middle">[ปักหมุดตำแหน่งร้านบนแผนที่]</text>
+<text x="436.0" y="4145.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">ชื่อร้าน / เบอร์โทร</text>
+<rect x="436.0" y="4149.3" width="288.0" height="32.0" rx="0" fill="#F3F3F3" stroke="#999" stroke-width="1"/>
+<text x="446.0" y="4169.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#777" text-anchor="start">บ้านขนมสวน · 08x-xxx-xxxx</text>
+<rect x="436.0" y="4192.3" width="11.0" height="11.0" rx="0" fill="#444" stroke="#444" stroke-width="1"/>
+<text x="454.0" y="4202.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#222" text-anchor="start">ยินยอมตาม PDPA · ลบรูปบัตรหลังตรวจเสร็จ</text>
+<rect x="436.0" y="4213.3" width="288.0" height="40.0" rx="0" fill="#E0E0E0" stroke="#444" stroke-width="1.5"/>
+<text x="580.0" y="4237.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="middle">ส่งตรวจสอบ</text>
+<rect x="436.0" y="4261.3" width="288.0" height="4.0" rx="0" fill="none" stroke="none" stroke-width="1"/>
+<text x="436.0" y="4269.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#5A5A5A" text-anchor="start">※ แท็บนิติบุคคล: เลขทะเบียน 13 หลัก (ตรวจกับ DBD) + อีเมลโดเมนบริษัท +</text>
+<text x="436.0" y="4282.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#5A5A5A" text-anchor="start">ผูกหลายสาขา</text>
+</g>
+<g id="M02 VERIFICATION STATUS">
+<rect x="790.0" y="3770.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="804.0" y="3796.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">M02 · VERIFICATION STATUS</text>
+<rect x="806.0" y="3836.0" width="288.0" height="90.0" rx="0" fill="#FAFAFA" stroke="#AAA" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="950.0" y="3885.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#555" text-anchor="middle">[⏳]</text>
+<text x="806.0" y="3950.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">กำลังตรวจสอบร้านของคุณ</text>
+<text x="806.0" y="3972.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="start">แอดมินจะตรวจภายใน 24 ชม. ระหว่างนี้เตรียมสินค้าแรกได้เลย</text>
+<line x1="812.0" y1="3988.8" x2="1088.0" y2="3988.8" stroke="#999"/>
+<circle cx="813.0" cy="3988.8" r="7" fill="#444" stroke="#444"/>
+<text x="806.0" y="4008.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="400" fill="#222" text-anchor="start">ส่งข้อมูล</text>
+<circle cx="950.0" cy="3988.8" r="7" fill="#444" stroke="#444"/>
+<text x="950.0" y="4008.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="600" fill="#222" text-anchor="middle">ตรวจสอบ</text>
+<circle cx="1087.0" cy="3988.8" r="7" fill="#FFF" stroke="#444"/>
+<text x="1094.0" y="4008.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8" font-weight="400" fill="#222" text-anchor="end">อนุมัติ</text>
+<rect x="806.0" y="4030.8" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="816.0" y="4049.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">เชื่อมแจ้งเตือนผ่าน LINE</text>
+<text x="816.0" y="4063.4" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">รับคำขอซื้อและกดยืนยันได้จาก LINE</text>
+<rect x="806.0" y="4083.8" width="288.0" height="40.0" rx="0" fill="#E0E0E0" stroke="#444" stroke-width="1.5"/>
+<text x="950.0" y="4107.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="middle">เชื่อม LINE OA</text>
+<rect x="806.0" y="4131.8" width="288.0" height="40.0" rx="0" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="950.0" y="4155.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="400" fill="#222" text-anchor="middle">เตรียมสินค้าแรก</text>
+</g>
+<g id="M03 MERCHANT HOME · REQUESTS">
+<rect x="1160.0" y="3770.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="1174.0" y="3796.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">M03 · MERCHANT HOME · REQUESTS</text>
+<text x="1176.0" y="3830.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">สวัสดี, บ้านขนมสวน</text>
+<text x="1176.0" y="3855.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="start">โหมด ⚡ พร้อมรับทันที</text>
+<rect x="1428.0" y="3844.3" width="36.0" height="18.0" rx="9" fill="#444" stroke="#444" stroke-width="1"/>
+<circle cx="1454.0" cy="3853.3" r="7" fill="#FFF" stroke="#444"/>
+<text x="1176.0" y="3870.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">ยืนยันอัตโนมัติสำหรับสินค้าที่แยกไว้แล้ว</text>
+<text x="1176.0" y="3891.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#555" text-anchor="start">ร้านคุณยืนยันเฉลี่ย</text>
+<text x="1464.0" y="3891.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="600" fill="#222" text-anchor="end">2 นาที · อันดับดี</text>
+<text x="1176.0" y="3909.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="400" fill="#222" text-anchor="start">คำขอใหม่ · 2</text>
+<rect x="1176.0" y="3918.6" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="1186.0" y="3937.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">#FD-2051 · ขนมปังรวม ×1</text>
+<text x="1186.0" y="3951.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">สมชาย · ขอเมื่อ 1 นาทีที่แล้ว</text>
+<rect x="1176.0" y="3971.5" width="139.0" height="38.0" rx="0" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1245.5" y="3994.5" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="middle">ไม่มีของ</text>
+<rect x="1325.0" y="3971.5" width="139.0" height="38.0" rx="0" fill="#E0E0E0" stroke="#444" stroke-width="1"/>
+<text x="1394.5" y="3994.5" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="600" fill="#222" text-anchor="middle">กันของแล้ว ✓</text>
+<rect x="1176.0" y="4017.5" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="1186.0" y="4036.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">#FD-2052 · ครัวซองต์ ×2</text>
+<text x="1186.0" y="4050.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">Lin W. · ⚡ ยืนยันอัตโนมัติแล้ว</text>
+<text x="1176.0" y="4081.5" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="400" fill="#222" text-anchor="start">รอรับหน้าร้าน · 3</text>
+<rect x="1176.0" y="4090.4" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="1186.0" y="4108.9" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">#FD-2049 · ขนมปังรวม ×1, ครัวซองต์ ×1</text>
+<text x="1186.0" y="4123.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">รับถึง 20:00</text>
+<line x1="1162.0" y1="4384.0" x2="1478.0" y2="4384.0" stroke="#999"/>
+<rect x="1184.0" y="4392.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1192.0" y="4420.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">คำขอ</text>
+<rect x="1248.0" y="4392.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1256.0" y="4420.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">สแกน</text>
+<rect x="1312.0" y="4392.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1320.0" y="4420.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">สินค้า</text>
+<rect x="1376.0" y="4392.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1384.0" y="4420.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">แดชบอร์ด</text>
+<rect x="1440.0" y="4392.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1448.0" y="4420.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">ร้าน</text>
+</g>
+<g id="M04 PUSH / LINE ONE-TAP">
+<rect x="1530.0" y="3770.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="1544.0" y="3796.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">M04 · PUSH / LINE ONE-TAP</text>
+<text x="1546.0" y="3830.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">แจ้งเตือนบนมือถือร้าน</text>
+<text x="1546.0" y="3850.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">เสียงเตือนแยก · ตอบได้โดยไม่ต้องเปิดแอป</text>
+<rect x="1546.0" y="3858.6" width="288.0" height="74.0" rx="10" fill="#FFF" stroke="#444" stroke-width="1"/>
+<text x="1556.0" y="3874.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="600" fill="#777" text-anchor="start">TanKin Merchant · ตอนนี้</text>
+<text x="1556.0" y="3890.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="600" fill="#222" text-anchor="start">คำขอใหม่: ขนมปังรวม ×1 (#FD-2051)</text>
+<rect x="1556.0" y="3900.6" width="129.0" height="24.0" rx="4" fill="#E0E0E0" stroke="#888" stroke-width="1"/>
+<text x="1620.5" y="3916.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="600" fill="#222" text-anchor="middle">กันของแล้ว</text>
+<rect x="1695.0" y="3900.6" width="129.0" height="24.0" rx="4" fill="#FFF" stroke="#888" stroke-width="1"/>
+<text x="1759.5" y="3916.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="middle">ไม่มีของ</text>
+<text x="1546.0" y="3951.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="400" fill="#222" text-anchor="start">LINE OA</text>
+<rect x="1546.0" y="3960.6" width="288.0" height="150.0" rx="0" fill="#FAFAFA" stroke="#AAA" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="1690.0" y="4039.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#555" text-anchor="middle">[แชต LINE: คำขอใหม่ + ปุ่ม]</text>
+<rect x="1546.0" y="4120.6" width="288.0" height="54.0" rx="10" fill="#FFF" stroke="#444" stroke-width="1"/>
+<text x="1556.0" y="4136.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="600" fill="#777" text-anchor="start">LINE · TanKin</text>
+<text x="1556.0" y="4152.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="600" fill="#222" text-anchor="start">ลูกค้าจ่ายแล้ว ฿108 (#FD-2049)</text>
+<rect x="1546.0" y="4182.6" width="288.0" height="4.0" rx="0" fill="none" stroke="none" stroke-width="1"/>
+<text x="1546.0" y="4191.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#5A5A5A" text-anchor="start">※ ร้านตอบเร็ว → ขึ้นอันดับต้นบนแผนที่</text>
+</g>
+<g id="M05 QUICK ADD PRODUCT">
+<rect x="50.0" y="4500.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="64.0" y="4526.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">M05 · QUICK ADD PRODUCT</text>
+<text x="66.0" y="4560.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">ลงขายสินค้า</text>
+<rect x="66.0" y="4572.3" width="288.0" height="70.0" rx="0" fill="#FAFAFA" stroke="#AAA" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="210.0" y="4611.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#555" text-anchor="middle">[ถ่ายรูปสินค้า + ฉลาก]</text>
+<rect x="66.0" y="4652.3" width="101.0" height="20.0" rx="10" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="116.5" y="4666.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="middle">เทมเพลต: ขนมปังรวม</text>
+<rect x="173.0" y="4652.3" width="53.3" height="20.0" rx="10" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="199.6" y="4666.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="middle">ครัวซองต์</text>
+<rect x="232.3" y="4652.3" width="95.9" height="20.0" rx="10" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="280.2" y="4666.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="middle">+ บันทึกเป็นเทมเพลต</text>
+<text x="66.0" y="4689.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">ชื่อสินค้า</text>
+<rect x="66.0" y="4693.3" width="288.0" height="32.0" rx="0" fill="#F3F3F3" stroke="#999" stroke-width="1"/>
+<text x="76.0" y="4713.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#777" text-anchor="start">เช่น ขนมปังรวม 4 ชิ้น</text>
+<text x="66.0" y="4742.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">ราคาเต็ม</text>
+<rect x="66.0" y="4746.3" width="139.0" height="30.0" rx="0" fill="#F3F3F3" stroke="#999" stroke-width="1"/>
+<text x="74.0" y="4765.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#777" text-anchor="start">฿ 99</text>
+<text x="215.0" y="4742.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">ราคาลด</text>
+<rect x="215.0" y="4746.3" width="139.0" height="30.0" rx="0" fill="#F3F3F3" stroke="#999" stroke-width="1"/>
+<text x="223.0" y="4765.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#777" text-anchor="start">฿ 59</text>
+<text x="66.0" y="4793.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">จำนวน</text>
+<rect x="66.0" y="4797.3" width="139.0" height="30.0" rx="0" fill="#F3F3F3" stroke="#999" stroke-width="1"/>
+<text x="74.0" y="4816.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#777" text-anchor="start">3 ชิ้น</text>
+<text x="215.0" y="4793.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">ควรบริโภคก่อน</text>
+<rect x="215.0" y="4797.3" width="139.0" height="30.0" rx="0" fill="#F3F3F3" stroke="#999" stroke-width="1"/>
+<text x="223.0" y="4816.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#777" text-anchor="start">วัน / เวลา</text>
+<text x="66.0" y="4844.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">รับได้ตั้งแต่</text>
+<rect x="66.0" y="4848.3" width="139.0" height="30.0" rx="0" fill="#F3F3F3" stroke="#999" stroke-width="1"/>
+<text x="74.0" y="4867.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#777" text-anchor="start">17:00</text>
+<text x="215.0" y="4844.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">รับได้ถึง</text>
+<rect x="215.0" y="4848.3" width="139.0" height="30.0" rx="0" fill="#F3F3F3" stroke="#999" stroke-width="1"/>
+<text x="223.0" y="4867.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#777" text-anchor="start">20:00</text>
+<text x="66.0" y="4895.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="start">ลดราคาอัตโนมัติ: 19:00 → ฿45 · 19:30 → ฿35  [+ เพิ่มขั้น]</text>
+<text x="66.0" y="4916.4" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="start">แยกของไว้แล้ว (⚡ ยืนยันอัตโนมัติ)</text>
+<rect x="318.0" y="4905.4" width="36.0" height="18.0" rx="9" fill="#444" stroke="#444" stroke-width="1"/>
+<circle cx="344.0" cy="4914.4" r="7" fill="#FFF" stroke="#444"/>
+<rect x="66.0" y="4927.4" width="288.0" height="40.0" rx="0" fill="#E0E0E0" stroke="#444" stroke-width="1.5"/>
+<text x="210.0" y="4951.4" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="middle">เผยแพร่สินค้า</text>
+</g>
+<g id="M06 SCAN CUSTOMER QR">
+<rect x="420.0" y="4500.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="434.0" y="4526.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">M06 · SCAN CUSTOMER QR</text>
+<text x="436.0" y="4560.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">สแกน QR ลูกค้า</text>
+<rect x="436.0" y="4572.3" width="288.0" height="170.0" rx="0" fill="#FAFAFA" stroke="#AAA" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="580.0" y="4661.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#555" text-anchor="middle">[QR Scanner view]</text>
+<text x="436.0" y="4760.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">หรือกรอกรหัส 4 หลัก</text>
+<text x="436.0" y="4777.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start"></text>
+<rect x="436.0" y="4781.6" width="288.0" height="32.0" rx="0" fill="#F3F3F3" stroke="#999" stroke-width="1"/>
+<text x="446.0" y="4801.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#777" text-anchor="start">_  _  _  _</text>
+<rect x="436.0" y="4821.6" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="446.0" y="4840.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">#FD-2049 · สมชาย</text>
+<text x="446.0" y="4854.2" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">ขนมปังรวม ×1 · ครัวซองต์ ×1 · ฿108</text>
+<text x="436.0" y="4887.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="start">🍃 ลูกค้านำภาชนะมาเอง</text>
+<rect x="688.0" y="4876.6" width="36.0" height="18.0" rx="9" fill="#444" stroke="#444" stroke-width="1"/>
+<circle cx="714.0" cy="4885.6" r="7" fill="#FFF" stroke="#444"/>
+<text x="436.0" y="4903.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">ให้ +10 Green Leaf และคุกกี้ 1 ชิ้นตามที่ร้านตั้งไว้</text>
+<text x="436.0" y="4922.9" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="start">สถานะ: รอลูกค้าชำระเงิน…</text>
+<rect x="436.0" y="4931.4" width="288.0" height="40.0" rx="0" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="580.0" y="4955.4" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="400" fill="#222" text-anchor="middle">รับเงินสดแล้ว</text>
+<line x1="422.0" y1="5114.0" x2="738.0" y2="5114.0" stroke="#999"/>
+<rect x="444.0" y="5122.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="452.0" y="5150.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">คำขอ</text>
+<rect x="508.0" y="5122.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="516.0" y="5150.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">สแกน</text>
+<rect x="572.0" y="5122.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="580.0" y="5150.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">สินค้า</text>
+<rect x="636.0" y="5122.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="644.0" y="5150.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">แดชบอร์ด</text>
+<rect x="700.0" y="5122.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="708.0" y="5150.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">ร้าน</text>
+</g>
+<g id="M07 PAID · HANDOVER / NO-SHOW">
+<rect x="790.0" y="4500.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="804.0" y="4526.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">M07 · PAID · HANDOVER / NO-SHOW</text>
+<rect x="806.0" y="4546.0" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="816.0" y="4564.5" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">✓ ลูกค้าจ่ายแล้ว ฿108</text>
+<text x="816.0" y="4578.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">PromptPay · #FD-2049 · ส่งของให้ลูกค้าได้เลย</text>
+<rect x="806.0" y="4598.9" width="288.0" height="40.0" rx="0" fill="#E0E0E0" stroke="#444" stroke-width="1.5"/>
+<text x="950.0" y="4622.9" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="middle">ส่งของแล้ว</text>
+<line x1="806.0" y1="4650.9" x2="1094.0" y2="4650.9" stroke="#BBB"/>
+<text x="806.0" y="4669.9" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="400" fill="#222" text-anchor="start">ออเดอร์ที่ยังไม่มารับ</text>
+<rect x="806.0" y="4678.9" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="816.0" y="4697.4" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">#FD-2050 · ครัวซองต์ ×2</text>
+<text x="816.0" y="4711.4" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">รับได้ถึง 20:00 · ตอนนี้ 19:40</text>
+<rect x="806.0" y="4731.8" width="288.0" height="40.0" rx="0" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="950.0" y="4755.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="400" fill="#222" text-anchor="middle">ไม่มารับ (กดได้หลัง 20:00)</text>
+<rect x="806.0" y="4779.8" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="816.0" y="4798.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">#FD-2047 · สลัด ×1</text>
+<text x="816.0" y="4812.4" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">หมดเวลารับ 19:30 แล้ว</text>
+<rect x="806.0" y="4832.8" width="288.0" height="40.0" rx="0" fill="#E0E0E0" stroke="#444" stroke-width="1.5"/>
+<text x="950.0" y="4856.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="middle">ไม่มารับ</text>
+<rect x="806.0" y="4880.8" width="288.0" height="4.0" rx="0" fill="none" stroke="none" stroke-width="1"/>
+<text x="806.0" y="4889.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#5A5A5A" text-anchor="start">※ กดไม่มารับ → ของกลับไปขายหน้าร้านได้ทันที · ลูกค้าโดนนับ 1 ครั้ง</text>
+</g>
+<g id="M08 BYO REWARD SETTINGS">
+<rect x="1160.0" y="4500.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="1174.0" y="4526.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">M08 · BYO REWARD SETTINGS</text>
+<text x="1176.0" y="4560.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">ของแถมคนนำถุง / ภาชนะมาเอง</text>
+<text x="1176.0" y="4580.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">ร้านเป็นผู้ให้ แอปไม่มีค่าใช้จ่าย</text>
+<circle cx="1182.0" cy="4597.6" r="5" fill="#444" stroke="#444"/>
+<text x="1194.0" y="4601.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#222" text-anchor="start">ของแถม</text>
+<circle cx="1182.0" cy="4617.6" r="5" fill="#FFF" stroke="#444"/>
+<text x="1194.0" y="4621.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#222" text-anchor="start">ส่วนลด (บาท)</text>
+<circle cx="1182.0" cy="4637.6" r="5" fill="#FFF" stroke="#444"/>
+<text x="1194.0" y="4641.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#222" text-anchor="start">ไม่มี (แต้ม Green Leaf อย่างเดียว)</text>
+<text x="1176.0" y="4661.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">ของแถม</text>
+<rect x="1176.0" y="4665.6" width="288.0" height="32.0" rx="0" fill="#F3F3F3" stroke="#999" stroke-width="1"/>
+<text x="1186.0" y="4685.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#777" text-anchor="start">คุกกี้ 1 ชิ้น</text>
+<text x="1176.0" y="4714.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">จำกัดต่อวัน</text>
+<rect x="1176.0" y="4718.6" width="288.0" height="32.0" rx="0" fill="#F3F3F3" stroke="#999" stroke-width="1"/>
+<text x="1186.0" y="4738.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#777" text-anchor="start">20 ครั้ง</text>
+<rect x="1176.0" y="4758.6" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="1186.0" y="4777.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">🌱 ตรา ร้าน Plastic-Free</text>
+<text x="1186.0" y="4791.2" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">ได้เมื่อมีลูกค้านำภาชนะมาเอง ≥ 30% ของออเดอร์</text>
+<rect x="1176.0" y="4811.6" width="288.0" height="40.0" rx="0" fill="#E0E0E0" stroke="#444" stroke-width="1.5"/>
+<text x="1320.0" y="4835.6" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="middle">บันทึก</text>
+<line x1="1162.0" y1="5114.0" x2="1478.0" y2="5114.0" stroke="#999"/>
+<rect x="1184.0" y="5122.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1192.0" y="5150.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">คำขอ</text>
+<rect x="1248.0" y="5122.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1256.0" y="5150.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">สแกน</text>
+<rect x="1312.0" y="5122.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1320.0" y="5150.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">สินค้า</text>
+<rect x="1376.0" y="5122.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1384.0" y="5150.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">แดชบอร์ด</text>
+<rect x="1440.0" y="5122.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1448.0" y="5150.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">ร้าน</text>
+</g>
+<g id="M09 CLOSE SHOP · LEFTOVERS">
+<rect x="1530.0" y="4500.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="1544.0" y="4526.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">M09 · CLOSE SHOP · LEFTOVERS</text>
+<text x="1546.0" y="4560.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">ปิดร้านวันนี้</text>
+<text x="1546.0" y="4580.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">ของที่ยังขายไม่หมด 3 รายการ · ไปไหนดี?</text>
+<rect x="1546.0" y="4588.6" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="1556.0" y="4607.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">ขนมปังรวม ×1</text>
+<text x="1556.0" y="4621.2" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">[บริจาค SOS]  [ทำปุ๋ย]  [ทิ้ง]</text>
+<rect x="1546.0" y="4641.6" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="1556.0" y="4660.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">ครัวซองต์ ×2</text>
+<text x="1556.0" y="4674.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">[บริจาค SOS]  [ทำปุ๋ย]  [ทิ้ง]</text>
+<rect x="1546.0" y="4694.5" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="1556.0" y="4713.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">สลัด ×1</text>
+<text x="1556.0" y="4727.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">[บริจาค SOS]  [ทำปุ๋ย]  [ทิ้ง]</text>
+<rect x="1546.0" y="4747.5" width="288.0" height="40.0" rx="0" fill="#E0E0E0" stroke="#444" stroke-width="1.5"/>
+<text x="1690.0" y="4771.5" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="middle">ส่งต่อให้ SOS Thailand (1 ปุ่ม)</text>
+<rect x="1546.0" y="4795.5" width="288.0" height="40.0" rx="0" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1690.0" y="4819.5" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="400" fill="#222" text-anchor="middle">บันทึกและปิดร้าน</text>
+<rect x="1546.0" y="4843.5" width="288.0" height="4.0" rx="0" fill="none" stroke="none" stroke-width="1"/>
+<text x="1546.0" y="4852.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#5A5A5A" text-anchor="start">※ ใช้คำนวณ % ของที่ไม่ไปบ่อฝังกลบ</text>
+<line x1="1532.0" y1="5114.0" x2="1848.0" y2="5114.0" stroke="#999"/>
+<rect x="1554.0" y="5122.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1562.0" y="5150.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">คำขอ</text>
+<rect x="1618.0" y="5122.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1626.0" y="5150.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">สแกน</text>
+<rect x="1682.0" y="5122.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1690.0" y="5150.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">สินค้า</text>
+<rect x="1746.0" y="5122.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1754.0" y="5150.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">แดชบอร์ด</text>
+<rect x="1810.0" y="5122.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="1818.0" y="5150.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">ร้าน</text>
+</g>
+<g id="M10 MERCHANT IMPACT DASHBOARD">
+<rect x="50.0" y="5230.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="64.0" y="5256.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">M10 · MERCHANT IMPACT DASHBOARD</text>
+<text x="66.0" y="5290.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">แดชบอร์ดผลกระทบ</text>
+<text x="114.0" y="5315.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#777" text-anchor="middle">วันนี้</text>
+<text x="210.0" y="5315.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="700" fill="#222" text-anchor="middle">สัปดาห์</text>
+<rect x="168.0" y="5321.3" width="84.0" height="2.0" rx="0" fill="#222" stroke="none" stroke-width="1"/>
+<text x="306.0" y="5315.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#777" text-anchor="middle">เดือน</text>
+<line x1="66.0" y1="5324.3" x2="354.0" y2="5324.3" stroke="#BBB"/>
+<rect x="66.0" y="5332.3" width="140.0" height="52.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="74.0" y="5348.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.3" font-weight="400" fill="#777" text-anchor="start">รายได้ที่กู้คืน</text>
+<text x="74.0" y="5372.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="15" font-weight="700" fill="#222" text-anchor="start">฿8,450</text>
+<rect x="214.0" y="5332.3" width="140.0" height="52.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="222.0" y="5348.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.3" font-weight="400" fill="#777" text-anchor="start">ออเดอร์ที่ขายได้</text>
+<text x="222.0" y="5372.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="15" font-weight="700" fill="#222" text-anchor="start">142</text>
+<rect x="66.0" y="5392.3" width="140.0" height="52.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="74.0" y="5408.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.3" font-weight="400" fill="#777" text-anchor="start">Sell-through</text>
+<text x="74.0" y="5432.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="15" font-weight="700" fill="#222" text-anchor="start">86%</text>
+<rect x="214.0" y="5392.3" width="140.0" height="52.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="222.0" y="5408.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.3" font-weight="400" fill="#777" text-anchor="start">ลูกค้านำภาชนะ</text>
+<text x="222.0" y="5432.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="15" font-weight="700" fill="#222" text-anchor="start">38%</text>
+<text x="66.0" y="5466.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#222" text-anchor="start">ของเหลือไม่ไปบ่อฝังกลบ</text>
+<text x="354.0" y="5466.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="600" fill="#222" text-anchor="end">90%</text>
+<rect x="66.0" y="5471.3" width="288.0" height="8.0" rx="4" fill="#FFF" stroke="#999" stroke-width="1"/>
+<rect x="66.0" y="5471.3" width="259.2" height="8.0" rx="4" fill="#555" stroke="none" stroke-width="1"/>
+<rect x="66.0" y="5486.3" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="76.0" y="5504.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">🏆 อันดับร้านขยะน้อย: #3 ย่านนิมมานฯ</text>
+<text x="76.0" y="5518.9" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">ขึ้นอันดับต้นบนแผนที่ + เพจแอปช่วยโปรโมต</text>
+<rect x="66.0" y="5539.2" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="76.0" y="5557.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">สินค้าที่เหลือบ่อย</text>
+<text x="76.0" y="5571.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">ครัวซองต์ (เหลือ 4/7 วัน) → ลองลดการผลิต</text>
+<rect x="66.0" y="5592.2" width="288.0" height="40.0" rx="0" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="210.0" y="5616.2" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="400" fill="#222" text-anchor="middle">ส่งออกรายงาน (ESG)</text>
+<line x1="52.0" y1="5844.0" x2="368.0" y2="5844.0" stroke="#999"/>
+<rect x="74.0" y="5852.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="82.0" y="5880.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">คำขอ</text>
+<rect x="138.0" y="5852.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="146.0" y="5880.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">สแกน</text>
+<rect x="202.0" y="5852.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="210.0" y="5880.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">สินค้า</text>
+<rect x="266.0" y="5852.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="274.0" y="5880.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">แดชบอร์ด</text>
+<rect x="330.0" y="5852.0" width="16.0" height="14.0" rx="3" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="338.0" y="5880.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#222" text-anchor="middle">ร้าน</text>
+</g>
+<g id="P01 GUIDE / HOTEL QR">
+<rect x="420.0" y="5230.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="434.0" y="5256.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">P01 · GUIDE / HOTEL QR</text>
+<text x="436.0" y="5290.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">สร้าง QR สำหรับแขก / ทริป</text>
+<text x="508.0" y="5315.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="400" fill="#777" text-anchor="middle">โรงแรม / ที่พัก</text>
+<text x="652.0" y="5315.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9.5" font-weight="700" fill="#222" text-anchor="middle">ไกด์ / ทัวร์</text>
+<rect x="586.0" y="5321.3" width="132.0" height="2.0" rx="0" fill="#222" stroke="none" stroke-width="1"/>
+<line x1="436.0" y1="5324.3" x2="724.0" y2="5324.3" stroke="#BBB"/>
+<text x="436.0" y="5341.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">ชื่อทริป</text>
+<rect x="436.0" y="5345.3" width="288.0" height="32.0" rx="0" fill="#F3F3F3" stroke="#999" stroke-width="1"/>
+<text x="446.0" y="5365.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#777" text-anchor="start">Doi Suthep Tour · 3 ธ.ค.</text>
+<text x="436.0" y="5394.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">เส้นทาง / จุดแวะ</text>
+<rect x="436.0" y="5398.3" width="288.0" height="32.0" rx="0" fill="#F3F3F3" stroke="#999" stroke-width="1"/>
+<text x="446.0" y="5418.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="9" font-weight="400" fill="#777" text-anchor="start">วัดพระธาตุ → วโรรส → คูเมือง</text>
+<rect x="525.0" y="5438.3" width="110.0" height="110.0" rx="0" fill="#F6F6F6" stroke="#444" stroke-width="1"/>
+<text x="580.0" y="5497.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="middle">[QR ทริป]</text>
+<rect x="436.0" y="5558.3" width="139.0" height="38.0" rx="0" fill="#FFF" stroke="#999" stroke-width="1"/>
+<text x="505.5" y="5581.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="400" fill="#222" text-anchor="middle">พิมพ์</text>
+<rect x="585.0" y="5558.3" width="139.0" height="38.0" rx="0" fill="#E0E0E0" stroke="#444" stroke-width="1"/>
+<text x="654.5" y="5581.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10" font-weight="600" fill="#222" text-anchor="middle">แชร์</text>
+<rect x="436.0" y="5604.3" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="446.0" y="5622.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">สรุปทริปล่าสุด</text>
+<text x="446.0" y="5636.9" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">14 คน · 18 ออเดอร์ · 11 ถุงที่ลดได้ · ได้ตรา Zero-Waste Guide</text>
+<rect x="436.0" y="5657.2" width="288.0" height="4.0" rx="0" fill="none" stroke="none" stroke-width="1"/>
+<text x="436.0" y="5665.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#5A5A5A" text-anchor="start">※ แขกสแกนแล้วเปิด Web App ได้ทันที ไม่ต้องติดตั้ง</text>
+</g>
+<g id="X01 RULES + STATES (NOTES)">
+<rect x="790.0" y="5230.0" width="320.0" height="660.0" rx="14" fill="#FFFFFF" stroke="#222" stroke-width="2"/>
+<text x="804.0" y="5256.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11" font-weight="700" fill="#222" text-anchor="start">X01 · RULES + STATES (NOTES)</text>
+<text x="806.0" y="5290.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">กติกาและสถานะ</text>
+<rect x="806.0" y="5302.3" width="288.0" height="58.2" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="816.0" y="5320.8" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">กันผู้ใช้ไม่มารับ</text>
+<text x="816.0" y="5334.9" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">OTP 1 เบอร์ 1 บัญชี · บัญชีใหม่ทีละ 1 ออเดอร์ · ไม่มารับ 3 ครั้ง = ระงับ</text>
+<text x="816.0" y="5348.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">30 วัน ทำซ้ำ = ถาวร</text>
+<rect x="806.0" y="5368.4" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="816.0" y="5386.9" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">ไม่มีนับถอยหลัง</text>
+<text x="816.0" y="5401.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">ใช้ ⚡ ยืนยันอัตโนมัติ + ยืนยันแตะเดียว + แสดงเวลายืนยันเฉลี่ย แทน</text>
+<rect x="806.0" y="5421.4" width="288.0" height="58.2" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="816.0" y="5439.9" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">Loading / Empty / Error</text>
+<text x="816.0" y="5453.9" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">Skeleton · “ยังไม่มีดีลใกล้คุณ → ขยายรัศมี / ตั้งอยากได้” · Inline</text>
+<text x="816.0" y="5467.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">error + ลองใหม่</text>
+<rect x="806.0" y="5487.5" width="288.0" height="45.0" rx="0" fill="#F3F3F3" stroke="#AAA" stroke-width="1"/>
+<text x="816.0" y="5506.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="10.5" font-weight="600" fill="#222" text-anchor="start">ภาษา</text>
+<text x="816.0" y="5520.1" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.8" font-weight="400" fill="#555" text-anchor="start">ไทย / English / 中文 · ปุ่ม Request ใช้คำเดียวกันทุกภาษา</text>
+<text x="806.0" y="5549.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">ปุ่มหลัก ≥ 44 pt · แถบล่างลูกค้า: หน้าแรก / แผนที่ / ออเดอร์ / ภารกิจ / โปรไฟล์</text>
+<text x="806.0" y="5561.3" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="8.5" font-weight="400" fill="#777" text-anchor="start">· ร้าน: คำขอ / สแกน / สินค้า / แดชบอร์ด / ร้าน</text>
+</g>
+<text x="50.0" y="5970.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="14" font-weight="700" fill="#222" text-anchor="start">Flow</text>
+<text x="50.0" y="5996.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11.5" font-weight="400" fill="#333" text-anchor="start">ลูกค้า: Splash/ภาษา → Onboarding 1–3 → Login OTP → ตำแหน่ง → หน้าแรก ↔ แผนที่/ตัวกรอง → สินค้า/ร้าน → ตะกร้า (1 ร้าน) → Request → รอร้านกันของ → โชว์ QR → ร้านสแกน → จ่าย → ใบเสร็จ/แต้ม → รีวิว</text>
+<text x="50.0" y="6020.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11.5" font-weight="400" fill="#333" text-anchor="start">นักท่องเที่ยว: สแกน QR โรงแรม/ไกด์/สติกเกอร์ → Web App (ไม่ต้องติดตั้ง) → ดูดีล → Request (ยืนยันเบอร์ตอนนี้) → เหมือนลูกค้า · Trip Goal ของกรุ๊ป</text>
+<text x="50.0" y="6044.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11.5" font-weight="400" fill="#333" text-anchor="start">ร้านค้า: สมัคร+ยืนยันตัวตน → เชื่อม LINE → ลงขาย (ราคาลดอัตโนมัติ, ⚡) → คำขอเข้า → กันของแล้ว (แตะเดียว/LINE) → สแกน QR ลูกค้า + นำภาชนะมาเอง → ลูกค้าจ่ายแล้ว → ส่งของ → ปิดร้าน: ของเหลือไป SOS/ปุ๋ย/ทิ้ง → แดชบอร์ด</text>
+<text x="50.0" y="6068.0" font-family="Noto Sans Thai, Inter, Loma, sans-serif" font-size="11.5" font-weight="400" fill="#333" text-anchor="start">Gamification: Green Leaf · Passport รายย่าน · Leaderboard ย่าน/ลีกคณะ มช./ร้านขยะน้อย · Last Call x2 · Streak · ตรา 1/10/50 ออเดอร์ · อีเวนต์ยี่เป็ง/สงกรานต์ · Trip Goal · แต้ม→บริจาคมื้อ SOS</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo2Zjc5NGQ2NS1mZTY0LTQyNGUtYWE3ZC1hZTRiOTcxYzlkMWMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaN2rgfyhSpNlyeX6xdqfLzAAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo0ZjEyMmU1Mi04MDlkLTQ0YjEtYjNkMC1lZjRhZDRhMmFhN2FscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNojZ52yeKwhIBfihvuMZkC+wAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg7XpU5azuYrrCfHvBLmmdnZjQKyw9MLbDhHgp7c37ytakZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaFEXfSweDmO74No61PcgtU8AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRKAAAAAAAAAAAAAGRoYXNoWCAysHoKfIdbxHb1j0OYJqRZZlfMhn/Lq0TzqEHJ2Wdj1GRuYW1lbmp1bWJmIG1hbmlmZXN0amV4Y2x1c2lvbnOBomVzdGFydBoAArWmZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjZmNzk0ZDY1LWZlNjQtNDI0ZS1hYTdkLWFlNGI5NzFjOWQxYy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjA4YzRkZjRlLTdiNTctNGJmMy1hMTY0LWQ2ZjY1MDQ1ZDU0NnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDtelTlrO5iusJ8e8EuaZ2dmNArLD0wtsOEeCntzfvK1qJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggrc+LGuQqiou6bIbIMB9uYnPc8AATRTtkj2wdhECef8OiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggLtJbbz349mvkZfXKM35tdM8vydVPjhba6Ii4upfOKYt0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQDMZ92hhlt2yWQra7Bjt2Ut8BoGRcTR/zTippYeUy96DYtR+up9bmD4Ll4OzaADKwnDqmSKaOQWcfVS/ROIJo9A=</c2pa:manifest></metadata></svg>
