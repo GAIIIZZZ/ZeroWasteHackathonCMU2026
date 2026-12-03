@@ -22,7 +22,7 @@
 - Buyer: รายการ → รายละเอียด → ตะกร้า → สถานะออเดอร์; หนึ่งตะกร้า/คำขอใช้ได้ร้านเดียว และมี active order ได้ทีละหนึ่ง
 - Seller: dashboard แยก role สำหรับดูคำขอ, ยืนยัน/ปฏิเสธ, ปรับ mock stock และปิดการรับสินค้า
 - Buyer request จะรอ seller confirm; confirm จึงกันของและเริ่ม hold 30 นาที; buyer บันทึกว่ามาถึงก่อน seller ปิด order/ชำระจำลอง
-- เมื่อ hold หมดเวลา ระบบคืน reservation, ปิดออเดอร์และพักการซื้อของ buyer คนนั้น 30 นาที; ปุ่ม `+10 นาที` ใช้เร่งเวลา และปุ่ม `ข้ามเวลาพัก (เดโม)` ข้าม cooldown เพื่อสาธิตต่อทันที
+- เมื่อ hold หมดเวลา ระบบคืน reservation, ปิดออเดอร์และพักการซื้อของ buyer คนนั้น 30 นาที; ปุ่ม `+10 นาที (เร่งเวลา)` ใช้เร่งเวลาทั้งช่วง hold และ cooldown ส่วน `ข้ามเวลาพัก (เดโม)` ข้าม cooldown เพื่อสาธิตต่อทันที
 - `localStorage` เก็บ role session, order, cart, stock, clock origin และเวลาเร่ง demo เพื่อให้ hold/cooldown ยังถูกต้องหลัง refresh ใน browser เดิม; ไม่มี server/backend และไม่มี sync ข้ามอุปกรณ์
 - เวลาเปิดรับของของร้านเป็น mock schedule ผูกกับ clock origin (18/20 ชั่วโมง) ไม่มี daily reopen; เมื่อปิดแล้ว request ใหม่ถูกปฏิเสธ ให้ล้างข้อมูล demo เพื่อเริ่มรอบใหม่
 - ไทย/อังกฤษ; mock listing ติดป้ายข้อมูลตัวอย่างและ safety/allergen fields เป็น placeholders; keyboard focus/touch targets มี automated guards
@@ -30,7 +30,7 @@
 ### QA status (internal only)
 - **Current working tree: 61 automated tests pass** (`npm test`); seller reject/stock, buyer arrival permissions, clock offset persistence, cutoff behavior, and demo cooldown bypass have regression tests.
 - `node scripts/qa-01-repro.mjs` returns `OUT_OF_STOCK` with zero reserved units for duplicate lines above stock.
-- Implementation-context browser smoke at 390×844 covered buyer request → seller confirm → buyer arrival → seller pickup completion, seller rejection/stock edits, expiry cooldown, refresh persistence, and the new demo-only cooldown skip (request became available immediately, no horizontal overflow).
+- Implementation-context browser smoke at 390×844 covered buyer request → seller confirm → buyer arrival → seller pickup completion, seller rejection/stock edits, expiry cooldown, refresh persistence, and the cooldown controls: `+10` reduced remaining cooldown from 30 to 20 minutes, while the demo-only skip enabled a new request with no horizontal overflow.
 - Final independent read-only QA before the cooldown-skip addition reran the 58-test suite and repro, checked 390×844 width plus TH/EN payment simulation notes, and found no new issues in that earlier scope. The new cooldown shortcut has tests and implementation-context browser coverage, but no independent retest, screen-reader review, or user workflow testing.
 
 ## Previous UI QA iteration (before role-system addition)

@@ -7,7 +7,7 @@ TanKin เป็น interactive prototype แบบ static สำหรับส
 - Core order-flow state machine: `requested → held → arrived → paid` พร้อม cancel, reject, expiry และ no-show
 - จอง/คืนสต็อก, ตรวจจำนวนสินค้ารวม, คิดยอดจาก catalog, hold deadline และ history log
 - Buyer/seller local role UI: buyer ส่งคำขอ, seller ยืนยันก่อนเริ่ม hold, buyer บันทึกว่ามาถึง, seller ปิดการรับสินค้า/การชำระจำลอง
-- กติกา prototype: หนึ่งร้านต่อคำขอ, active order ต่อ buyer = 1, hold 30 นาที และ missed-pickup cooldown 30 นาทีจาก deadline; มีปุ่มข้าม cooldown สำหรับ demo เท่านั้น
+- กติกา prototype: หนึ่งร้านต่อคำขอ, active order ต่อ buyer = 1, hold 30 นาที และ missed-pickup cooldown 30 นาที; มีปุ่ม `+10 นาที` เร่งเวลา และปุ่มข้าม cooldown สำหรับ demo เท่านั้น
 - `localStorage` เก็บ orders/stock/cart/role ใน browser profile เดิมเพื่อให้ refresh แล้วยังอยู่ (ไม่มี sync ข้ามอุปกรณ์)
 - Buyer UI + Seller dashboard แบบ SPA พร้อม TH/EN และสถานะหลัก
 - แก้ QA-01: สินค้า ID ซ้ำในตะกร้าจะถูกรวมก่อนตรวจสต็อกและจอง
@@ -17,7 +17,7 @@ TanKin เป็น interactive prototype แบบ static สำหรับส
 
 - `cd work/app && npm test` — **61/61 tests ผ่านใน working tree ปัจจุบัน**
 - `node scripts/qa-01-repro.mjs` — duplicate request เกิน stock ถูกปฏิเสธและไม่เหลือ reservation
-- Local browser smoke ที่ 390×844 เดิน buyer request → seller confirm → buyer arrival → seller complete, expiry/cooldown/reload และปุ่ม demo-only skip ที่เปิด request ใหม่ทันที; นี่ไม่ใช่ independent QA หรือ user testing
+- Local browser smoke ที่ 390×844 เดิน buyer request → seller confirm → buyer arrival → seller complete, expiry/cooldown/reload, เร่ง cooldown 30 → 20 นาทีด้วย `+10` และข้ามเพื่อเปิด request ใหม่; นี่ไม่ใช่ independent QA หรือ user testing
 - Independent scoped QA ก่อนเพิ่มปุ่มข้าม cooldown รายงาน 58/58 + QA-01 ผ่านและไม่พบ finding ใหม่ใน scope; current working tree หลังเพิ่มปุ่มมี 61/61 tests และ local browser smoke ที่ 390×844 ผ่าน แต่ปุ่มใหม่ยังไม่มี independent retest และยังไม่ใช่ user test/full accessibility audit
 
 ## UX findings ที่แก้และ retest แล้ว

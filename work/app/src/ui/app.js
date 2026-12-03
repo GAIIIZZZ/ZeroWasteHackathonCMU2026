@@ -300,7 +300,7 @@ function stockChip(p) {
 function cooldownNotice() {
   const until = buyerCooldownUntil(s, s.customerId);
   const minutes = Math.ceil((until - now()) / 60_000);
-  return minutes > 0 ? `<div class="alert cooldown-alert" role="status"><span>${esc(t('buyerCooldown'))} · ${esc(t('cooldownLeft')(minutes))}</span><button class="btn ghost sm" data-act="skipCooldown">${esc(t('skipCooldown'))}</button></div>` : '';
+  return minutes > 0 ? `<div class="alert cooldown-alert" role="status"><span>${esc(t('buyerCooldown'))} · ${esc(t('cooldownLeft')(minutes))}</span><div class="cooldown-actions"><button class="btn ghost sm" data-act="skip">${esc(t('simSkip'))}</button><button class="btn ghost sm" data-act="skipCooldown">${esc(t('skipCooldown'))}</button></div></div>` : '';
 }
 
 function home() {

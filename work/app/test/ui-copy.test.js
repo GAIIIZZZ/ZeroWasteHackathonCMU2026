@@ -77,9 +77,11 @@ test('buyer order screen clearly marks payment and pickup as simulated', () => {
   assert.ok(appSrc.includes("esc(t('buyerPaymentNote'))"), 'order screen must display the simulation note');
 });
 
-test('cooldown notice offers a clearly labeled demo-only skip action in both languages', () => {
+test('cooldown notice keeps fast-forward and demo-only skip actions in both languages', () => {
   assert.ok(appSrc.includes("skipCooldown: 'ข้ามเวลาพัก (เดโม)'"));
   assert.ok(appSrc.includes("skipCooldown: 'Skip cooldown (demo)'"));
+  const cooldownBlock = appSrc.slice(appSrc.indexOf('function cooldownNotice'), appSrc.indexOf('function home'));
+  assert.ok(cooldownBlock.includes('data-act="skip"'), 'cooldown notice should keep the +10-minute fast-forward control');
   assert.ok(appSrc.includes('data-act="skipCooldown"'), 'cooldown bypass button is missing');
   assert.ok(appSrc.includes("case 'skipCooldown':"), 'cooldown bypass handler is missing');
 });
